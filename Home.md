@@ -42,7 +42,7 @@ Once you have reclaimed all of Nyx’s lost strength and released her people fro
         * [Weapon Damage](statistics/weapon_damage)
         * [Sneak Attack Damage Multiplier](statistics/sneak_attack_damage_multiplier)
 * Players
-    * [Classes](classes)
+    * [[Classes]]
         * [Rogue](classes/rogue)
         * [Ninja](classes/ninja)
         * [Wizard](classes/wizard)
