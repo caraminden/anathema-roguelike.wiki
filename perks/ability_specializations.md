@@ -1,0 +1,3 @@
+# Ability Specializations #
+
+When you gain a level in a [Class](../classes) one of the [Perks](../perks) you may gain is Specialization in one of the types of [Abilities](abilities). You can spend those Specializations to level up [Abilities](abilities) in the specified categories.  Each [Ability](abilities) will have a maximum level to which it can be raised and each level will do something different depending on the [Ability](abilities) (see the specific [Ability's](abilities) page to learn what specializing in that [Ability](abilities) will do).
