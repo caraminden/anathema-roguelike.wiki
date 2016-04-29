@@ -18,4 +18,4 @@ Statistics are any property of a character that can be represented by a number.
 * Senses
     * [Vision](statistics/vision)
     * [Hearing](statistics/hearing)
-    * [Magic Sensitivity](statistics/magic_sensitivity)
+    * [[Magic Sensitivity]]
