@@ -10,4 +10,4 @@ A character's [[Range]] with [[Bows]], [[Thrown Weapons]] and [[Bombs]] is based
 
 ## Kicking ##
 
-The [[Kick]] [[Action]] is improved by Strength.
+The [[Kick]] [[Action|Actions]] is improved by Strength.
