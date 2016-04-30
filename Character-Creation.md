@@ -10,7 +10,7 @@ One character might choose to add 3 points to each [[Attribute|Attributes]], res
 
 ## Class Selection ##
 
-After [[Attribute|Attributes]] Allocation, you must pick a starting [[Class]]. You may pick any of the following [[Classes]]:
+After [[Attribute|Attributes]] Allocation, you must pick a starting [[Class|Classes]]. You may pick any of the following [[Classes]]:
 
 * [[Rogue]]
 * [[Ninja]]
