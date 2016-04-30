@@ -2,7 +2,7 @@
 
 ## [[Attribute]] Allocation ##
 
-To create a character, you must first set your [[Attributes]], each [[Attributes]] starts at a value of 3 and you have an additional 15 points to distribute up to a maximum of 5 extra points for one [[Attribute]].
+To create a character, you must first set your [[Attributes]], each [[Attributes]] starts at a value of 3 and you have an additional 15 points to distribute up to a maximum of 5 extra points for one [[Attribute|Attributes]].
 
 **Examples:**
 
