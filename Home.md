@@ -59,11 +59,11 @@ Once you have reclaimed all of Nyx’s lost strength and released her people fro
             * [[Shapeshifting Mastery]]
             * [[Weapon Masteries]]
                 * Melee Weapon Masteries
-                    * [[Short Blades]]
-                    * [[Long Blades]]
-                    * [[Spears]]
-                    * [[Blunt Weapons]]
-                    * [[Unarmed]]
+                    * [[Short Blades|Short Blade Mastery]]
+                    * [[Long Blades|Long Blade Mastery]]
+                    * [[Spears|Spear Mastery]]
+                    * [[Blunt Weapons|Blunt Weapon Mastery]]
+                    * [[Unarmed|Unarmed Mastery]]
                 * Ranged Weapon Masteries
                     * [[Bows]]
                     * [[Crossbows]]
