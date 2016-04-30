@@ -65,9 +65,9 @@ Once you have reclaimed all of Nyx’s lost strength and released her people fro
                     * [[Blunt Weapons|Blunt Weapon Mastery]]
                     * [[Unarmed|Unarmed Mastery]]
                 * Ranged Weapon Masteries
-                    * [[Bows]]
-                    * [[Crossbows]]
-                    * [[Throwing Weapons]]
+                    * [[Bows|Bow Mastery]]
+                    * [[Crossbows|Crossbow Mastery]]
+                    * [[Throwing Weapons|Throwing Weapon Mastery]]
             * [[Dual Wield Mastery]]
         * [[Abilities]]
             * [[Techniques]]
