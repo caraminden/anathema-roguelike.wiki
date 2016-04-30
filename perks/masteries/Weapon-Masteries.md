@@ -1,6 +1,6 @@
 # Weapon Masteries #
 
-Weapon Masteries increase your ability to do damage with the specified [[Weapon]]. If you reach 3 points of Mastery in a single type of [[Weapon]] you will gain a special [[Technique]] that is unique to that [[Weapon]] and can only be used while wielding that specific type of [[Weapon]].
+Weapon Masteries increase your ability to do damage with the specified [[Weapon|Weapons]]. If you reach 3 points of Mastery in a single type of [[Weapon|Weapons]] you will gain a special [[Technique|Techniques]] that is unique to that [[Weapon|Weapon]] and can only be used while wielding that specific type of [[Weapon|Weapons]].
 
 ## List of Weapon Masteries ##
 
