@@ -2,14 +2,14 @@
 
 ## Description ##
 
-Basic Attack is a [Weapon Attack](../attacks/weapon_attacks) with no additional [Effect](../../effects).
+Basic Attack is a [[Weapon Attack]] with no additional [[Effect]].
 
 ## Action Properties ##
 
-Action Type | [Range](../range) | [Conditions](../conditions) | [Action Speed](../action_speed) | [Stimuli](../../awareness/stimuli) Generation |[Endurance](../../../statistics/resources/endurance) Cost
+Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation |[[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :-- | :-- | :--
-[Physical Action](../physical_action), [Targeted Action](../targeted_actions) | [Weapon Range](../range/weapon_range) | [Line of Sight](../conditions/line_of_sight) and [Line of Effect](../conditions/line_of_effect) | Standard | Weapon Dependent | 20
+[[Physical Action]], [[Targeted Action]] | [[Weapon Range]] | [[Line of Sight]] and [[Line of Effect]] | Standard | Weapon Dependent | 20
 
 ## Effect ##
 
-Deals [Weapon Damage](../../../statistics/weapon_damage) to the target.
+Deals [[Weapon Damage]] to the target.

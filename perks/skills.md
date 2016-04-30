@@ -1,41 +1,41 @@
 # Skills #
 
-Skills are a kind of [Perk](../perks) that cannot be specialized in, a character either has the Skill, or they do not. Skills grant passive bonuses which are ussually improved by either an [Attribute](../statistics/attributes) or levels in a particular [Class](../classes)
+Skills are a kind of [[Perk]] that cannot be specialized in, a character either has the Skill, or they do not. Skills grant passive bonuses which are ussually improved by either an [[Attribute]] or levels in a particular [[Class]]
 
 ## List of Skills ##
 
-* [Rogue](../classes/rogue)
-    * [Dual Wield Training](skills/dual_wield_training)
-    * [Backstab](skills/backstab)
-    * [Light Step](skills/light_step)
-    * [Evasion](skills/evasion)
-    * [Treasure Seeker](skills/treasure_seeker)
-* [Wizard](../classes/wizard)
-    * [Discipline](skills/discipline)
-    * [Attunement](skills/attunement)
-* [Shadow](../classes/shadow)
-    * [Affinity for Darkness](skills/affinity_for_darkness)
-    * [Analysis](skills/analysis)
-    * [Discipline](skills/discipline)
-    * [Attunement](skills/attunement)
-* [Assassin](../classes/assassin)
-     * [Dual Wield Training](skills/dual_wield_training)
-     * [Light Step](skills/light_step)
-     * [Quiet Assassination](quiet_assassination)
-* [Druid](../classes/druid)
-    * [Discipline](skills/discipline)
-    * [Attunement](skills/attunement)
-    * [Sure Footing](skills/sure_footing)
-    * [Animalistic Casting](skills/animalistic_casting)
-* [Ranger](../classes/ranger)
-    * [Analysis](skills/analysis)
-    * [Sure Footing](skills/sure_footing)
-    * [Attunement](skills/attunement)
-    * [Swiftness](skills/swiftness)
-    * [Point Blank Shot](skills/point_blank_shot)
-* [Monk](../classes/monk)
-    * [Light Step](skills/light_step)
-    * [Empowered Fists](skills/empowered_fists)
-    * [Sure Footing](skills/sure_footing)
-    * [Swiftness](skills/swiftness)
-    * [Iron Body](skills/iron_body)
+* [[Rogue]]
+    * [[Dual Wield Training]]
+    * [[Backstab]]
+    * [[Light Step]]
+    * [[Evasion]]
+    * [[Treasure Seeker]]
+* [[Wizard]]
+    * [[Discipline]]
+    * [[Attunement]]
+* [[Shadow]]
+    * [[Affinity for Darkness]]
+    * [[Analysis]]
+    * [[Discipline]]
+    * [[Attunement]]
+* [[Assassin]]
+     * [[Dual Wield Training]]
+     * [[Light Step]]
+     * [[Quiet Assassination]]
+* [[Druid]]
+    * [[Discipline]]
+    * [[Attunement]]
+    * [[Sure Footing]]
+    * [[Animalistic Casting]]
+* [[Ranger]]
+    * [[Analysis]]
+    * [[Sure Footing]]
+    * [[Attunement]]
+    * [[Swiftness]]
+    * [[Point Blank Shot]]
+* [[Monk]]
+    * [[Light Step]]
+    * [[Empowered Fists]]
+    * [[Sure Footing]]
+    * [[Swiftness]]
+    * [[Iron Body]]

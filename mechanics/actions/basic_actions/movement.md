@@ -6,9 +6,9 @@ Movement allows a character to move from one square in the game world to an adja
 
 ## Action Properties ##
 
-Action Type | [Range](../range) | [Conditions](../conditions) | [Action Speed](../action_speed) | [Stimuli](../../awareness/stimuli) Generation | [Endurance](../../../statistics/resources/endurance) Cost
+Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation | [[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :-- | :-- | :--
-[Physical Action](../physical_action), [Targeted Action](../targeted_actions) | Very Short | [Line of Sight](../conditions/line_of_sight), [Line of Effect](../conditions/line_of_effect) | Standard | 30 [Motion](../../awareness/stimuli/motion) and 15 [Sound](../../awareness/stimuli/sound) | 10
+[[Physical Action]], [[Targeted Action]] | Very Short | [[Line of Sight]], [[Line of Effect]] | Standard | 30 [[Motion]] and 15 [[Sound]] | 10
 
 ## Effect ##
 

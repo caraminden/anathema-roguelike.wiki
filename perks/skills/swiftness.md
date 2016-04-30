@@ -1,7 +1,7 @@
 ## Swiftness ##
 
-Increases the movement speed bonus provided by [Agility](../../statistics/attributes/agility).
+Increases the movement speed bonus provided by [[Agility]].
 
 ## Agility Bonus ##
 
-Each point of [Agility](../../statistics/attributes/agility) grants and additional 3% [Action Speed](../../mechanics/actions/action_speed) for [Movement](../../mechanics/actions/basic_actions/movement)
+Each point of [[Agility]] grants and additional 3% [[Action Speed]] for [[Movement]]

@@ -2,12 +2,12 @@
 
 ## Description ##
 
-Your extensive self-control and training allow you to suppress your [Arcane Resonance](../../mechanics/awareness/stimuli/arcane_resonance) more efficiently.
+Your extensive self-control and training allow you to suppress your [[Arcane Resonance]] more efficiently.
 
 ## Effect ##
 
-You dissipate an additional 5 [Arcane Resonance](../../mechanics/awareness/stimuli/arcane_resonance) per [Segment](../../mechanics/turn_system/segment).
+You dissipate an additional 5 [[Arcane Resonance]] per [[Segment]].
 
 ## Intelligence Bonus ##
 
-You dissipate an additional point of [Arcane Resonance](../../mechanics/awareness/stimuli/arcane_resonance) per [Intelligence](../../statistics/attributes/intelligence) each [Segment](../../mechanics/turn_system/segment).
+You dissipate an additional point of [[Arcane Resonance]] per [[Intelligence]] each [[Segment]].

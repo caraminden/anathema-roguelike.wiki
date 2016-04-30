@@ -2,22 +2,22 @@
 
 ## Description ##
 
-You whirl around in a circle, attacking with both [Weapons](../../../items/weapons) dealing full [Damage](../../../mechanics/actions/effects/damage) with each to all adjacent [Enemies](../../../enemies).
+You whirl around in a circle, attacking with both [[Weapons]] dealing full [[Damage]] with each to all adjacent [[Enemies]].
 
 ## Action Properties ##
 
-Action Type | [Conditions](../../../mechanics/actions/conditions) | [Action Speed](../../../mechanics/actions/action_speed) | [Stimuli](../../../mechanics/awareness/stimuli) Generation | [Endurance](../../../statistics/resources/endurance) Cost
+Action Type | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation | [[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :-- | :-- | :--
-[Physical Action](../../../mechanics/actions/physical_actions) | [Line of Sight](../../../mechanics/actions/conditions/line_of_sight), [Line of Effect](../../../mechanics/actions/conditions/line_of_effect), Target: [Enemy](../../../enemies), and [Dual Wielding](../../../mechanics/weapons/dual_wielding) | Slow | 150 [Motion](../../../mechanics/awareness/stimuli/motion) and 60 [Sound](../../../mechanics/awareness/stimuli/sound) | 100
+[[Physical Action]] | [[Line of Sight]], [[Line of Effect]], Target: [[Enemy]], and [[Dual Wielding]] | Slow | 150 [[Motion]] and 60 [[Sound]] | 100
 
 ## Effect ##
 
-Deals full [Weapon Damage](../../../statistics/weapon_damage) with each [Weapon](../../../items/weapons) to all adjacent [Enemies](../../../enemies).
+Deals full [[Weapon Damage]] with each [[Weapon]] to all adjacent [[Enemies]].
 
 ## Benefits of Specialization ##
 
-[Specialization](../../ability_specializations) Level | Benefit
+[[Specialization]] Level | Benefit
 :-- | :--
-1 | -25 [Motion](../../../mechanics/awareness/stimuli/motion) generation
-2 | -20 [Sound](../../../mechanics/awareness/stimuli/sound) generation
-3 | -10 [Endurance](../../../statistics/resources/endurance) Cost
+1 | -25 [[Motion]] generation
+2 | -20 [[Sound]] generation
+3 | -10 [[Endurance]] Cost

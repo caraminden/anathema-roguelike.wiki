@@ -2,13 +2,13 @@
 
 You learn to take advantage of your surroundings to Hide yourself more easily from sight.
 
-Grants a 20% [Action Speed](../../statistics/concealment) bonus to [Movement](../../mechanics/actions/basic_actions/movement) if you are adjacent to a [Wall](../../environment/walls).
+Grants a 20% [[Action Speed]] bonus to [[Movement]] if you are adjacent to a [[Wall]].
 
-If you make a [Leaping Strike](leaping_strike) while adjacent to a [Wall](../../environment/walls), your [Leaping Strike](leaping_strike) will gain:
+If you make a [[Leaping Strike]] while adjacent to a [[Wall]], your [[Leaping Strike]] will gain:
 
-* +1 [Sneak Attack Damage Multiplier](../../mechanics/weapons/sneak_attack/sneak_attack_damage_multiplier)
-* +5 [Weapon Damage](../../statistics/weapon_damage)
+* +1 [[Sneak Attack Damage Multiplier]]
+* +5 [[Weapon Damage]]
 
 ## Agility Bonus ##
 
-Grants an additional 2% [Action Speed](../../statistics/concealment) bonus to [Movement](../../mechanics/actions/basic_actions/movement) per [Agility](../../statistics/attributes/agility) if you are adjacent to a [Wall](../../environment/walls).
+Grants an additional 2% [[Action Speed]] bonus to [[Movement]] per [[Agility]] if you are adjacent to a [[Wall]].

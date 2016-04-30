@@ -1,6 +1,6 @@
 # Armor #
 
-There are 5 types of Armor that each correspond to an [Equipment Slot](equipment_slots):
+There are 5 types of Armor that each correspond to an [[Equipment Slot]]:
 
 * Chest Armor
 * Helm
@@ -8,4 +8,4 @@ There are 5 types of Armor that each correspond to an [Equipment Slot](equipment
 * Boots
 * Gloves
 
-Each piece of Armor has [Modifiers](../mechanics/modifiers) to [Concealment](../statistics/concealment), [Damping](../statistics/damping), and [Veil](../statistics/veil) which define its non-magical properties
+Each piece of Armor has [[Modifiers]] to [[Concealment]], [[Damping]], and [[Veil]] which define its non-magical properties

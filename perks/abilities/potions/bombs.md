@@ -1,16 +1,16 @@
 # Bombs #
 
-Bombs are a type of [Potion](../potions) that are thrown by a character and have their effect applied in an area around a targeted point. Bombs are granted to [Ninjas](../../../classes/ninja) and [Alchemists](../../../classes/alchemist).
+Bombs are a type of [[Potion]] that are thrown by a character and have their effect applied in an area around a targeted point. Bombs are granted to [[Ninjas]] and [[Alchemists]].
 
 ## List of Bombs ##
 
 * Ninja Bombs
-    * [Flash Bomb](../potions/flash_bomb)
-    * [Smoke Bomb](../potions/smoke_bomb)
+    * [[Flash Bomb]]
+    * [[Smoke Bomb]]
 * Alchemist Bombs
-    * [Fire Bomb](../potions/fire_bomb)
-    * [Caustic Gas Bomb](../potions/caustic_gas_bomb)
-    * [Radiant Bomb](../potions/radiant_bomb)
-    * [Shockwave Bomb](../potions/shockwave_bomb)
-    * [Tar Bomb](../potions/tar_bomb)
-    * [Freeze Bomb](../potions/freeze_bomb)
+    * [[Fire Bomb]]
+    * [[Caustic Gas Bomb]]
+    * [[Radiant Bomb]]
+    * [[Shockwave Bomb]]
+    * [[Tar Bomb]]
+    * [[Freeze Bomb]]

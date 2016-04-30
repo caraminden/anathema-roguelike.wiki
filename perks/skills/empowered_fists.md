@@ -1,6 +1,6 @@
 # Empowered Fists #
 
-You infuse your fists with magic, when you gain this [Skill](../skills) you choose one of the following:
+You infuse your fists with magic, when you gain this [[Skill]] you choose one of the following:
 
 ## Diamond Fists ##
 
@@ -10,11 +10,11 @@ Your fists transform into living diamond.
 
 ### Effect ###
 
-10% penalty to [Concealment](../../statistics/concealment)
+10% penalty to [[Concealment]]
 
 ### Monk Level Bonus ###
 
-Every third [Monk](../../classes/monk) Level gives +1 [Unarmed](../../mechanics/natural_weapons/unarmed) [Weapon Damage](../../statistics/weapon_damage)
+Every third [[Monk]] Level gives +1 [[Unarmed]] [[Weapon Damage]]
 
 ---------
 
@@ -26,13 +26,13 @@ Your punches cause blasts of pure force to slam into your opponents from a short
 
 ### Effect ###
 
-Grants [Reach] with [Unarmed](../../mechanics/natural_weapons/unarmed)
+Grants [[Reach] with [Unarmed]]
 
-30% penalty to [Damping](../../statistics/damping) of [Melee Attacks](../../mechanics/actions/attacks/melee_attacks) with [Unarmed](../../mechanics/natural_weapons/unarmed)
+30% penalty to [[Damping]] of [[Melee Attacks]] with [[Unarmed]]
 
 ### Monk Level Bonus ###
 
-Each [Monk](../../classes/monk) Level reduces the [Damping](../../statistics/damping) penalty by 1%
+Each [[Monk]] Level reduces the [[Damping]] penalty by 1%
 
 ---------
 
@@ -44,10 +44,10 @@ Your fists begin to crackle with lightning.
 
 ### Effect ###
 
-5% chance for your [Unarmed](../../mechanics/natural_weapons/unarmed) [Melee Attacks](../../mechanics/actions/attacks/melee_attacks) to [Stun](../../mechanics/actions/effects/status_effects/stunned).
+5% chance for your [[Unarmed]] [[Melee Attacks]] to [[Stun]].
 
-Your fists glow, becoming a dim [Light Source](../../mechanics/light/light_sources).
+Your fists glow, becoming a dim [[Light Source]].
 
 ### Monk Level Bonus ###
 
-Each [Monk](../../classes/monk) Level increases the chance to [Stun](../../mechanics/actions/effects/status_effects/stunned) by 1%
+Each [[Monk]] Level increases the chance to [[Stun]] by 1%

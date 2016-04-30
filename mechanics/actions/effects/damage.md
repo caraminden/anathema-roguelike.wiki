@@ -1,10 +1,10 @@
 # Damage #
 
-Damage is a type of [Effect](../effects), each application of Damage has a [Damage Type](damage/damage_types) and an amount of Damage.
+Damage is a type of [[Effect]], each application of Damage has a [[Damage Type]] and an amount of Damage.
 
 ## Amount of Damage ##
 
-The amount of Damage an [Attack](../../actions/attacks) deals is represented in an amount of dice + a static [Modifier](../../modifiers)
+The amount of Damage an [[Attack]] deals is represented in an amount of dice + a static [[Modifier]]
 
 **Examples:**
 

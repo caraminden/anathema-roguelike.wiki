@@ -1,6 +1,6 @@
 # Light Sources #
 
-Light Sources project [Light](../light) into the environment around them.
+Light Sources project [[Light]] into the environment around them.
 
 **Examples:**
 

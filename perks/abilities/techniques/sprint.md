@@ -6,20 +6,20 @@ You begin to run very quickly.
 
 ## Action Properties ##
 
-Action Type | [Duration](../../../mechanics/actions/effects/duration) | [Conditions](../../../mechanics/actions/conditions) | [Action Speed](../../../mechanics/actions/action_speed) | [Stimuli](../../../mechanics/awareness/stimuli) Generation | [Endurance](../../../statistics/resources/endurance) Cost
+Action Type | [[Duration]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation | [[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :--
-[Physical Action](../../../mechanics/actions/physical_actions), [Buff Action](mechanics/actions/buff_actions) | Permanent | Not [Fatigued](../../../statistics/resources/endurance/fatigued) | Instant | None | 20 per [Segment](../../../mechanics/turn_system/segment)
+[[Physical Action]], [[Buff Action]] | Permanent | Not [[Fatigued]] | Instant | None | 20 per [[Segment]]
 
 ## Effect ##
 
-+40% increased [Action Speed](../../../mechanics/actions/action_speed) with [Movement](../../../mechanics/actions/basic_actions/movement)
++40% increased [[Action Speed]] with [[Movement]]
 
-Sprint will last until canceled or the character falls below 0 [Endurance](../../../statistics/resources/endurance) and becomes [Fatigued](../../../statistics/resources/endurance/fatigued)
+Sprint will last until canceled or the character falls below 0 [[Endurance]] and becomes [[Fatigued]]
 
 ## Benefits of Specialization ##
 
-[Specialization](../../ability_specializations) Level | Benefit
+[[Specialization]] Level | Benefit
 :-- | :--
-1 | -1 [Endurance](../../../statistics/resources/endurance) Cost per [Segment](../../../mechanics/turn_system/segment)
-2 | -1 [Endurance](../../../statistics/resources/endurance) Cost per [Segment](../../../mechanics/turn_system/segment)
-3 | +10% increased [Action Speed](../../../mechanics/actions/action_speed) with [Movement](../../../mechanics/actions/basic_actions/movement) while Sprinting
+1 | -1 [[Endurance]] Cost per [[Segment]]
+2 | -1 [[Endurance]] Cost per [[Segment]]
+3 | +10% increased [[Action Speed]] with [[Movement]] while Sprinting

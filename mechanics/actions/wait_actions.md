@@ -1,3 +1,3 @@
 # Wait Actions #
 
-Wait Actions are [Actions](../actions) that occur whenever a character [Waits](basic_actions/wait)
+Wait Actions are [[Actions]] that occur whenever a character [[Waits]]

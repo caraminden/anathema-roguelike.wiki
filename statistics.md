@@ -2,20 +2,20 @@
 
 Statistics are any property of a character that can be represented by a number.
 
-* [Attributes](statistics/attributes)
-    * [Strength](statistics/attributes/strength)
-    * [Agility](statistics/attributes/agility)
-    * [Constitution](statistics/attributes/constitution)
-    * [Intelligence](statistics/attributes/intelligence)
-    * [Perception](statistics/attributes/perception)
-* [Resources](statistics/resources)
-    * [Health](statistics/resources/health)
-    * [Endurance](statistics/resources/endurance)
+* [[Attributes]]
+    * [[Strength]]
+    * [[Agility]]
+    * [[Constitution]]
+    * [[Intelligence]]
+    * [[Perception]]
+* [[Resources]]
+    * [[Health]]
+    * [[Endurance]]
 * Detection Avoidance
-    * [Concealment](statistics/concealment)
-    * [Damping](statistics/damping)
-    * [Veil](statistics/veil)
+    * [[Concealment]]
+    * [[Damping]]
+    * [[Veil]]
 * Senses
-    * [Vision](statistics/vision)
-    * [Hearing](statistics/hearing)
+    * [[Vision]]
+    * [[Hearing]]
     * [[Magic Sensitivity]]

@@ -2,26 +2,26 @@
 
 ## Description ##
 
-When you apply the [Poison](poisons) to one of your [Weapons](../../../items/weapons), [Weapon Attacks](../../../mechanics/actions/attacks/weapon_attacks) made with that [Weapon](../../../items/weapons) will apply [Silence](../../../mechanics/actions/effects/status_effects/silenced).
+When you apply the [[Poison]] to one of your [[Weapons]], [[Weapon Attacks]] made with that [[Weapon]] will apply [[Silence]].
 
 ## Action Properties ##
 
-Action Type | [Duration](../../../mechanics/actions/effects/duration) | [Action Speed](../../../mechanics/actions/action_speed) | [Stimuli](../../../mechanics/awareness/stimuli) Generation | [Charges](charges)
+Action Type | [[Duration]] | [[Action Speed]] | [[Stimuli]] Generation | [[Charges]]
 :-- | :-- | :-- | :-- | :-- | :-- | :-- | :--
-[Physical Action](../../../mechanics/actions/physical_actions), [Buff Action](../../../mechanics/actions/buff_actions) | Very Long | Very Long | 20 [Motion](../../../mechanics/awareness/stimuli/motion) and 10 [Sound](../../../mechanics/awareness/stimuli/sound) | 1
+[[Physical Action]], [[Buff Action]] | Very Long | Very Long | 20 [[Motion]] and 10 [[Sound]] | 1
 
 ## Effect ##
 
-[Weapon Attacks](../../../mechanics/actions/attacks/weapon_attacks) made with the [Poisoned](poisons) [Weapon](../../../items/weapons) will have the additional [Effect](../../../mechanics/actions/effect) of applying [Silence](../../../mechanics/actions/effects/status_effects/silenced) to the target of the [Weapon Attack](../../../mechanics/actions/attacks/weapon_attacks).
+[[Weapon Attacks]] made with the [[Poisoned]] [[Weapon]] will have the additional [[Effect]] of applying [[Silence]] to the target of the [[Weapon Attack]].
 
 ## Potion Mastery Bonus ##
 
-Each level of [Potion Mastery](../../masteries/potions) grants an additional grants 5% increased [Duration](../../../mechanics/actions/effects/duration) of Silencing Poison
+Each level of [[Potion Mastery]] grants an additional grants 5% increased [[Duration]] of Silencing Poison
 
 ## Benefits of Specialization ##
 
-[Specialization](../../ability_specializations) Level | Benefit
+[[Specialization]] Level | Benefit
 :-- | :--
-1 | +1 [Charges](charges)
-2 | +1 [Charges](charges)
-3 | +1 [Charges](charges)
+1 | +1 [[Charges]]
+2 | +1 [[Charges]]
+3 | +1 [[Charges]]

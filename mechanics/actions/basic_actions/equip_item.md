@@ -2,12 +2,12 @@
 
 ## Description ##
 
-Equip Item allows a character to put an [Item](../../../items) from their [Inventory](../../../items/inventory) into one of their [Equipment Slots](../../../items/equipment_slots).
+Equip Item allows a character to put an [[Item]] from their [[Inventory]] into one of their [[Equipment Slots]].
 
-Action Type | [Action Speed](../action_speed) | [Stimuli](../../awareness/stimuli) Generation
+Action Type | [[Action Speed]] | [[Stimuli]] Generation
 :-- | :-- | :--
-[Physical Action](../physical_action) | Slow | 15 [Motion](../../awareness/stimuli/motion) and 10 [Sound](../../awareness/stimuli/sound)
+[[Physical Action]] | Slow | 15 [[Motion]] and 10 [[Sound]]
 
 ## Effect ##
 
-Puts the selected [Item](../../../items) into the specified [Equipment Slot](../../../items/equipment_slots).
+Puts the selected [[Item]] into the specified [[Equipment Slot]].

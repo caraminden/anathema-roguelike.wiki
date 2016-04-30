@@ -1,6 +1,6 @@
 # Shadow Strike #
 
-Shadow Strike is a [Technique](../techniques) that grants the following [Melee Attack](../../../mechanics/actions/attacks/melee_attack):
+Shadow Strike is a [[Technique]] that grants the following [[Melee Attack]]:
 
 ## Description ##
 
@@ -8,18 +8,18 @@ You use your mastery over shadows to create a small portal in the shadows near y
 
 ## Action Properties ##
 
-Action Type | [Range](../../../mechanics/actions/range) | [Conditions](../../../mechanics/actions/conditions) | [Action Speed](../../../mechanics/actions/action_speed) | [Stimuli](../../../mechanics/awareness/stimuli) Generation | [Endurance](../../../statistics/resources/endurance) Cost
+Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation | [[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :-- | :-- | :--
-[Magic Action](../../../mechanics/actions/magic_actions), [Targeted Action](../../../mechanics/actions/targeted_actions) | Medium | [Low Light Level](../../../mechanics/actions/conditions/low_light_level), [Line of Sight](../../../mechanics/actions/conditions/line_of_sight), and Target: [Enemy](../../../enemies) and [Low Light Level](../../../mechanics/actions/conditions/low_light_level) | Standard | 50 [Motion](../../../mechanics/awareness/stimuli/motion), 30 [Sound](../../../mechanics/awareness/stimuli/sound), and 50 [Arcane Resonance](../../../mechanics/awareness/stimuli/arcane_resonance) | 20
+[[Magic Action]], [[Targeted Action]] | Medium | [[Low Light Level]], [[Line of Sight]], and Target: [[Enemy]] and [[Low Light Level]] | Standard | 50 [[Motion]], 30 [[Sound]], and 50 [[Arcane Resonance]] | 20
 
 ## Effect ##
 
-Deals [Weapon Damage](../../../statistics/weapon_damage).
+Deals [[Weapon Damage]].
 
 ## Benefits of Specialization ##
 
-[Specialization](../../ability_specializations) Level | Benefit
+[[Specialization]] Level | Benefit
 :-- | :--
-1 | -10 [Arcane Resonance](../../../mechanics/awareness/stimuli/arcane_resonance)
-2 | -10 [Arcane Resonance](../../../mechanics/awareness/stimuli/arcane_resonance)
-3 | +1 [Range](../../../mechanics/actions/range) with Shadow Strike
+1 | -10 [[Arcane Resonance]]
+2 | -10 [[Arcane Resonance]]
+3 | +1 [[Range]] with Shadow Strike

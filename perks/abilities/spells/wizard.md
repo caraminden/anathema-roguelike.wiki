@@ -1,33 +1,33 @@
 # Wizard Spell List #
 
-[Level 1 Wizard Spells](wizard/level_1)
+[[Level 1 Wizard Spells]]
 
-* [Enhance Attributes](wizard/enhance_attributes)
-* [Clairvoyance](wizard/clairvoyance)
-* [Alarm Rune](wizard/alarm_rune)
-* [Calm](wizard/calm)
+* [[Enhance Attributes]]
+* [[Clairvoyance]]
+* [[Alarm Rune]]
+* [[Calm]]
 
-[Level 2 Wizard Spells](wizard/level_2)
+[[Level 2 Wizard Spells]]
 
-* [Slow](wizard/slow)
-* [Silence](wizard/silence)
-* [Deafen](wizard/deafen)
-* [Mirror Image](wizard/mirror_image)
+* [[Slow]]
+* [[Silence]]
+* [[Deafen]]
+* [[Mirror Image]]
 
-[Level 3 Wizard Spells](wizard/level_3)
+[[Level 3 Wizard Spells]]
 
-* [Teleport](wizard/teleport)
-* [Magic Mapping](wizard/magic_mapping)
-* [Terrify](wizard/terrify)
-* [Illusory Wall](wizard/illusory_wall)
+* [[Teleport]]
+* [[Magic Mapping]]
+* [[Terrify]]
+* [[Illusory Wall]]
 
-[Level 4 Wizard Spells](wizard/level_4)
+[[Level 4 Wizard Spells]]
 
-* [Blind](wizard/blind)
-* [Teleport Enemy](wizard/teleport_enemy)
-* [Haste](wizard/haste)
+* [[Blind]]
+* [[Teleport Enemy]]
+* [[Haste]]
 
-[Level 5 Wizard Spells](wizard/level_5)
+[[Level 5 Wizard Spells]]
 
-* [Death Ray](wizard/death_ray)
-* [Invisibility](wizard/invisibility)
+* [[Death Ray]]
+* [[Invisibility]]

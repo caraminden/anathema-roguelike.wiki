@@ -6,8 +6,8 @@ You have learned to harness you physical senses to aid in your detection of magi
 
 ## Effect ##
 
-You gain a +3 bonus to [Magic Sensitivity](../../statistics/magic_sensitivity)
+You gain a +3 bonus to [[Magic Sensitivity]]
 
 ## Perception Bonus ##
 
-You gain an additional [Perception](../../statistics/attributes/perception) / 2 bonus to [Magic Sensitivity](../../statistics/magic_sensitivity)
+You gain an additional [[Perception]] / 2 bonus to [[Magic Sensitivity]]

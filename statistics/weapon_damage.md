@@ -1,3 +1,3 @@
 # Weapon Damage #
 
-Weapon Damage is the amount of [Damage](../mechanics/actions/effects/damage) that is dealt by a character's currently equipped [Weapon](../items/weapons), this value is used by [Weapon Attacks](../mechanics/actions/attacks/weapon_attacks) and can be increased by equipping a better [Weapon](../items/weapons), or my gaining the appropriate [Weapon Mastery](../perks/masteries/weapons).
+Weapon Damage is the amount of [[Damage]] that is dealt by a character's currently equipped [[Weapon]], this value is used by [[Weapon Attacks]] and can be increased by equipping a better [[Weapon]], or my gaining the appropriate [[Weapon Mastery]].

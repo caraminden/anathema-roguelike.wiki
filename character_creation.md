@@ -1,23 +1,23 @@
 # Character Creation #
 
-## [Attribute](statistics/attributes) Allocation ##
+## [[Attribute]] Allocation ##
 
-To create a character, you must first set your [Attributes](statistics/attributes), each [Attributes](statistics/attributes) starts at a value of 3 and you have an additional 15 points to distribute up to a maximum of 5 extra points for one [Attribute](statistics/attributes).
+To create a character, you must first set your [[Attributes]], each [[Attributes]] starts at a value of 3 and you have an additional 15 points to distribute up to a maximum of 5 extra points for one [[Attribute]].
 
 **Examples:**
 
-One character might choose to add 3 points to each [Attribute](statistics/attributes), resulting in a value of 6 for each [Attribute](statistics/attributes). Another character might instead focus on 2 [Attributes](statistics/attributes) giving +7 to each of them and +1 to another.
+One character might choose to add 3 points to each [[Attribute]], resulting in a value of 6 for each [[Attribute]]. Another character might instead focus on 2 [[Attributes]] giving +7 to each of them and +1 to another.
 
 ## Class Selection ##
 
-After [Attribute](statistics/attributes) Allocation, you must pick a starting [Class](classes). You may pick any of the following [Classes](classes):
+After [[Attribute]] Allocation, you must pick a starting [[Class]]. You may pick any of the following [[Classes]]:
 
-* [Rogue](classes/rogue)
-* [Ninja](classes/ninja)
-* [Wizard](classes/wizard)
-* [Alchemist](classes/alchemist)
-* [Shadow](classes/shadow)
-* [Assassin](classes/assassin)
-* [Druid](classes/druid)
-* [Ranger](classes/ranger)
-* [Monk](classes/monk)
+* [[Rogue]]
+* [[Ninja]]
+* [[Wizard]]
+* [[Alchemist]]
+* [[Shadow]]
+* [[Assassin]]
+* [[Druid]]
+* [[Ranger]]
+* [[Monk]]

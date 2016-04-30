@@ -1,7 +1,7 @@
 # Effects #
 
-When a character performs an [Action](../actions), that [Actions](../actions) Effect is what happens.
+When a character performs an [[Action]], that [[Actions]] Effect is what happens.
 
 **Example:**
 
-When a character uses [Lockpicking](../../perks/skills/lockpicking) on a locked [Door](../../environment/doors) the Effect is unlocking that [Door](../../environment/doors).
+When a character uses [[Lockpicking]] on a locked [[Door]] the Effect is unlocking that [[Door]].

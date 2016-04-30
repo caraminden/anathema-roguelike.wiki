@@ -2,26 +2,26 @@
 
 ## Description ##
 
-You drink an [Elixir](elixirs) that improves your [Hearing](../../../statistics/hearing).
+You drink an [[Elixir]] that improves your [[Hearing]].
 
 ## Action Properties ##
 
-Action Type | [Duration](../../../mechanics/actions/effects/duration) | [Action Speed](../../../mechanics/actions/action_speed) | [Stimuli](../../../mechanics/awareness/stimuli) Generation | [Charges](charges)
+Action Type | [[Duration]] | [[Action Speed]] | [[Stimuli]] Generation | [[Charges]]
 :-- | :-- | :-- | :-- | :-- | :-- | :-- | :--
-[Magic Action](../../../mechanics/actions/magic_actions), [Buff Action](../../../mechanics/actions/buff_actions) | Long | Standard | 20 [Motion](../../../mechanics/awareness/stimuli/motion), 10 [Sound](../../../mechanics/awareness/stimuli/sound), and 50 [Arcane Resonance](../../../mechanics/awareness/stimuli/arcane_resonance) for the [Duration](../../../mechanics/actions/effects/duration) | 3
+[[Magic Action]], [[Buff Action]] | Long | Standard | 20 [[Motion]], 10 [[Sound]], and 50 [[Arcane Resonance]] for the [[Duration]] | 3
 
 ## Effect ##
 
-+10 [Hearing](../../../statistics/hearing) for the [Duration](../../../mechanics/actions/effects/duration) of Amplification Elixir.
++10 [[Hearing]] for the [[Duration]] of Amplification Elixir.
 
 ## Potion Mastery Bonus ##
 
-Each level of [Potion Mastery](../../masteries/potions) grants an additional +2 [Hearing](../../../statistics/hearing) for the [Duration](../../../mechanics/actions/effects/duration) of Amplification Elixir.
+Each level of [[Potion Mastery]] grants an additional +2 [[Hearing]] for the [[Duration]] of Amplification Elixir.
 
 ## Benefits of Specialization ##
 
-[Specialization](../../ability_specializations) Level | Benefit
+[[Specialization]] Level | Benefit
 :-- | :--
-1 | -10 [Arcane Resonance](../../../mechanics/awareness/stimuli/arcane_resonance)
-2 | -10 [Arcane Resonance](../../../mechanics/awareness/stimuli/arcane_resonance)
-3 | +1 [Hearing](../../../statistics/hearing) per [Potion Mastery](../../masteries/potions) for the [Duration](../../../mechanics/actions/effects/duration) of Amplification Elixir
+1 | -10 [[Arcane Resonance]]
+2 | -10 [[Arcane Resonance]]
+3 | +1 [[Hearing]] per [[Potion Mastery]] for the [[Duration]] of Amplification Elixir

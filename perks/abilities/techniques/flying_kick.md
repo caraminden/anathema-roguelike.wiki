@@ -6,20 +6,20 @@ You perform a flying kick towards your target, potentially stunning them.
 
 ## Action Properties ##
 
-Action Type | [Range](../../../mechanics/actions/range) | [Conditions](../../../mechanics/actions/conditions) | [Action Speed](../../../mechanics/actions/action_speed) | [Stimuli](../../../mechanics/awareness/stimuli) Generation | [Endurance](../../../statistics/resources/endurance) Cost
+Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation | [[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :-- | :--
-[Physical Action](../../../mechanics/actions/physical_actions), [Targeted Action](../../mechanics/actions/targeted_actions) | Short | [Line of Sight](../../mechanics/actions/conditions/line_of_sight), [Line of Effect](../../mechanics/actions/conditions/line_of_effect) | Standard | 100 [Motion](../../mechanics/awareness/stimuli/motion) and 50 [Sound](../../mechanics/awareness/stimuli/sound) | 100
+[[Physical Action]], [[Targeted Action]] | Short | [[Line of Sight]], [[Line of Effect]] | Standard | 100 [[Motion]] and 50 [[Sound]] | 100
 
 ## Effect ##
 
-Deals [Unarmed](../../../mechanics/natural_weapons/unarmed) [Weapon Damage](../../../statistics/weapon_damage) (regardless of your current [Weapon](../../../items/weapons)) to the target and has a 3% * [Unarmed Mastery](../perks/masteries/weapons/unarmed_mastery) chance to apply [Stunned](../../../mechanics/actions/effects/status_effects/stunned).
+Deals [[Unarmed]] [[Weapon Damage]] (regardless of your current [[Weapon]]) to the target and has a 3% * [[Unarmed Mastery]] chance to apply [[Stunned]].
 
-If targeting an [Enemy](../../../enemies), move to the square adjacent to the target along the path taken to get to the target. Otherwise move to the targeted square. 
+If targeting an [[Enemy]], move to the square adjacent to the target along the path taken to get to the target. Otherwise move to the targeted square. 
 
 ## Benefits of Specialization ##
 
-[Specialization](../../ability_specializations) Level | Benefit
+[[Specialization]] Level | Benefit
 :-- | :--
-1 | -10 [Endurance](../../../statistics/resources/endurance) Cost
-2 | -10 [Endurance](../../../statistics/resources/endurance) Cost
-3 | -10 [Endurance](../../../statistics/resources/endurance) Cost
+1 | -10 [[Endurance]] Cost
+2 | -10 [[Endurance]] Cost
+3 | -10 [[Endurance]] Cost

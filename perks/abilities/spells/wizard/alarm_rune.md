@@ -6,22 +6,22 @@ You draw a magical rune on the ground that will alarm you if a monster walks ove
 
 ## Action Properties ##
 
-Action Type | [Range](../../../mechanics/actions/range) | [Action Speed](../../../mechanics/actions/action_speed) | [Stimuli](../../../mechanics/awareness/stimuli) Generation
+Action Type | [[Range]] | [[Action Speed]] | [[Stimuli]] Generation
 :-- | :-- | :-- | :-- | :-- | :-- | :-- | :--
-[Magic Action](../../../mechanics/actions/magic_actions), [Targeted Action](../../../mechanics/actions/targeted_actions) | Point Blank | Standard | 50 [Sound](../../../mechanics/awareness/stimuli/sound) and 100 [Arcane Resonance](../../../mechanics/awareness/stimuli/arcane_resonance)
+[[Magic Action]], [[Targeted Action]] | Point Blank | Standard | 50 [[Sound]] and 100 [[Arcane Resonance]]
 
 ## Effect ##
 
-You place a rune on the ground, if an [Enemy](../../../enemies) walks over the rune they gain 300 [Arcane Resonance](../../../mechanics/awareness/stimuli/arcane_resonance) allowing you to be fully [Aware](../../../mechanics/awareness) of them from a large distance.
+You place a rune on the ground, if an [[Enemy]] walks over the rune they gain 300 [[Arcane Resonance]] allowing you to be fully [[Aware]] of them from a large distance.
 
 ## Spell Mastery Bonus ##
 
-Every [Spell Mastery](../../masteries/spell_mastery) level increases the [Arcane Resonance](../../../mechanics/awareness/stimuli/arcane_resonance) gained by the [Enemy](../../../enemies) that walks over the rune by 10.
+Every [[Spell Mastery]] level increases the [[Arcane Resonance]] gained by the [[Enemy]] that walks over the rune by 10.
 
 ## Benefits of Specialization ##
 
-[Specialization](../../ability_specializations) Level | Benefit
+[[Specialization]] Level | Benefit
 :-- | :--
-1 | -10 [Arcane Resonance](../../../mechanics/awareness/stimuli/arcane_resonance)
-2 | -10 [Arcane Resonance](../../../mechanics/awareness/stimuli/arcane_resonance)
-3 | -10 [Arcane Resonance](../../../mechanics/awareness/stimuli/arcane_resonance)
+1 | -10 [[Arcane Resonance]]
+2 | -10 [[Arcane Resonance]]
+3 | -10 [[Arcane Resonance]]

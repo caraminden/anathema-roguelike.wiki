@@ -4,14 +4,14 @@ Agility represents a characters physical speed and dexterity, Agility grants cha
 
 ## Movement Speed ##
 
-Each point of Agility grants 1% [Action Speed](../../mechanics/actions/action_speed) for [Movement](../../mechanics/actions/basic_actions/movement)
+Each point of Agility grants 1% [[Action Speed]] for [[Movement]]
 
 ## Skills Improved By Agility ##
 
-* [Light Step](../../perks/skills/light_step)
-* [Lockpicking](../../perks/skills/lockpicking)
-* [Dual Wield Training](../../perks/skills/dual_wield_training)
-* [Deflect Arrows](../../perks/skills/deflect_arrows)
-* [Evasion](../../perks/skills/evasion)
-* [Swiftness](../../perks/skills/swiftness)
-* [Wall Running](../../perks/skills/wall_running)
+* [[Light Step]]
+* [[Lockpicking]]
+* [[Dual Wield Training]]
+* [[Deflect Arrows]]
+* [[Evasion]]
+* [[Swiftness]]
+* [[Wall Running]]

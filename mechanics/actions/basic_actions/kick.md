@@ -2,14 +2,14 @@
 
 ## Description ##
 
-Kicking a Locked [Door](../../../environment/door) in an attempt to knock the [Door](../../../environment/door) off of its hinges.
+Kicking a Locked [[Door]] in an attempt to knock the [[Door]] off of its hinges.
 
 ## Action Properties ##
 
-Action Type | [Range](../range) | [Conditions](../../actions/conditions) | [Action Speed](../action_speed) | [Stimuli](../../awareness/stimuli) Generation
+Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation
 :-- | :-- | :-- | :-- | :-- | :--
-[Physical Action](../physical_action), [Targeted Action](../targeted_actions) | Very Short | [Line of Sight](../conditions/line_of_sight), [Line of Effect](../conditions/line_of_effect), and Target: Locked [Door](../../../environment/door) | Very Slow | 20 [Sound](../../awareness/stimuli/sound)
+[[Physical Action]], [[Targeted Action]] | Very Short | [[Line of Sight]], [[Line of Effect]], and Target: Locked [[Door]] | Very Slow | 20 [[Sound]]
 
 ## Effect ##
 
-50% + 5% per point of [Strength](../../../statistics/attributes/strength) to destroy the targeted [Door](../../../environment/door).
+50% + 5% per point of [[Strength]] to destroy the targeted [[Door]].

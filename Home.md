@@ -2,170 +2,170 @@
 
 ## Story ##
 
-You are the Champion of Darkness, chosen warrior of Nyx, Goddess of Night. Throughout your homeland of Umbra, the plane of shadow, invaders have begun to build [Temples](mechanics/temples) honoring Sol, God of the Sun, and foe to all who dwell in shadow.  This incursion into Umbra, the heart of Nyx’s power, has greatly weakened her. In order to help you stand against her enemies, she has agreed to imbue you with what power she can spare.
+You are the Champion of Darkness, chosen warrior of Nyx, Goddess of Night. Throughout your homeland of Umbra, the plane of shadow, invaders have begun to build [[Temples]] honoring Sol, God of the Sun, and foe to all who dwell in shadow.  This incursion into Umbra, the heart of Nyx’s power, has greatly weakened her. In order to help you stand against her enemies, she has agreed to imbue you with what power she can spare.
 
-Sol’s worshipers have begun to channel the influence he has gained from these [Temples](mechanics/temples) to power the [Sunstone](mechanics/the_sunstone), a horrifying artifact with the power to vanquish shadow forever, destroying Nyx, and plunging Umbra into eternal light. You must save your home, and your god, from this a terrible fate. You alone do not have the strength to face this army in direct combat. You hope that through stealth, guile, and the cover of the remaining darkness, you can prevail. 
+Sol’s worshipers have begun to channel the influence he has gained from these [[Temples]] to power the [[Sunstone]], a horrifying artifact with the power to vanquish shadow forever, destroying Nyx, and plunging Umbra into eternal light. You must save your home, and your god, from this a terrible fate. You alone do not have the strength to face this army in direct combat. You hope that through stealth, guile, and the cover of the remaining darkness, you can prevail. 
 
-You must travel across the dangerous landscape of Umbra to stop these profane [Temples](mechanics/temples). However, the longer you take, the brighter the [Sunstone](mechanics/the_sunstone) will grow, and you will begin to lose your greatest advantage, the darkness of Umbra. Each [Temple](mechanics/temples) you [Desecrate](mechanics/temples/desecration) will diminish the light of the [Sunstone](mechanics/the_sunstone), and help Nyx regain some the power she has lost.
+You must travel across the dangerous landscape of Umbra to stop these profane [[Temples]]. However, the longer you take, the brighter the [[Sunstone]] will grow, and you will begin to lose your greatest advantage, the darkness of Umbra. Each [[Temple]] you [[Desecrate]] will diminish the light of the [[Sunstone]], and help Nyx regain some the power she has lost.
 
 ## Starting the Game ##
 
-After [Character Creation](character_creation), Nyx teleports you to to a region of Umbra which has had recent reports of enemy activity. Search for the [Temple](mechanics/temples) and attempt to kill any of Sol's [Zealots](enemies/zealots) or [Champions](enemies/champions) you encounter along the way if you can. Sol's worshipers not the only threats you must worry about, while Nyx has managed to protect you from the corrupting influence of Sol's [Temples](mechanics/temples), the rest of the inhabitants of Umbra in the area will have become [Thralls](enemies/thralls) to Sol's power, and will attempt to kill you on sight. Once you [Desecrate](mechanics/temples/desecration) the [Temple](mechanics/temples) they will be freed, and Nyx will have the strength to grant you a [Level](mechanics/leveling_up) and send you to the next area.
+After [[Character Creation]], Nyx teleports you to to a region of Umbra which has had recent reports of enemy activity. Search for the [[Temple]] and attempt to kill any of Sol's [[Zealots]] or [[Champions]] you encounter along the way if you can. Sol's worshipers not the only threats you must worry about, while Nyx has managed to protect you from the corrupting influence of Sol's [[Temples]], the rest of the inhabitants of Umbra in the area will have become [[Thralls]] to Sol's power, and will attempt to kill you on sight. Once you [[Desecrate]] the [[Temple]] they will be freed, and Nyx will have the strength to grant you a [[Level]] and send you to the next area.
 
 ## Winning the Game ##
 
-Once you have reclaimed all of Nyx’s lost strength and released her people from the corruption of the [Temples](mechanics/temples), she will gather all her followers and make a final stand against the army of light. This assault is only a distraction, an attempt to buy you enough time to stop Sol forever. While the enemy is focused elsewhere, you must sneak into the final [Temple](mechanics/temples), find the [Sunstone](mechanics/the_sunstone), and destroy it.
+Once you have reclaimed all of Nyx’s lost strength and released her people from the corruption of the [[Temples]], she will gather all her followers and make a final stand against the army of light. This assault is only a distraction, an attempt to buy you enough time to stop Sol forever. While the enemy is focused elsewhere, you must sneak into the final [[Temple]], find the [[Sunstone]], and destroy it.
 
 ## Table Of Contents ##
 * Characters
-    * [Character Creation](character_creation)
-    * [Statistics](statistics)
-        * [Attributes](statistics/attributes)
-            * [Strength](statistics/attributes/strength)
-            * [Agility](statistics/attributes/agility)
-            * [Constitution](statistics/attributes/constitution)
-            * [Intelligence](statistics/attributes/intelligence)
-            * [Perception](statistics/attributes/perception)
-        * [Resources](statistics/resources)
-            * [Health](statistics/resources/health)
-                * [Temporary Health](statistics/resources/health/temporary_health)
-            * [Endurance](statistics/resources/endurance)
-                * [Fatigued](statistics/resources/endurance/fatigued)
+    * [[Character Creation]]
+    * [[Statistics]]
+        * [[Attributes]]
+            * [[Strength]]
+            * [[Agility]]
+            * [[Constitution]]
+            * [[Intelligence]]
+            * [[Perception]]
+        * [[Resources]]
+            * [[Health]]
+                * [[Temporary Health]]
+            * [[Endurance]]
+                * [[Fatigued]]
         * Detection Avoidance
-            * [Concealment](statistics/concealment)
-            * [Damping](statistics/damping)
-            * [Veil](statistics/veil)
+            * [[Concealment]]
+            * [[Damping]]
+            * [[Veil]]
         * Senses
-            * [Vision](statistics/vision)
-            * [Hearing](statistics/hearing)
-            * [Magic Sensitivity](statistics/magic_sensitivity)
-        * [Weapon Damage](statistics/weapon_damage)
-        * [Sneak Attack Damage Multiplier](statistics/sneak_attack_damage_multiplier)
+            * [[Vision]]
+            * [[Hearing]]
+            * [[Magic Sensitivity]]
+        * [[Weapon Damage]]
+        * [[Sneak Attack Damage Multiplier]]
 * Players
     * [[Classes]]
-        * [Rogue](classes/rogue)
-        * [Ninja](classes/ninja)
-        * [Wizard](classes/wizard)
-        * [Alchemist](classes/alchemist)
-        * [Shadow](classes/shadow)
-        * [Assassin](classes/assassin)
-        * [Druid](classes/druid)
-        * [Ranger](classes/ranger)
-        * [Monk](classes/monk)
-    * [Perks](perks)
-        * [Masteries](perks/masteries)
-            * [Spell Casting Mastery](perks/masteries/spell_mastery)
-            * [Potion Mastery](perks/masteries/potion_mastery)
-            * [Shapeshifting Mastery](perks/masteries/shapeshifting_mastery)
-            * [Weapon Masteries](perks/masteries/weapons)
+        * [[Rogue]]
+        * [[Ninja]]
+        * [[Wizard]]
+        * [[Alchemist]]
+        * [[Shadow]]
+        * [[Assassin]]
+        * [[Druid]]
+        * [[Ranger]]
+        * [[Monk]]
+    * [[Perks]]
+        * [[Masteries]]
+            * [[Spell Casting Mastery]]
+            * [[Potion Mastery]]
+            * [[Shapeshifting Mastery]]
+            * [[Weapon Masteries]]
                 * Melee Weapon Masteries
-                    * [Short Blades](perks/masteries/weapons/short_blade_mastery)
-                    * [Long Blades](perks/masteries/weapons/long_blade_mastery)
-                    * [Spears](perks/masteries/weapons/spear_mastery)
-                    * [Blunt Weapons](perks/masteries/weapons/blunt_weapon_mastery)
-                    * [Unarmed](perks/masteries/weapons/unarmed_mastery)
+                    * [[Short Blades]]
+                    * [[Long Blades]]
+                    * [[Spears]]
+                    * [[Blunt Weapons]]
+                    * [[Unarmed]]
                 * Ranged Weapon Masteries
-                    * [Bows](perks/masteries/weapons/bow_mastery)
-                    * [Crossbows](perks/masteries/weapons/crossbow_mastery)
-                    * [Throwing Weapons](perks/masteries/weapons/throwing_weapon_mastery)
-            * [Dual Wield Mastery](perks/masteries/dual_wield_mastery)
-        * [Abilities](perks/abilities)
-            * [Techniques](perks/abilities/techniques)
-            * [Shapeshifting](perks/abilities/shapeshifting)
-            * [Spells](perks/abilities/spells)
-                 * [Wizard Spells](perks/abilities/spells/wizard)
-                 * [Shadow Spells](perks/abilities/spells/shadow)
-                 * [Druid Spells](perks/abilities/spells/druid)
-            * [Potions](perks/abilities/potions)
-                 * [Elixirs](perks/abilities/potions/elixirs)
-                 * [Poisons](perks/abilities/potions/poisons)
-                 * [Bombs](perks/abilities/potions/bombs)
-                 * [Charges](perks/abilities/potions/charges)
-                 * [Brew](perks/abilities/potions/brew)
-        * [Ability Specializations](perks/ability_specializations)
-        * [Skills](perks/skills)
-* [Items](items)
-    * [Inventory](items/inventory)
-    * [Equipment Slots](items/equipment_slots)
-    * [Weapons](items/weapons)
-        * [Melee Weapons](items/weapons/melee_weapons)
-            * [Short Blades](items/weapons/short_blades)
-            * [Long Blades](items/weapons/long_blades)
-            * [Spears](items/weapons/spears)
-            * [Blunt Weapons](items/weapons/blunt_weapons)
-            * [Unarmed](items/weapons/unarmed)
-        * [Ranged Weapons](items/ranged_weapons)
-            * [Bows](items/weapons/bows)
-            * [Crossbows](items/weapons/crossbows)
-            * [Throwing Weapons](items/weapons/throwing_weapons)
-    * [Armor](items/armor)
-    * [Jewelry](items/jewelry)
-    * [Magic Items](items/magic)
-* [Enemies](enemies)
-    * [Thralls](enemies/thralls)
-    * [Zealots](enemies/zealots)
-    * [Champions](enemies/champions)
-    * [Traits](enemies/traits)
-        * [Identification](enemies/traits/identification)
-* [Environment](environment)
-    * [Wall](environment/wall)
-    * [Door](environment/door)
-    * [Floor](environment/floor)
-        * [Rough Terrain](environment/floor/rough_terrain)
-    * [Water](environment/water)
-    * [Smoke](environment/smoke)
-    * [Gas](environment/gas)
-    * [Fire](environment/fire)
-    * [Tar](environment/tar)
+                    * [[Bows]]
+                    * [[Crossbows]]
+                    * [[Throwing Weapons]]
+            * [[Dual Wield Mastery]]
+        * [[Abilities]]
+            * [[Techniques]]
+            * [[Shapeshifting]]
+            * [[Spells]]
+                 * [[Wizard Spells]]
+                 * [[Shadow Spells]]
+                 * [[Druid Spells]]
+            * [[Potions]]
+                 * [[Elixirs]]
+                 * [[Poisons]]
+                 * [[Bombs]]
+                 * [[Charges]]
+                 * [[Brew]]
+        * [[Ability Specializations]]
+        * [[Skills]]
+* [[Items]]
+    * [[Inventory]]
+    * [[Equipment Slots]]
+    * [[Weapons]]
+        * [[Melee Weapons]]
+            * [[Short Blades]]
+            * [[Long Blades]]
+            * [[Spears]]
+            * [[Blunt Weapons]]
+            * [[Unarmed]]
+        * [[Ranged Weapons]]
+            * [[Bows]]
+            * [[Crossbows]]
+            * [[Throwing Weapons]]
+    * [[Armor]]
+    * [[Jewelry]]
+    * [[Magic Items]]
+* [[Enemies]]
+    * [[Thralls]]
+    * [[Zealots]]
+    * [[Champions]]
+    * [[Traits]]
+        * [[Identification]]
+* [[Environment]]
+    * [[Wall]]
+    * [[Door]]
+    * [[Floor]]
+        * [[Rough Terrain]]
+    * [[Water]]
+    * [[Smoke]]
+    * [[Gas]]
+    * [[Fire]]
+    * [[Tar]]
 * Game Mechanics
-    * [Actions](mechanics/actions)
-        * [Action Types](mechanics/actions/action_types)
-        * [Basic Actions](mechanics/actions/basic_actions)
-        * [Attacks](mechanics/actions/attacks)
-            * [Weapon Attacks](mechanics/actions/attacks/weapon_attacks)
-                * [Sneak Attack](mechanics/actions/attacks/weapon_attacks/sneak_attack)
-            * [Melee Attacks](mechanics/actions/attacks/melee_attacks)
-            * [Ranged Weapon Attacks](mechanics/actions/attacks/ranged_weapon_attacks)
-        * [Conditions](mechanics/actions/conditions)
-        * [Range](mechanics/actions/range)
-            * [Weapon Range](mechanics/actions/range/weapon_range)
-            * [Melee Range](mechanics/actions/range/melee_range)
-        * [Cooldown](mechanics/actions/cooldown)
-        * [Action Speed](mechanics/actions/action_speed)
-        * [Effects](mechanics/actions/effects)
-            * [Buffs](mechanics/actions/effects/buffs)
-            * [Status Effects](mechanics/actions/effects/status_effects)
-            * [Duration](mechanics/actions/effects/duration)
-            * [Area of Effect](mechanics/actions/effects/area_of_effect)
-            * [Damage](mechanics/actions/effects/damage)
-                * [Damage Types](mechanics/actions/effects/damage/damage_types)
-                * [Damage Reduction](mechanics/actions/effects/damage/damage_reduction)
-            * [Resistance](mechanics/actions/effects/resistance)
-            * [Immunity](mechanics/actions/effects/immunity)
+    * [[Actions]]
+        * [[Action Types]]
+        * [[Basic Actions]]
+        * [[Attacks]]
+            * [[Weapon Attacks]]
+                * [[Sneak Attack]]
+            * [[Melee Attacks]]
+            * [[Ranged Weapon Attacks]]
+        * [[Conditions]]
+        * [[Range]]
+            * [[Weapon Range]]
+            * [[Melee Range]]
+        * [[Cooldown]]
+        * [[Action Speed]]
+        * [[Effects]]
+            * [[Buffs]]
+            * [[Status Effects]]
+            * [[Duration]]
+            * [[Area of Effect]]
+            * [[Damage]]
+                * [[Damage Types]]
+                * [[Damage Reduction]]
+            * [[Resistance]]
+            * [[Immunity]]
     * Weapons
-        * [Dual Wielding](mechanics/weapons/dual_wield)
-        * [Reach](mechanics/weapons/reach)
-        * [Natural Weapons](mechanics/weapons/natural_weapons)
-            * [Unarmed](mechanics/weapons/natural_weapons/unarmed)
-    * [Modifiers](mechanics/modifiers)
-    * [Turn System](mechanics/turn_system)
-        * [Segments](mechanics/turn_system/segments)
-    * [Light](mechanics/light)
-        * [Light Sources](mechanics/light/light_sources)
-        * [Low Light](mechanics/light/low_light)
-    * [Awareness](mechanics/awareness)
-        * [Stealth](mechanics/awareness/stealth)
-        * [Detection](mechanics/awareness/detection)
-        * [Awareness Decay](mechanics/awareness/awareness_decay)
-        * [Stimuli](mechanics/awareness/stimuli)
-            * [Motion](mechanics/awareness/stimuli/motion)
-            * [Visibility](mechanics/awareness/stimuli/visibility)
-            * [Sound](mechanics/awareness/stimuli/sound)
-            * [Arcane Resonance](mechanics/awareness/stimuli/arcane_resonance)
-    * [Leveling Up](mechanics/levelup)
+        * [[Dual Wielding]]
+        * [[Reach]]
+        * [[Natural Weapons]]
+            * [[Unarmed]]
+    * [[Modifiers]]
+    * [[Turn System]]
+        * [[Segments]]
+    * [[Light]]
+        * [[Light Sources]]
+        * [[Low Light]]
+    * [[Awareness]]
+        * [[Stealth]]
+        * [[Detection]]
+        * [[Awareness Decay]]
+        * [[Stimuli]]
+            * [[Motion]]
+            * [[Visibility]]
+            * [[Sound]]
+            * [[Arcane Resonance]]
+    * [[Leveling Up]]
     * Class Mechanics    
-        * [Multiclassing](mechanics/class/multiclassing)
-    * [Temples](mechanics/temples)
-        * [Desecration](mechanics/temples/desecration)
-    * [The Sunstone](mechanics/the_sunstone)
+        * [[Multiclassing]]
+    * [[Temples]]
+        * [[Desecration]]
+    * [[The Sunstone]]
         

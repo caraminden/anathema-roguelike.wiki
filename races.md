@@ -4,17 +4,17 @@ When a player creates their character one of the first choices is the race of th
 
 Most racial properties fall into the following categories
 
-* [Size](mechanics/size)
-* [Attributes](attributes)
-* [Abilities](perks/abilities)
+* [[Size]]
+* [[Attributes]]
+* [[Abilities]]
 
 A players character can be created as any of the following races:
 
-* [Human](races/human)
-* [Halfling](races/halfling)
-* [Dwarf](races/dwarf)
-* [Grey Orc](races/grey_orc)
-* [High Elf](races/high_elf)
-* [Dark Elf](races/dark_elf)
-* [Gnome](races/gnome)
-* [Kobold](races/kobold)
+* [[Human]]
+* [[Halfling]]
+* [[Dwarf]]
+* [[Grey Orc]]
+* [[High Elf]]
+* [[Dark Elf]]
+* [[Gnome]]
+* [[Kobold]]

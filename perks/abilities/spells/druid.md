@@ -1,33 +1,33 @@
 # Druid Spell List #
 
-[Level 1 Druid Spells](druid/level_1)
+[[Level 1 Druid Spells]]
 
-* [Track](druid/track)
-* [Overgrowth](druid/overgrowth)
-* [Vigor](druid/vigor)
-* [Might](druid/might)
+* [[Track]]
+* [[Overgrowth]]
+* [[Vigor]]
+* [[Might]]
 
-[Level 2 Druid Spells](druid/level_2)
+[[Level 2 Druid Spells]]
 
-* [Insight](druid/insight)
-* [Vigilance](druid/vigilance)
-* [Freedom of Movement](druid/freedom_of_movement)
-* [Gust of Wind](druid/gust_of_wind)
+* [[Insight]]
+* [[Vigilance]]
+* [[Freedom of Movement]]
+* [[Gust of Wind]]
 
-[Level 3 Druid Spells](druid/level_3)
+[[Level 3 Druid Spells]]
 
-* [Grace](druid/grace)
-* [Celerity](druid/celerity)
-* [Grasping Vines](grasping_vines)
-* [Obscuring Fog](druid/obscuring_fog)
+* [[Grace]]
+* [[Celerity]]
+* [[Grasping Vines]]
+* [[Obscuring Fog]]
 
-[Level 4 Druid Spells](druid/level_4)
+[[Level 4 Druid Spells]]
 
-* [Lightning Leap](druid/lightning_leap)
-* [Flash Freeze](druid/flash_freeze)
-* [Nature's Remedy](druid/natures_remedy)
+* [[Lightning Leap]]
+* [[Flash Freeze]]
+* [[Nature's Remedy]]
 
-[Level 5 Druid Spells](druid/level_5)
+[[Level 5 Druid Spells]]
 
-* [Restoration](druid/restoration)
-* [Barkskin](druid/barkskin)
+* [[Restoration]]
+* [[Barkskin]]

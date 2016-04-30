@@ -1,24 +1,24 @@
 # Shadow Spell List #
 
-[Level 1 Shadow Spells](shadow/level_1)
+[[Level 1 Shadow Spells]]
 
-* [Shadow Clone](shadow/shadow_clone)
-* [Animate Shadows](shadow/animate_shadows)
-* [Ensnaring Shades](shadow/ensnaring_shades)
+* [[Shadow Clone]]
+* [[Animate Shadows]]
+* [[Ensnaring Shades]]
 
-[Level 2 Shadow Spells](shadow/level_2)
+[[Level 2 Shadow Spells]]
 
-* [Shadowflame](shadow/shadowflame)
-* [Penumbra Step](shadow/penumbra_step)
-* [Darklight](shadow/darklight)
+* [[Shadowflame]]
+* [[Penumbra Step]]
+* [[Darklight]]
 
-[Level 3 Shadow Spells](shadow/level_3)
+[[Level 3 Shadow Spells]]
 
-* [Darkbolt](shadow/darkbolt)
-* [Shadow Form](shadow/shadow_form)
-* [Dark Vision](shadow/dark_vision)
+* [[Darkbolt]]
+* [[Shadow Form]]
+* [[Dark Vision]]
 
-[Level 4 Shadow Spells](shadow/level_4)
+[[Level 4 Shadow Spells]]
 
-* [Utter Dark](shadow/utter_dark)
-* [Umbral Aura](shadow/ubmral_aura)
+* [[Utter Dark]]
+* [[Umbral Aura]]
