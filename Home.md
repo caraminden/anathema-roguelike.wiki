@@ -54,7 +54,7 @@ Once you have reclaimed all of Nyx’s lost strength and released her people fro
         * [[Monk]]
     * [[Perks]]
         * [[Masteries]]
-            * [[Spell Casting Mastery]]
+            * [[Spell Mastery]]
             * [[Potion Mastery]]
             * [[Shapeshifting Mastery]]
             * [[Weapon Masteries]]
