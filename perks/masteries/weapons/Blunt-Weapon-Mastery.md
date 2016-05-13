@@ -2,8 +2,8 @@
 
 Mastery Level | Benefits
 :-- | :--
-1 | +2 [[Weapon Damage]] with [[Blunt Weapons]]
-2 | +1 [[Sneak Attack Damage Multiplier]] with [[Blunt Weapons]]
-3 | +2 [[Weapon Damage]] with [[Blunt Weapons]], [[Stun]]
-4 | +1 [[Sneak Attack Damage Multiplier]] with [[Blunt Weapons]]
-5+ | +2 [[Weapon Damage]] with [[Blunt Weapons]]
+1 | 20% reduced endurance cost of [[Attacks]] with [[Blunt Weapons]]
+2 | 15% reduced endurance cost of [[Attacks]] with [[Blunt Weapons]]
+3 | 15% reduced endurance cost of [[Attacks]] with [[Blunt Weapons]]
+4 | 10% reduced endurance cost of [[Attacks]] with [[Blunt Weapons]]
+5+ | 5% reduced endurance cost of [[Attacks]] with [[Blunt Weapons]], 5% increased [[Melee Damage]] with [[Blunt Weapons]]
