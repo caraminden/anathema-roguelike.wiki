@@ -4,7 +4,7 @@ Leather is a basic and well rounded [Material](Materials) with no particular str
 
 [Slot](Equipment Slots) | [[Concealment]] | [[Veil]] | [[Attenuation]] | [[Weight]]
 :-- | :-- | :-- | :-- | :--
-[Helm](Helms) | 100 | 100 | 100 | 10
-[Chest Armor](Chest Armors) | 100 | 100 | 100 | 10
-[[Pants]] | 100 | 100 | 100 | 10
-[[Boots]] | 100 | 100 | 100 | 10
+Leather [Helm](Helms) | 10 | 20 | 10 | 2
+Leather [Chest Armor](Chest Armors) | 20 | 15 | 15 | 5
+Leather [[Pants]] | 15 | 15 | 15 | 3
+Leather [[Boots]] | 15 | 10 | 20 | 3
