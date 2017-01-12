@@ -9,7 +9,7 @@ You have an affinity for a specific type of [[Long Blade]], the Katana.
 If you are wielding a Katana and no other weapon you gain the following bonuses:
 
 * 10% increased [[Action Speed]] to [[Weapon Attacks]]
-* +1 [[Sneak Attack Damage Multiplier]]
+* +1 [[Sneak Attack Damage Bonus]]
 
 ## Ninja Level Bonus ##
 

@@ -2,7 +2,7 @@
 
 ## Story ##
 
-You are the Champion of Darkness, chosen warrior of Nyx, Goddess of Night. Throughout your homeland of Umbra, the plane of shadow, invaders have begun to build [[Temples]] honoring Sol, God of the Sun, and foe to all who dwell in shadow.  This incursion into Umbra, the heart of Nyx’s power, has greatly weakened her. In order to help you stand against her enemies, she has agreed to imbue you with what power she can spare.
+You have just been named Champion of Darkness, chosen warrior of Nyx, Goddess of Night. Throughout your homeland of Umbra, the plane of shadow, invaders have been building [[Temples]] honoring Sol, God of the Sun and foe to all who dwell in shadow. Nyx has been greatly weakened by this incursion into Umbra, and each Champion of Darkness called to her service before you has fallen in thier fight to stem the tide of the coming dawn. In order to help you stand against her enemies, she has agreed to imbue you with what power she can spare in the hope that you will succeed where those who came before you have failed.
 
 Sol’s worshipers have begun to channel the influence he has gained from these [[Temples]] to power the [[Sunstone]], a horrifying artifact with the power to vanquish shadow forever, destroying Nyx, and plunging Umbra into eternal light. You must save your home, and your god, from this a terrible fate. You alone do not have the strength to face this army in direct combat. You hope that through stealth, guile, and the cover of the remaining darkness, you can prevail. 
 
@@ -10,7 +10,7 @@ You must travel across the dangerous landscape of Umbra to stop these profane [[
 
 ## Starting the Game ##
 
-After [[Character Creation]], Nyx teleports you to to a region of Umbra which has had recent reports of enemy activity. Search for the [[Temple]] and attempt to kill any of Sol's [[Zealots]] or [[Champions]] you encounter along the way if you can. Sol's worshipers not the only threats you must worry about, while Nyx has managed to protect you from the corrupting influence of Sol's [[Temples]], the rest of the inhabitants of Umbra in the area will have become [[Thralls]] to Sol's power, and will attempt to kill you on sight. Once you [[Desecrate]] the [[Temple]] they will be freed, and Nyx will have the strength to grant you a [[Level]] and send you to the next area.
+After [[Character Creation]], Nyx teleports you to to a region of Umbra which has had recent reports of enemy activity. Search for the [[Temple]] and attempt to kill any of Sol's [[Zealots]] or [[Champions]] you encounter along the way if you can. Sol's worshipers not the only threats you must worry about, while Nyx has managed to protect you from the corrupting influence of Sol's [[Temples]], the rest of the inhabitants of Umbra in the area will have become [[Thralls]] to Sol's power, and will attempt to kill you on sight. Once you [[Desecrate]] the [[Temple]] they will be freed, and Nyx will have the strength to grant you enough knowledge and power to gain a [[Level]] in the [[Class]] of your choice and send you to the next area.
 
 ## Winning the Game ##
 
@@ -33,14 +33,14 @@ Once you have reclaimed all of Nyx’s lost strength and released her people fro
                 * [[Fatigued]]
         * Detection Avoidance
             * [[Concealment]]
-            * [[Damping]]
+            * [[Attenuation]]
             * [[Veil]]
         * Senses
             * [[Vision]]
             * [[Hearing]]
-            * [[Magic Sensitivity]]
+            * [[Sense Magic]]
         * [[Weapon Damage]]
-        * [[Sneak Attack Damage Multiplier]]
+        * [[Sneak Attack Damage Bonus]]
 * Players
     * [[Classes]]
         * [[Rogue]]
@@ -105,7 +105,7 @@ Once you have reclaimed all of Nyx’s lost strength and released her people fro
     * [[Thralls]]
     * [[Zealots]]
     * [[Champions]]
-    * [[Traits]]
+    * [[Enchantments]]
         * [[Identification]]
 * [[Environment]]
     * [[Wall]]
@@ -153,13 +153,11 @@ Once you have reclaimed all of Nyx’s lost strength and released her people fro
     * [[Light]]
         * [[Light Sources]]
         * [[Low Light]]
-    * [[Awareness]]
-        * [[Stealth]]
+    * [[Stealth]]
         * [[Detection]]
-        * [[Awareness Decay]]
+        * [[Visibility]]
         * [[Stimuli]]
             * [[Motion]]
-            * [[Visibility]]
             * [[Sound]]
             * [[Arcane Resonance]]
     * [[Leveling Up]]

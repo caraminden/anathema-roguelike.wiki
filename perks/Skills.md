@@ -1,6 +1,6 @@
 # Skills #
 
-Skills are a kind of [[Perk]] that cannot be specialized in, a character either has the Skill, or they do not. Skills grant passive bonuses which are ussually improved by either an [[Attribute]] or levels in a particular [[Class]]
+Skills are a kind of [[Perk]] that cannot be specialized in, a character either has the Skill, or they do not. Skills grant passive bonuses which are ussually improved by either an [[Attribute]] or levels in a particular [[Class]]. Gaining a Skill from multiple sources has no effect.
 
 ## List of Skills ##
 

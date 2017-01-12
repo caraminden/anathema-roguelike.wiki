@@ -21,5 +21,5 @@ Fixate will last until canceled, the character attacks the target, or the charac
 [[Specialization]] Level | Benefit
 :-- | :--
 1 | -1 [[Endurance]] Cost per [[Segment]] 
-2 | +1 [[Sneak Attack Damage Multiplier]] to the Fixated target
+2 | +1 [[Sneak Attack Damage Bonus]] to the Fixated target
 3 | -1 [[Endurance]] Cost per [[Segment]]

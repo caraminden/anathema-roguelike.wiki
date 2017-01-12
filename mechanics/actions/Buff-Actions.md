@@ -4,6 +4,6 @@ A Buff Action is a type of [[Action]] that grants a [[Buff]] to the character th
 
 Along with all the normal properties of an [[Action]] Buff Actions have some additional properties.
 
-## Additional Properties of Targeted Actions ##
+## Additional Properties of Buff Actions ##
 
 * [[Duration]]

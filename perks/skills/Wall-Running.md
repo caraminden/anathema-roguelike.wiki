@@ -6,7 +6,7 @@ Grants a 20% [[Action Speed]] bonus to [[Movement]] if you are adjacent to a [[W
 
 If you make a [[Leaping Strike]] while adjacent to a [[Wall]], your [[Leaping Strike]] will gain:
 
-* +1 [[Sneak Attack Damage Multiplier]]
+* +1 [[Sneak Attack Damage Bonus]]
 * +5 [[Weapon Damage]]
 
 ## Agility Bonus ##

@@ -13,9 +13,9 @@ Statistics are any property of a character that can be represented by a number.
     * [[Endurance]]
 * Detection Avoidance
     * [[Concealment]]
-    * [[Damping]]
+    * [[Attenuation]]
     * [[Veil]]
 * Senses
     * [[Vision]]
     * [[Hearing]]
-    * [[Magic Sensitivity]]
+    * [[Sense Magic]]

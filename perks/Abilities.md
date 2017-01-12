@@ -1,6 +1,6 @@
 # Abilities #
 
-Abilities are granted to a character by their [[Race]] or [[Class]] levels
+Abilities are granted to a character by their [[Class]] levels
 
 There are 4 categories of abilities
 
@@ -15,7 +15,7 @@ There are 4 categories of abilities
      * [[Poisons]]
      * [[Bombs]]
 
-Abilities often have one or more costs associated with it, some will be [[Loud]], others will require [[Motion]] to perform, which could be perceived by your enemies, while [[Spells]] and [[Potions]] will increase your characters [[Arcane Resonance]]. All Abilities will take some amount of time to perform.
+Abilities often have one or more costs associated with it, some will be [[Loud]], others will require [[Motion]] to perform, while others, like [[Spells]] and [[Elixirs]], will increase your characters [[Arcane Resonance]]. All Abilities will also take some amount of time to perform.
 
 ## Specialization ##
 

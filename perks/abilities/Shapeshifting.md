@@ -4,7 +4,7 @@ Shapeshifting is a category of [[Perks]] that allow you to take on the physical 
 
 While in a Shapeshift form:
 
- * You do not gain any [[Concealment]] or [[Damping]] from the [[Items]] you are wearing, but any other benefits those [[Items]] will still apply.
+ * You do not gain any [[Concealment]] or [[Attenuation]] from the [[Items]] you are wearing, but any other benefits those [[Items]] will still apply.
 * Your [[Weapon]] will be replaced by a [[Natural Weapon]] such as claws or a bite
 * You cannot cast [[Spells]] unless you have [[Animalistic Casting]]
 

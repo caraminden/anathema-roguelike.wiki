@@ -1,6 +1,6 @@
 # Equipment Slots #
 
-Equipment Slots are the places a character can [[Equip Items]] to. Each slot has a specific type of [[Item]] that can be [[Equipped]] to it.
+Equipment Slots are the places a character can [Equip Items](Equip Item) to. Each slot has a specific type of [[Item]] that can be [Equipped](Equip Item) to it.
 
 ## List of Equipment Slots ##
 
@@ -10,6 +10,4 @@ Equipment Slots are the places a character can [[Equip Items]] to. Each slot has
 * Head
 * Legs
 * Feet
-* Hands
-* Fingers
 * Neck

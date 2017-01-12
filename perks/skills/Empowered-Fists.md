@@ -28,11 +28,11 @@ Your punches cause blasts of pure force to slam into your opponents from a short
 
 Grants [[Reach] with [Unarmed]]
 
-30% penalty to [[Damping]] of [[Melee Attacks]] with [[Unarmed]]
+30% penalty to [[Attenuation]] of [[Melee Attacks]] with [[Unarmed]]
 
 ### Monk Level Bonus ###
 
-Each [[Monk]] Level reduces the [[Damping]] penalty by 1%
+Each [[Monk]] Level reduces the [[Attenuation]] penalty by 1%
 
 ---------
 

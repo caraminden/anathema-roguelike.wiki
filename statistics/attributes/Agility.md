@@ -6,9 +6,9 @@ Agility represents a characters physical speed and dexterity, Agility grants cha
 
 Each point of Agility grants 1% [[Action Speed]]
 
-## Concealment ##
+## Sound Generation ##
 
-Agility increases a characters [[Concealment]] by 5% per point of Agility
+Agility improves a characters ability to maintain thier silence while performing [[Actions]], increasing your [[Attenuation]] by 5 per point of Agility
 
 ## Skills Improved By Agility ##
 

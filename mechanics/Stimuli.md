@@ -4,4 +4,4 @@ Every [[Action]] a character takes will generate some amount of one or more of t
 
 * [[Motion]]
 * [[Sound]]
-* [[Magic Aura]]
+* [[Arcane Resonance]]

@@ -14,12 +14,12 @@ Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Genera
 
 Deals [[Weapon Damage]].
 
-+2 [[Sneak Attack Damage Multiplier]] with Assassinate.
++2 [[Sneak Attack Damage Bonus]] with Assassinate.
 
 ## Benefits of Specialization ##
 
 [[Specialization]] Level | Benefit
 :-- | :--
 1 | +4 [[Weapon Damage]] with Assassinate.
-2 | +1 [[Sneak Attack Damage Multiplier]] with Assassinate.
+2 | +1 [[Sneak Attack Damage Bonus]] with Assassinate.
 3 | +4 [[Weapon Damage]] with Assassinate.
