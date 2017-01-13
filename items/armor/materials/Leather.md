@@ -1,6 +1,6 @@
 # Leather #
 
-Leather is a basic and well rounded [Material](Materials) with no particular strengths or drawbacks
+Leather is a basic and well rounded [Material](Armor Materials) with no particular strengths or drawbacks
 
 [Slot](Equipment Slots) | [[Concealment]] | [[Veil]] | [[Attenuation]] | [[Weight]]
 :-- | :-- | :-- | :-- | :--

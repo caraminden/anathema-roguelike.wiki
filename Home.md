@@ -1,8 +1,8 @@
-# Roguelike Documentation
+# Anathema Manual
 
 ## Story ##
 
-You have just been named Champion of Darkness, chosen warrior of Nyx, Goddess of Night. Throughout your homeland of Umbra, the plane of shadow, invaders have been building [[Temples]] honoring Sol, God of the Sun and foe to all who dwell in shadow. Nyx has been greatly weakened by this incursion into Umbra, and each Champion of Darkness called to her service before you has fallen in thier fight to stem the tide of the coming dawn. In order to help you stand against her enemies, she has agreed to imbue you with what power she can spare in the hope that you will succeed where those who came before you have failed.
+You have just been named Champion of Darkness, chosen warrior of Nyx, Goddess of Night. Throughout your homeland of Umbra, the plane of shadow, invaders have been building [[Temples]] honoring Sol, God of the Sun and foe to all who dwell in shadow. Nyx has been greatly weakened by this incursion into Umbra, and each Champion of Darkness called to her service before you has fallen in their fight to stem the tide of the coming dawn. In order to help you stand against her enemies, Nyx has agreed to imbue you with what power she can spare in the hope that you will succeed where those who came before you have failed.
 
 Sol’s worshipers have begun to channel the influence he has gained from these [[Temples]] to power the [[Sunstone]], a horrifying artifact with the power to vanquish shadow forever, destroying Nyx, and plunging Umbra into eternal light. You must save your home, and your god, from this a terrible fate. You alone do not have the strength to face this army in direct combat. You hope that through stealth, guile, and the cover of the remaining darkness, you can prevail. 
 
@@ -57,6 +57,7 @@ Once you have reclaimed all of Nyx’s lost strength and released her people fro
             * [[Spell Mastery]]
             * [[Potion Mastery]]
             * [[Shapeshifting Mastery]]
+            * [[Throwing Mastery]]
             * [[Weapon Masteries]]
                 * Melee Weapon Masteries
                     * [[Short Blades|Short Blade Mastery]]
@@ -67,7 +68,6 @@ Once you have reclaimed all of Nyx’s lost strength and released her people fro
                 * Ranged Weapon Masteries
                     * [[Bows|Bow Mastery]]
                     * [[Crossbows|Crossbow Mastery]]
-                    * [[Throwing Weapons|Throwing Weapon Mastery]]
             * [[Dual Wield Mastery]]
         * [[Abilities]]
             * [[Techniques]]

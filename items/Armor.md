@@ -7,11 +7,11 @@ There are 4 types of Armor that each correspond to an [[Equipment Slot]]:
 * [[Pants]]
 * [[Boots]]
 
-Unfortunately due to the supernatural power of the enemies you will face in your quest, no form of armor provides any useful amount of protection against [[Damage]] taken, but the Armor you wear is still vital to your survival. Each piece of Armor has [[Concealment]], [[Attenuation]], [[Veil]], and [[Weight]] the amount of these stats each piece of Armor will grant are based on several factors:
+Unfortunately due to the supernatural power of the enemies you will face in your quest, no form of armor provides any useful amount of protection against [[Damage]] taken, but the Armor you wear is still vital to your survival. Each piece of Armor has [[Concealment]], [[Veil]], [[Attenuation]], and [[Weight]] the amount of these [[Statistics]] each piece of Armor has is based on several factors:
 
-* Type of Armor
+* The type of Armor
 * The [Material](Armor Material) of the Armor
-* The Armor may be either [[Mastercrafted]] or [[Shoddy]]
+* If the Armor is [[Mastercrafted]] or [[Shoddy]]
 
 ## Examples ##
 

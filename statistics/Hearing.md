@@ -1,6 +1,6 @@
 # Hearing #
 
-Hearing is a statistic that improves your ability to [[Detect]] [Sounds](Sound). Hearing is improved by a character's [[Perception]] and can also be increased by certain [[Perks]] and some [[Magic Items]].  While Hearing is generally less informative than [[Vision]] or [[Sense Magic]], it still provides useful information which can be used to inform how a character uses thier other senses to gain more information about an enemy.
+Hearing is a statistic that improves your ability to [[Detect]] [Sounds](Sound). Hearing is improved by a character's [[Perception]] and can also be increased by certain [[Perks]] and some [[Magic Items]].  While Hearing is generally less informative than [[Vision]] or [[Sense Magic]], it still provides useful information which can be used to inform how a character uses their other senses to gain more information about an enemy.
 
 ## Properties of Hearing ##
 

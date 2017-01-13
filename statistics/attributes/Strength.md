@@ -6,7 +6,7 @@ Strength represents a characters physical ability to generate force and carry he
 [[Weapon Damage]] with [[Melee Weapons]] is increased by 5% per point of Strength.
 
 ## Weight ##
-Strength reduces a characters effective weight by 5% per point of Strength
+Strength reduces a characters effective [[Weight]] by 5% per point of Strength
 
 ## Range ##
 A character's [[Range]] with [[Bows]], [[Thrown Weapons]] and [[Bombs]] is based on Strength.

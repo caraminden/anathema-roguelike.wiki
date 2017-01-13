@@ -4,7 +4,7 @@ When a character casts a [Spell](Spells) (or uses some [[Elixirs]]) they must dr
 
 Any kind of ongoing magical effect on a character, such as those caused by some [[Spells]], [[Elixirs]], or [[Magic Items]], will generate a baseline amount of Arcane Resonance.
 
-If a [Spell](Spells) caster gets themselves into a bad situation, and casts many powerful [[Spells]] in an effort to solve thier immediate problems, they may succeed in the short term, but at the risk of alerting many more enemies to their presence, and potentially needing to wait a very long time until they are no longer emanating such an obvious aura of magic.
+If a [Spell](Spells) caster gets themselves into a bad situation, and casts many powerful [[Spells]] in an effort to solve their immediate problems, they may succeed in the short term, but at the risk of alerting many more enemies to their presence, and potentially needing to wait a very long time until they are no longer emanating such an obvious aura of magic.
 
 ## Detecting Arcane Resonance ##
 

@@ -13,4 +13,3 @@ Weapon Masteries increase your ability to do damage with the specified [[Weapon|
 * Ranged Weapon Masteries
     * [[Bows|Bow Mastery]]
     * [[Crossbows|Crossbow Mastery]]
-    * [[Throwing Weapons|Throwing Weapon Mastery]]
