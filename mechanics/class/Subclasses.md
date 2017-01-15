@@ -4,11 +4,11 @@ Some classes come in multiple versions, these are called Subclasses. A Subclass 
 
 **Example:**
 
-If character first takes a level in Illusionist, a [[Wizard]] Subclass, they cannot take subsequent levels in the Enchanter Subclass of [[Wizard]], they can either continue to take Illusionist [[Wizard]] levels, or take levels in any other class.
+If character first takes a level in Illusionist, a [[Inquisitor]] Subclass, they cannot take subsequent levels in the Enchanter Subclass of [[Inquisitor]], they can either continue to take Illusionist [[Inquisitor]] levels, or take levels in any other class.
 
 ## List of Subclasses ##
 
-* [[Wizard]]
+* [[Inquisitor]]
     * Illusionist
     * Enchanter
 * [[Druid]]

@@ -10,7 +10,7 @@ Skills are a kind of [[Perk]] that cannot be specialized in, a character either 
     * [[Light Step]]
     * [[Evasion]]
     * [[Treasure Seeker]]
-* [[Wizard]]
+* [[Inquisitor]]
     * [[Discipline]]
     * [[Attunement]]
 * [[Shadow]]

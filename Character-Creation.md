@@ -14,7 +14,7 @@ After [[Attribute|Attributes]] Allocation, you must pick a starting [[Class|Clas
 
 * [[Rogue]]
 * [[Ninja]]
-* [[Wizard]]
+* [[Inquisitor]]
 * [[Alchemist]]
 * [[Shadow]]
 * [[Assassin]]

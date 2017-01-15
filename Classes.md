@@ -4,7 +4,7 @@ Every time a character levels up they get to pick from one of the following clas
 
 * [[Rogue]]
 * [[Ninja]]
-* [[Wizard]]
+* [[Inquisitor]]
 * [[Alchemist]]
 * [[Shadow]]
 * [[Assassin]]

@@ -6,4 +6,4 @@ You make take levels in as many different [[Classes]] as you want, although usua
 
 **Example:**
 
-If you take your first 5 levels as a [[Rogue]], then decide to take your 6th level as a [[Wizard]], instead of gaining the [[Perks]] of a 6th level [[Rogue]], you would gain the [[Perks]] of a 1st level [[Wizard]].
+If you take your first 5 levels as a [[Rogue]], then decide to take your 6th level as a [[Inquisitor]], instead of gaining the [[Perks]] of a 6th level [[Rogue]], you would gain the [[Perks]] of a 1st level [[Inquisitor]].

@@ -4,7 +4,7 @@ Cold Iron is magically forged to be lighter than most metals and exceptional at 
 
 [Slot](Equipment Slots) | [[Concealment]] | [[Veil]] | [[Attenuation]] | [[Weight]]
 :-- | :-- | :-- | :-- | :--
-Cold Iron [Helm](Helms) | 4 | 40 | -5 | 2
-Cold Iron [Chest Armor](Chest Armors) | 8 | 30 | -8 | 5
-Cold Iron [[Pants]] | 5 | 30 | -8 | 3
-Cold Iron [[Boots]] | 5 | 25 | -15 | 3
+Cold Iron [Helm](Helms) | 5 | 40 | -5 | 2
+Cold Iron [Chest Armor](Chest Armors) | 10 | 30 | -7.5 | 5
+Cold Iron [[Pants]] | 7.5 | 30 | -7.5 | 3
+Cold Iron [[Boots]] | 7.5 | 20 | -10 | 3

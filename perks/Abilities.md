@@ -7,7 +7,7 @@ There are 4 categories of abilities
 * [[Techniques]]
 * [[Shapeshifting]]
 * [[Spells]]
-     * [[Wizard Spells]]
+     * [[Inquisitor Spells]]
      * [[Shadow Spells]]
      * [[Druid Spells]]
 * [[Potions]]

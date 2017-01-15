@@ -4,7 +4,7 @@ Plate is a basic, but extremely heavy armor made of steel, it has very high [[Ve
 
 [Slot](Equipment Slots) | [[Concealment]] | [[Veil]] | [[Attenuation]] | [[Weight]]
 :-- | :-- | :-- | :-- | :--
-Plate [Helm](Helms) | 4 | 35 | -8 | 5
-Plate [Chest Armor](Chest Armors) | 8 | 25 | -10 | 10
-Plate [[Pants]] | 5 | 25 | -10 | 7
-Plate [[Boots]] | 5 | 20 | -20 | 7
+Plate [Helm](Helms) | 4 | 35 | -7.5 | 4
+Plate [Chest Armor](Chest Armors) | 8 | 26.25 | -11.25 | 10
+Plate [[Pants]] | 6 | 26.25 | -11.25 | 6
+Plate [[Boots]] | 6 | 17.5 | -15 | 6

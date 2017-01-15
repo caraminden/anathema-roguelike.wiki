@@ -4,7 +4,7 @@ Blacksteel is an extremely heavy armor, and like [[Plate]] it has very high [[Ve
 
 [Slot](Equipment Slots) | [[Concealment]] | [[Veil]] | [[Attenuation]] | [[Weight]]
 :-- | :-- | :-- | :-- | :--
-Blacksteel [Helm](Helms) | 15 | 35 | -8 | 5
-Blacksteel [Chest Armor](Chest Armors) | 25 | 25 | -10 | 10
-Blacksteel [[Pants]] | 20 | 25 | -10 | 7
-Blacksteel [[Boots]] | 20 | 20 | -20 | 7
+Blacksteel [Helm](Helms) | 15 | 35 | -7.5 | 4
+Blacksteel [Chest Armor](Chest Armors) | 30 | 26.25 | -11.25 | 10
+Blacksteel [[Pants]] | 22.25 | 26.25 | -11.25 | 6
+Blacksteel [[Boots]] | 22.25 | 17.5 | -15 | 6

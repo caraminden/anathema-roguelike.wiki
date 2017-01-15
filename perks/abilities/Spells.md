@@ -5,12 +5,12 @@ Spells are a type of [[Ability]], casting Spells will increase a characters [[Ar
 ## Spell Lists ##
 Each spell in the game can be found on one of the following Spell Lists
 
-* [[Wizard Spell List]]
+* [[Inquisitor Spell List]]
 * [[Shadow Spell List]]
 * [[Druid Spell List]]
 
-But that doesn't mean that only [[Wizards]], [[Shadows]], and [[Druid]]. [[Assassins]] gain low level access to the [[Shadow Spell List]] and [[Rangers]] gain low level access to the [[Druid Spell List]]. Also the remaining [[Classes]] can gain Spells via [[Multiclassing]] into one of these [[Classes]].
+But that doesn't mean that only [[Inquisitors]], [[Shadows]], and [[Druid]]. [[Assassins]] gain low level access to the [[Shadow Spell List]] and [[Rangers]] gain low level access to the [[Druid Spell List]]. Also the remaining [[Classes]] can gain Spells via [[Multiclassing]] into one of these [[Classes]].
 
 ## Spell Level ##
-Each Spell in the Spell Lists have a level, so a Spell might be a level 2 Wizard Spell, or a level 1 Shadow Spell. When a character is granted a Spell, they may choose to learn or [[Specialize]] in any Spell from the specified Spell List at the specified level.
+Each Spell in the Spell Lists have a level, so a Spell might be a level 2 Inquisitor Spell, or a level 1 Shadow Spell. When a character is granted a Spell, they may choose to learn or [[Specialize]] in any Spell from the specified Spell List at the specified level.
 
