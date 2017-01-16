@@ -4,7 +4,7 @@ Iridium is the heaviest [[Metal]] known to exist, far to heavy to use to craft [
 
 ## Iridium Weapons ##
 
-Weapon | [[Weapon Speed]] | [Damage](Weapon Damage) | [Weight](Weapon Weight)
+Weapon | [Base Speed](Base Weapon Speed) | [Base Damage](Base Weapon Damage) | [Weight](Weapon Weight)
 :-- | :-- | :-- | :--
 Iridium [Knife](Knives) | 0.5 | 20 | 2
 Iridium [Dagger](Daggers) | 0.75 | 25 | 3

@@ -10,6 +10,10 @@ Each point of Agility grants 1% [[Action Speed]]
 
 Agility improves a characters ability to maintain their silence while performing [[Actions]], increasing your [[Attenuation]] by 5 per point of Agility
 
+## Accuracy ##
+
+A character's [[Accuracy]] is increased by 2 per point of Agility.
+
 ## Skills Improved By Agility ##
 
 * [[Light Step]]

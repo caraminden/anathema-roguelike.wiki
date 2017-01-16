@@ -39,8 +39,9 @@ Once you have reclaimed all of Nyx’s lost strength and released her people fro
             * [[Vision]]
             * [[Hearing]]
             * [[Sense Magic]]
+        * [[Accuracy]]
         * [[Weapon Damage]]
-        * [[Sneak Attack Damage Bonus]]
+        * [[Weapon Speed]]
 * Players
     * [[Classes]]
         * [[Rogue]]

@@ -1,10 +1,10 @@
 # Steel #
 
-Steel is a strong, heavy [[etal]] used to make [[Weapons]]. Steel [[Weapons]] deal similar [Damage](Weapon Damage) to [[Iron]] [[Weapons]], but are even heavier.
+Steel is a strong, heavy [[etal]] used to make [[Weapons]]. Steel [[Weapons]] deal similar [Base Damage](Base Weapon Damage) to [[Iron]] [[Weapons]], but are even heavier.
 
 ## Steel Weapons ##
 
-Weapon | [[Weapon Speed]] | [Damage](Weapon Damage) | [Weight](Weapon Weight)
+Weapon | [Base Speed](Base Weapon Speed) | [Base Damage](Base Weapon Damage) | [Weight](Weapon Weight)
 :-- | :-- | :-- | :--
 Steel [Knife](Knives) | 0.5 | 15 | 1.5
 Steel [Dagger](Daggers) | 0.75 | 18.75 | 2.25

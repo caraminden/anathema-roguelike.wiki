@@ -4,7 +4,7 @@ Bronze is the most basic [[Metal]] used to make [[Weapons]], it is an alloy of c
 
 ## Bronze Weapons ##
 
-Weapon | [[Weapon Speed]] | [Damage](Weapon Damage) | [Weight](Weapon Weight)
+Weapon | [Base Speed](Base Weapon Speed) | [Base Damage](Base Weapon Damage) | [Weight](Weapon Weight)
 :-- | :-- | :-- | :--
 Bronze [Knife](Knives) | 0.5 | 10 | 1
 Bronze [Dagger](Daggers) | 0.75 | 12.5 | 1.5

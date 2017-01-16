@@ -2,7 +2,7 @@
 
 Weapons are the set of [[Items]] that can be [Equiped](Equip Item) to the Primary Weapon or Secondary Weapon [[Equipment Slots]]
 
-Each Weapon has [Damage](Weapon Damage), [[Weapon Speed]], and [Weight](Weapon Weight). The amount of these [[Statistics]] each Weapon has are based on several factors:
+Each Weapon has [Damage](Weapon Damage), [Base Speed](Base Weapon Speed), and [Weight](Weapon Weight). The amount of these [[Statistics]] each Weapon has are based on several factors:
 
 * The type of Weapon
 * The [Material](Weapon Material) of the Weapon

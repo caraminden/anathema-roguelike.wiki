@@ -1,10 +1,10 @@
 # Mithril #
 
-Mithril is an inherently magical [[Metal]] that is extremely light and strong, Mithril [[Weapons]] can deal high amounts of [Damage](Weapon Damage) while barely burdening the wielder at all.
+Mithril is an inherently magical [[Metal]] that is extremely light and strong, Mithril [[Weapons]] can deal high amounts of [Base Damage](Base Weapon Damage) while barely burdening the wielder at all.
 
 ## Mithril Weapons ##
 
-Weapon | [[Weapon Speed]] | [Damage](Weapon Damage) | [Weight](Weapon Weight)
+Weapon | [Base Speed](Base Weapon Speed) | [Base Damage](Base Weapon Damage) | [Weight](Weapon Weight)
 :-- | :-- | :-- | :--
 Mithril [Knife](Knives) | 0.5 | 20 | 0.3
 Mithril [Dagger](Daggers) | 0.75 | 25 | 0.45

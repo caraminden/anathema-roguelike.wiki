@@ -4,7 +4,7 @@ Ironwood is type of [[Wood]] given its name due it its incredible strength, said
 
 ## Ironwood Weapons ##
 
-Weapon | [[Weapon Speed]] | [Damage](Weapon Damage) | [Weight](Weapon Weight)
+Weapon | [Base Speed](Base Weapon Speed) | [Base Damage](Base Weapon Damage) | [Weight](Weapon Weight)
 :-- | :-- | :-- | :--
 Ironwood [Short Bow](Short Bows) | 0.75 | 10 | 2
 Ironwood [Recurve Bow](Recurve Bows) | 1 | 15 | 3
