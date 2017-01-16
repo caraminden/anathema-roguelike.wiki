@@ -14,7 +14,7 @@ The [[Statistics]] of a particular pair of Pants depends heavily on the [Materia
 [[Plate]] Pants | 5 | 25 | -10 | 7
 [[Umbralsilk]] Pants | 15 | 15 | 15 | 1
 [[Dragonhide]] Pants | 20 | 8 | 30 | 3
-[[Cold Iron]] Pants | 5 | 30 | -8 | 3
+[Cold Iron](Cold Iron Armors) Pants | 5 | 30 | -8 | 3
 [[Blacksteel]] Pants | 20 | 25 | -10 | 7
 [[Shadoweave]] Pants | 35 | 0 | 10 | 2
 [[Silenai Crystal]] Pants | 8 | 0 | 45 | 4

@@ -2,6 +2,8 @@
 
 Cloth is a basic, very light [Material](Materials) which provides reasonable [[Concealment]] and [[Attenuation]], but is rather bad at blocking out [[Arcane Resonance]]
 
+## Cloth Armors ##
+
 [Slot](Equipment Slots) | [[Concealment]] | [[Veil]] | [[Attenuation]] | [[Weight]]
 :-- | :-- | :-- | :-- | :--
 Cloth [Helm](Helms) | 10 | 10 | 10 | 1

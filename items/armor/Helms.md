@@ -14,7 +14,7 @@ The [[Statistics]] of a particular Helm depends heavily on the [Material](Materi
 [[Plate]] Helm | 4 | 35 | -8 | 5
 [[Umbralsilk]] Helm | 10 | 20 | 10 | 0
 [[Dragonhide]] Helm | 25 | 8 | 30 | 5
-[[Cold Iron]] Helm | 4 | 40 | -5 | 2
+[Cold Iron](Cold Iron Armors) Helm | 4 | 40 | -5 | 2
 [[Blacksteel]] Helm | 15 | 35 | -8 | 5
 [[Shadoweave]] Helm | 25 | 0 | 5 | 1
 [[Silenai Crystal]] Helm | 5 | 0 | 30 | 3

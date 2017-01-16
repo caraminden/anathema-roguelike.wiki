@@ -1,0 +1,23 @@
+# Iron #
+
+Iron is a strong metal used to make [[Weapons]] that can deal higher [Damage](Weapon Damage) than [[Bronze]] [[Weapons]] at a similar [Weight](Weapon Weight).
+
+## Iron Weapons ##
+
+Weapon | [[Weapon Speed]] | [Damage](Weapon Damage) | [Weight](Weapon Weight)
+:-- | :-- | :-- | :--
+Iron [[Knife]] | 0.5 | 15 | 1
+Iron [[Dagger]] | 0.75 | 18.75 | 1.5
+Iron [[Short Sword]] | 1 | 22.5 | 2.5
+Iron [[Rapier]] | 0.75 | 15 | 2
+Iron [[Katana]] | 1.25 | 18.75 | 3
+Iron [[Claymore]] | 1.5 | 22.5 | 5
+Iron [[Spear]] | 1.75 | 18.75 | 4
+Iron [[Pike]] | 2 | 22.5 | 6
+Iron [[Lance]] | 2.25 | 26.25 | 8
+Iron [[Mace]] | 1.25 | 15 | 5
+Iron [[Staff]] | 1.5 | 18.75 | 7
+Iron [[Maul]] | 2 | 22.5 | 10
+Iron [[Darts]] | 0.5 | 3 | 3
+Iron [[Shurikens]] | 0.75 | 6 | 5
+Iron [[Chakrams]] | 1 | 9 | 7

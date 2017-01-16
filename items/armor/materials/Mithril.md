@@ -1,6 +1,8 @@
 # Mithril #
 
-An extremely light metal, but its lustrous sheen makes it very hard to remain unseen
+Mithril is an inherently magical metal that is extremely light and strong, but its lustrous sheen makes it very hard to remain unseen
+
+## Mithril Armors ##
 
 [Slot](Equipment Slots) | [[Concealment]] | [[Veil]] | [[Attenuation]] | [[Weight]]
 :-- | :-- | :-- | :-- | :--

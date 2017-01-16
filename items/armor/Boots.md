@@ -14,7 +14,7 @@ The [[Statistics]] of a particular pair of Boots depends heavily on the [Materia
 [[Plate]] Boots | 5 | 20 | -20 | 7
 [[Umbralsilk]] Boots | 15 | 10 | 20 | 1
 [[Dragonhide]] Boots | 20 | 5 | 40 | 3
-[[Cold Iron]] Boots | 5 | 25 | -15 | 3
+[Cold Iron](Cold Iron Armors) Boots | 5 | 25 | -15 | 3
 [[Blacksteel]] Boots | 20 | 20 | -20 | 7
 [[Shadoweave]] Boots | 35 | 0 | 15 | 2
 [[Silenai Crystal]] Boots | 8 | 0 | 60 | 4

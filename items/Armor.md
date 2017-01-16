@@ -16,7 +16,7 @@ Unfortunately due to the supernatural power of the enemies you will face in your
 ## Examples ##
 
 A Cloth Helm of Stealth is a Helm made from [[Cloth]] that has been [[Mastercrafted]] to increase its [[Concealment]]
-Cold Iron Pants of Cacophony are Pants made from [[Cold Iron]], but they are [[Shoddy]] in a way that exacerbates the [[Attenuation]] penalty of [[Cold Iron]] Armors
+Cold Iron Pants of Cacophony are Pants made from [Cold Iron](Cold Iron Armors), but they are [[Shoddy]] in a way that exacerbates the [[Attenuation]] penalty of [[Cold Iron]] Armors
 
 ## Magic Armor ##
 

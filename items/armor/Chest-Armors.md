@@ -14,7 +14,7 @@ The [[Statistics]] of a particular Chest Armor depends heavily on the [Material]
 [[Plate]] Chest Armor | 8 | 25 | -10 | 10
 [[Umbralsilk]] Chest Armor | 20 | 15 | 15 | 2
 [[Dragonhide]] Chest Armor | 25 | 8 | 30 | 5
-[[Cold Iron]] Chest Armor | 8 | 30 | -8 | 5
+[Cold Iron](Cold Iron Armors) Chest Armor | 8 | 30 | -8 | 5
 [[Blacksteel]] Chest Armor | 25 | 25 | -10 | 10
 [[Shadoweave]] Chest Armor | 50 | 0 | 10 | 3
 [[Silenai Crystal]] Chest Armor | 10 | 0 | 45 | 6
