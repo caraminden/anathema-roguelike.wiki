@@ -5,5 +5,5 @@ Crossbows are mostly used by [Rangers](Ranger) and [Assassins](Assassin), They d
 A character's ability to use Crossbows is improved by thier [[Crossbow Mastery]].
 
 ## Types of Crossbows ##
-* [[Crossbow]]
-* [[Arbalest]]
+* [[Compound Crossbows]]
+* [[Arbalests]]

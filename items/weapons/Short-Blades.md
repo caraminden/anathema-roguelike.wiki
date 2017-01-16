@@ -7,6 +7,6 @@ Short Blades are the only kind of [[Weapon]] that can be used with only one hand
 A character's ability to use Short Blades is improved by thier [[Short Blades Mastery]].
 
 ## Types of Short Blades ##
-* [[Knife]]
-* [[Dagger]]
-* [[Short Sword]]
+* [[Knives]]
+* [[Daggers]]
+* [[Short Swords]]

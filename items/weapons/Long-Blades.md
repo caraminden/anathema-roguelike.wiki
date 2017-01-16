@@ -5,6 +5,6 @@ Long Blades are mostly used by [Asssassins](Assassin), [Ninjas](Ninja), and [Rog
 A character's ability to use Long Blades is improved by thier [[Long Blades Mastery]].
 
 ## Types of Long Blades ##
-* [[Rapier]]
-* [[Katana]]
-* [[Claymore]]
+* [[Rapiers]]
+* [[Katanas]]
+* [[Claymores]]

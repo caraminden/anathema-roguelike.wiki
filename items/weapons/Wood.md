@@ -5,5 +5,5 @@
 ## List of Wood [Materials](Weapon Materials) ##
 
 * [[Oak]]
-* [[Ironwood]]
 * [[Ebony]]
+* [[Ironwood]]

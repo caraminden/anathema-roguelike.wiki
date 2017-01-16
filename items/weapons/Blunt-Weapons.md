@@ -5,6 +5,6 @@ Blunt Weapons are mostly used by [Druids](Druid) and [Inquisitors](Inquisitor), 
 A character's ability to use Blunt Weapons is improved by thier [[Blunt Weapon Mastery]].
 
 ## Types of Blunt Weapons ##
-* [[Mace]]
-* [[Staff]]
-* [[Maul]]
+* [[Maces]]
+* [[Staves]]
+* [[Mauls]]

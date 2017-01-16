@@ -5,6 +5,6 @@ Spears are mostly used by [Alchemists](Alchemist) and [Shadows](Shadow), Spears 
 A character's ability to use Spears is improved by thier [[Spear Mastery]].
 
 ## Types of Spears ##
-* [[Spear]]
-* [[Pike]]
-* [[Lance]]
+* [[Glaives]]
+* [[Pikes]]
+* [[Lances]]

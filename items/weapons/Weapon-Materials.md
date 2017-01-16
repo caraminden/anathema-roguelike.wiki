@@ -14,5 +14,5 @@ Weapons can be crafted using many different Materials, Materials affect the [Wei
     * [[Iridium]]
 * [[Wood]] Weapon Materials
     * [[Oak]]
-    * [[Ironwood]]
     * [[Ebony]]
+    * [[Ironwood]]
