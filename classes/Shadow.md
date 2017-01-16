@@ -1,5 +1,7 @@
 # Shadow #
 
+//TODO replace long blades for Shadows
+
 Level | Perks
 :-- | :--
 1  | Learn or Specialize in a [[Level 1 Shadow Spell]]

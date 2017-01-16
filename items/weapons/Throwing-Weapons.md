@@ -4,7 +4,7 @@ Throwing Weapons are most commonly used by [Ninjas](Ninja) to apply [[Poisons]].
 
 A characters ability to use Throwing Weapons is improved by thier [[Throwing Mastery]].
 
-## List of Throwing Weapons ##
+## Types of Throwing Weapons ##
 * [[Darts]]
 * [[Shurikens]]
 * [[Charkrams]]
