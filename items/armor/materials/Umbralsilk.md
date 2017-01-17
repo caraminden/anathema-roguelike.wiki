@@ -2,7 +2,7 @@
 
 A fabric spun from the silk of shadowspiders, it is incredibly light, but fairly unremarkable in other aspects
 
-## Umbralsilk ##
+## List of Umbralsilk Armors ##
 
 [Slot](Equipment Slots) | [[Concealment]] | [[Veil]] | [[Attenuation]] | [[Weight]]
 :-- | :-- | :-- | :-- | :--

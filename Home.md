@@ -1,4 +1,4 @@
-# Anathema Manual
+# Anathema Manual/Design Document
 
 ## Story ##
 
@@ -31,16 +31,17 @@ Once you have reclaimed all of Nyx’s lost strength and released her people fro
                 * [[Temporary Health]]
             * [[Endurance]]
                 * [[Fatigued]]
-        * Detection Avoidance
-            * [[Concealment]]
-            * [[Attenuation]]
-            * [[Veil]]
+        * [[Concealment]]
+        * [[Attenuation]]
+        * [[Veil]]
         * Senses
             * [[Vision]]
             * [[Hearing]]
             * [[Sense Magic]]
-        * [[Accuracy]]
         * [[Weapon Damage]]
+            * [[Accuracy]]
+            * [[Static Weapon Damage]]
+            * [[Multiplicative Weapon Damage]]
         * [[Weapon Speed]]
 * Players
     * [[Classes]]
@@ -151,16 +152,16 @@ Once you have reclaimed all of Nyx’s lost strength and released her people fro
     * [[Modifiers]]
     * [[Turn System]]
         * [[Segments]]
-    * [[Light]]
-        * [[Light Sources]]
-        * [[Low Light]]
-    * [[Stealth]]
-        * [[Detection]]
-        * [[Visibility]]
+    * [[Detection]]
+        * [[Awareness]]
+        * [[Stealth]]
+            * [[Light]]
+            * [[Visibility]]
         * [[Stimuli]]
             * [[Motion]]
             * [[Sound]]
             * [[Arcane Resonance]]
+        
     * [[Leveling Up]]
     * Class Mechanics    
         * [[Multiclassing]]

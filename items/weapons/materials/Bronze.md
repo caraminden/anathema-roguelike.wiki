@@ -2,7 +2,7 @@
 
 Bronze is the most basic [[Metal]] used to make [[Weapons]], it is an alloy of copper and tin and has no notable properties.
 
-## Bronze Weapons ##
+## List of Bronze Weapons ##
 
 Weapon | [Base Speed](Base Weapon Speed) | [Base Damage](Base Weapon Damage) | [Weight](Weapon Weight)
 :-- | :-- | :-- | :--

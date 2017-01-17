@@ -1,10 +1,10 @@
 # Visibility #
 
-Visibility represents whether a character is [[Visibile]] or [[Concealed]]
+Visibility represents whether a character is [[Visibile]], [[Concealed]], or [[Partially Concealed]]
 
 ## Calculating Visibility ##
 
-Visibility is caclulated by subtracting a character's [[Concealment]] from the [[Light]] level of their location, and then adding any [[Motion]] they generated since their last turn. if Visibility is above 0, the character is [[Visibile]] and if it is below 0, they are [[Concealed]]
+Visibility is caclulated by first subtracting a character's [[Concealment]] by  the [[Light]] level of their location, and then adding any [[Motion]] they generated since their last turn. if Visibility is above 0, the character is [[Visibile]] and if it is below 0, they are [[Concealed]]
 
 **Examples:**
 

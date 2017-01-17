@@ -2,7 +2,7 @@
 
 Cold Iron a form of Iron that is magically forged to be lighter than most metals and exceptional at containing [[Arcane Resonance]]
 
-## Cold Iron Armors ##
+## List of Cold Iron Armors ##
 
 [Slot](Equipment Slots) | [[Concealment]] | [[Veil]] | [[Attenuation]] | [[Weight]]
 :-- | :-- | :-- | :-- | :--

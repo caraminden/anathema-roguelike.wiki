@@ -2,7 +2,7 @@
 
 ## Description ##
 
-When you [Apply](Apply Poison) the [[Poison]] to one of your [[Weapons]], [[Weapon Attacks]] made with that [[Weapon]] will apply [[Blind]].
+When you [Apply](Apply Poison) the [[Poison]] to one of your [[Weapons]], [[Weapon Attacks]] made with that [[Weapon]] will apply [[Petrified]].
 
 ## Action Properties ##
 
@@ -12,7 +12,7 @@ Action Type | [[Duration]] | [[Action Speed]] | [[Stimuli]] Generation | [[Charg
 
 ## Effect ##
 
-[[Weapon Attacks]] made with the [[Poisoned]] [[Weapon]] will have the additional [[Effect]] of applying [[Blind]] to the target of the [[Weapon Attack]].
+[[Weapon Attacks]] made with the [[Poisoned]] [[Weapon]] will have the additional [[Effect]] of applying [[Petrified]] to the target of the [[Weapon Attack]].
 
 ## Potion Mastery Bonus ##
 

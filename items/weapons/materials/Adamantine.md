@@ -2,7 +2,7 @@
 
 Adamantine is a strong [[Metal]] used to make [[Weapons]]. Adamantine [[Weapons]] deal even more [Base Damage](Base Weapon Damage) than [[Adamantine]] [[Weapons]], but have a similar weight.
 
-## Adamantine Weapons ##
+## List of Adamantine Weapons ##
 
 Weapon | [Base Speed](Base Weapon Speed) | [Base Damage](Base Weapon Damage) | [Weight](Weapon Weight)
 :-- | :-- | :-- | :--

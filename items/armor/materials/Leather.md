@@ -2,7 +2,7 @@
 
 Leather is a basic and well rounded [Material](Armor Materials) with no particular strengths or drawbacks
 
-## Leather Armors ##
+## List of Leather Armors ##
 
 [Slot](Equipment Slots) | [[Concealment]] | [[Veil]] | [[Attenuation]] | [[Weight]]
 :-- | :-- | :-- | :-- | :--

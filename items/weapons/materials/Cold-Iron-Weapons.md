@@ -2,7 +2,7 @@
 
 Cold Iron is magically forged to be lighter than most metals, yet [[Weapons]] made with Cold Iron are still strong enough to deal fairly good [Base Damage](Base Weapon Damage).
 
-## Cold Iron Weapons ##
+## List of Cold Iron Weapons ##
 
 Weapon | [Base Speed](Base Weapon Speed) | [Base Damage](Base Weapon Damage) | [Weight](Weapon Weight)
 :-- | :-- | :-- | :--
