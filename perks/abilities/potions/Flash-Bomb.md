@@ -14,8 +14,8 @@ Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Genera
 
 [[Blinds]] and [[Deafens]] characters in [[Burst]]:2.
 
-Creates 300 [[Sound]] at the targeted location.
-Creates a bright [[Light Source]] that lasts 1 [[Segment]] the targeted location.
+Creates 300 [[Sound]] at the targeted [[Location]].
+Creates a bright [[Light Source]] that lasts 1 [[Segment]] the targeted [[Location]].
 
 ## Potion Mastery Bonus ##
 

@@ -12,10 +12,10 @@ Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Genera
 
 ## Effect ##
 
-Extinguishes non-magical fire and creates a pool of [[Water]] on the targeted square.
+Extinguishes non-magical fire and creates a pool of [[Water]] on the targeted [[Location]].
 
 [[Specialization]] Level | Benefit
 :-- | :--
 1 | -5 [[Motion]] generation
 2 | -5 [[Sound]] generation
-3 | Creates a [[Square]]:1 of [[Water]] centered around the targeted square.
+3 | Creates a [[Square]]:1 of [[Water]] centered around the targeted [[Location]].

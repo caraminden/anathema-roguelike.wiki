@@ -12,20 +12,16 @@ Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Genera
 
 ## Effect ##
 
-Knocks every character in [[Square]]:1 around the target back by 1 square.
+Knocks every character in [[Square]]:1 around the target back by 1.
 
-Creates 150 [[Sound]] at the targeted location.
+Creates 150 [[Sound]] at the targeted [[Location]].
 
 Extinguishes [[Fire]] in the [[Area of Effect]]
-
-## Potion Mastery Bonus ##
-
-Every three levels of [[Potion Mastery]] grant an additional square of knockback.
 
 ## Benefits of Specialization ##
 
 [[Specialization]] Level | Benefit
 :-- | :--
-1 | -20 [[Sound]] at the targeted location.
+1 | -20 [[Sound]] at the targeted [[Location]].
 2 | +1 [[Charge]]
 3 | +1 Knockback

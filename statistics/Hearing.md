@@ -6,5 +6,5 @@ Hearing is a statistic that improves your ability to [[Detect]] [Sounds](Sound).
 
 * The distance a character can hear a [[Sound]] from is based on the amount of [[Sound]] generated, and the obstructions between the source and the listener, but is increased by 1 per point of Hearing
 * Hearing works in all directions, but is hindered by obstructions
-* While Hearing has the potential to [Detect](Detection) [[Stimuli]] from much farther away than [[Vision]] or [[Sense Magic]], it is only able to determine an approximate location of the [[Sound]]
-* The louder a [[Sound]] is compared to the minumum value required for a character to percieve it, the more likely that character is to accurately determine the exact location of the sound
+* While Hearing has the potential to [Detect](Detection) [[Stimuli]] from much farther away than [[Vision]] or [[Sense Magic]], it is only able to determine an approximate [[Location]] of the [[Sound]]
+* The louder a [[Sound]] is compared to the minumum value required for a character to percieve it, the more likely that character is to accurately determine the exact [[Location]] of the sound

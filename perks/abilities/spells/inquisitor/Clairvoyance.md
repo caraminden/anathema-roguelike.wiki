@@ -2,7 +2,7 @@
 
 ## Description ##
 
-You gain magical sight of a remote location.
+You gain magical sight of a remote [[Location]].
 
 ## Action Properties ##
 
@@ -12,7 +12,7 @@ Action Type | [[Range]] | [[Action Speed]] | [[Stimuli]] Generation
 
 ## Effect ##
 
-You can see in a [[Circle]]:2 around the targeted location.
+You can see in a [[Circle]]:2 around the targeted [[Location]].
 
 ## Spell Mastery Bonus ##
 

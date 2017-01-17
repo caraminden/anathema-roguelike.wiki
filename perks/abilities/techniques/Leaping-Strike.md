@@ -12,7 +12,7 @@ Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Genera
 
 ## Effect ##
 
-Deals [[Weapon Damage]] to the target, and move to the square adjacent to the target along the path taken to get to the target.
+Deals [[Weapon Damage]] to the target, and move to the [[Location]] adjacent to the target along the path taken to get to the target.
 
 ## Benefits of Specialization ##
 

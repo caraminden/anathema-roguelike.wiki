@@ -2,7 +2,7 @@
 
 ## Description ##
 
-Movement allows a character to move from one square in the game world to an adjacent passable square via walking.
+Movement allows a character to move from one [[Location]] in the game world to an adjacent [Passable](Passability) [[Location]] via walking.
 
 ## Action Properties ##
 
@@ -12,4 +12,4 @@ Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Genera
 
 ## Effect ##
 
-Move to the targeted square.
+Move to the targeted [[Location]].

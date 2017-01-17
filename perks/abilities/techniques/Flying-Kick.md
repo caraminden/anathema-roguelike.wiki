@@ -14,7 +14,7 @@ Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Genera
 
 Deals [[Unarmed]] [[Weapon Damage]] (regardless of your current [[Weapon]]) to the target and has a 3% * [[Unarmed Mastery]] chance to apply [[Stunned]].
 
-If targeting an [[Enemy]], move to the square adjacent to the target along the path taken to get to the target. Otherwise move to the targeted square. 
+If targeting an [[Enemy]], move to the [[Location]] adjacent to the target along the path taken to get to the target. Otherwise move to the targeted [[Location]]. 
 
 ## Benefits of Specialization ##
 

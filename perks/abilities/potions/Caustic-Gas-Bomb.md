@@ -14,7 +14,7 @@ Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Genera
 
 Creates a flammable [[Gas]] in [[Burst]]:3. This [[Gas]] deals 2 Acid [[Damage]] per [[Segment]].
 
-Creates 150 [[Sound]] at the targeted location.
+Creates 150 [[Sound]] at the targeted [[Location]].
 
 ## Potion Mastery Bonus ##
 

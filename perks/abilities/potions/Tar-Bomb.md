@@ -14,11 +14,11 @@ Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Genera
 
 Creates [[Tar]] in [[Square]]:1.
 
-Creates 100 [[Sound]] at the targeted location.
+Creates 100 [[Sound]] at the targeted [[Location]].
 
 ## Potion Mastery Bonus ##
 
-Each level of [[Potion Mastery]] reduces the [[Sound]] generated at the targeted location by 5.
+Each level of [[Potion Mastery]] reduces the [[Sound]] generated at the targeted [[Location]] by 5.
 
 ## Benefits of Specialization ##
 

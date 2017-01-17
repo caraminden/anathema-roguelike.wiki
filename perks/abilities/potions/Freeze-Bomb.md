@@ -14,7 +14,7 @@ Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Genera
 
 Creates [[Freezes]] all characters in [[Square]]:1 around the target.
 
-Creates 150 [[Sound]] at the targeted location.
+Creates 150 [[Sound]] at the targeted [[Location]].
 
 ## Potion Mastery Bonus ##
 
@@ -24,6 +24,6 @@ Creates 150 [[Sound]] at the targeted location.
 
 [[Specialization]] Level | Benefit
 :-- | :--
-1 | -20 [[Sound]] at the targeted location.
+1 | -20 [[Sound]] at the targeted [[Location]].
 2 | +1 [[Charge]]
-3 | -20 [[Sound]] at the targeted location.
+3 | -20 [[Sound]] at the targeted [[Location]].

@@ -14,9 +14,9 @@ Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Genera
 
 [[Blinds]] characters in [[Square]]:1.
 
-Creates a very bright [[Light Source]] that lasts 3 [[Segments]] at the targeted location.
+Creates a very bright [[Light Source]] that lasts 3 [[Segments]] at the targeted [[Location]].
 
-Creates 100 [[Sound]] at the targeted location.
+Creates 100 [[Sound]] at the targeted [[Location]].
 
 ## Potion Mastery Bonus ##
 
@@ -26,6 +26,6 @@ Creates 100 [[Sound]] at the targeted location.
 
 [[Specialization]] Level | Benefit
 :-- | :--
-1 | -20 [[Sound]] at the targeted location.
+1 | -20 [[Sound]] at the targeted [[Location]].
 2 | +1 [[Charge]]
-3 | -20 [[Sound]] at the targeted location.
+3 | -20 [[Sound]] at the targeted [[Location]].

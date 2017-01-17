@@ -1,3 +1,3 @@
 # Concealment #
 
-Concealment is a stat used to calculate a characters [[Visibility]] found mostly on [[Armor]].
+Concealment is a stat used to calculate a characters [[Stealth]] found mostly on [[Armor]].

@@ -12,7 +12,7 @@ Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Genera
 
 ## Effect ##
 
-Deals [[Weapon Damage]]. If Hurl Blade kills the target your [[Weapon]] will be left on the targeted square, otherwise it will be lodged in the target and you must kill the target to retrieve your weapon.
+Deals [[Weapon Damage]]. If Hurl Blade kills the target your [[Weapon]] will be left on the targeted [[Location]], otherwise it will be lodged in the target and you must kill the target to retrieve your weapon.
 
 ## Benefits of Specialization ##
 

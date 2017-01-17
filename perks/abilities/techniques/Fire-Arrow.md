@@ -12,9 +12,9 @@ Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Genera
 
 ## Effect ##
 
-Creates a very bright [[Light Source]] that lasts 10 [[Segments]] at the targeted location.
+Creates a very bright [[Light Source]] that lasts 10 [[Segments]] at the targeted [[Location]].
 
-Creates [[Fire]] at the targeted location.
+Creates [[Fire]] at the targeted [[Location]].
 
 ## Benefits of Specialization ##
 
@@ -22,4 +22,4 @@ Creates [[Fire]] at the targeted location.
 :-- | :--
 1 | -10 [[Endurance]] Cost
 2 | -10 [[Endurance]] Cost
-3 | Creates [[Fire]] in [[Burst]]:1 at the targeted location.
+3 | Creates [[Fire]] in [[Burst]]:1 at the targeted [[Location]].

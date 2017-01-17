@@ -12,7 +12,7 @@ Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Genera
 
 ## Effect ##
 
-Move to the targeted square.
+Move to the targeted [[Location]].
 
 ## Benefits of Specialization ##
 

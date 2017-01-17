@@ -2,7 +2,7 @@
 
 ## Description ##
 
-You throw a rock to a point in the distance in order to distract from your true location.
+You throw a rock to a point in the distance in order to distract from your true [[Location]].
 
 ## Action Properties ##
 
@@ -12,7 +12,7 @@ Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Genera
 
 ## Effect ##
 
-Creates 100 [[Sound]] at the targeted location.
+Creates 100 [[Sound]] at the targeted [[Location]].
 
 ## Benefits of Specialization ##
 

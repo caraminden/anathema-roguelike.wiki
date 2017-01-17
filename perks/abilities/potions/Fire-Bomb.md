@@ -16,7 +16,7 @@ Deals 10 Fire [[Damage]] in [[Square]]:1 around the target.
 
 Creates [[Fire]] in [[Square]]:1.
 
-Creates 150 [[Sound]] at the targeted location.
+Creates 150 [[Sound]] at the targeted [[Location]].
 
 ## Potion Mastery Bonus ##
 
