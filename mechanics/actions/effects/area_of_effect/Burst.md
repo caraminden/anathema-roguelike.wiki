@@ -17,7 +17,7 @@ In each example the "X" is the targeted [[Location]] and each "#" represents a [
 ```
   #
  ###
-#####
+##X##
  ###
   #
 ```
@@ -27,7 +27,7 @@ In each example the "X" is the targeted [[Location]] and each "#" represents a [
    #
   ###
  #####
-#######
+###X###
  #####
   ###
    #
