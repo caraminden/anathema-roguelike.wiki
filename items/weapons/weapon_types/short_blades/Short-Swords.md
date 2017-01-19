@@ -1,5 +1,3 @@
-# Short Swords #
-
 Short Swords are the heaviest type of [Short Blade](Short Blades).
 
 ## List of Short Swords ##

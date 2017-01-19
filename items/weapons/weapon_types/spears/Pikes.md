@@ -1,5 +1,3 @@
-# Pikes #
-
 Pikes are the most common type of [Short Blade](Short Blades).
 
 ## List of Pikes ##

@@ -1,5 +1,3 @@
-# Darts #
-
 Darts are the lightest type of [Throwing Weapon](Throwing Weapons).
 
 ## List of Darts ##

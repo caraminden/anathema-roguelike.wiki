@@ -1,5 +1,3 @@
-# Throat Strike #
-
 ## Description ##
 
 You hit your target in the throat in order to make sure they cannot yell for help or cast [[Spells]].

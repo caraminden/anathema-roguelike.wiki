@@ -1,5 +1,3 @@
-# Strength #
-
 Strength represents a character's physical ability to deal with heavy equipment, characters with low Strength will find it very hard to wear heavy [[Armor]] and especially hard to weight [[Weapons]] made with heavier [[Materials]]:
 
 ## Encumbrance ##

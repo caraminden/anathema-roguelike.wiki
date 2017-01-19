@@ -1,5 +1,3 @@
-# Slowing Poison #
-
 ## Description ##
 
 You apply the [[Poison]] to one of your [[Weapons]] and [[Weapon Attacks]] made with that [[Weapon]] will apply [[Slowed]].

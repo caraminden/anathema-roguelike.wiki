@@ -1,5 +1,3 @@
-# Deflect Arrows #
-
 ## Description ##
 
 You gain the ability to knock physical projectiles out of the air.

@@ -1,5 +1,3 @@
-# Flash Bomb #
-
 ## Description ##
 
 You throw a [[Bomb]] that explodes in a cacophony of loud noises and searingly bright [[Light]], [[Blinding]] and [[Deafening]] anything close to the explosion.

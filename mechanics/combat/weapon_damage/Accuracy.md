@@ -1,5 +1,3 @@
-# Accuracy #
-
 Accuracy determines how precisely a character can hit thier opponents, characters with low accuracy will have a harder time hitting exactly where they want with their [[Weapons]], causing higher variance in the amount of [[Weapon Damage]] they deal to thier enemies.
 
 [[Agility]] increases a characters Accuracy by 2 per point of [[Agility]].

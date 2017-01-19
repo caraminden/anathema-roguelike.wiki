@@ -1,5 +1,3 @@
-# Basic Attack #
-
 ## Description ##
 
 Basic Attack is a [[Weapon Attack]] with no additional [[Effect]].

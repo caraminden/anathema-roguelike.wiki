@@ -1,5 +1,3 @@
-# Empowered Fists #
-
 You infuse your fists with magic, when you gain this [[Skill]] you choose one of the following:
 
 ## Diamond Fists ##

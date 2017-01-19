@@ -1,5 +1,3 @@
-# Leveling Up #
-
 When you gain a level you may choose to gain that level in any of the player [[Classes]], characters also gain the listed leveling bonuses in addition to any [[Perks]] they gain from their chosen class for that level.
 
 Level | Leveling Bonus

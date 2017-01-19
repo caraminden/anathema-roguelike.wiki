@@ -1,5 +1,3 @@
-# Shadow Strike #
-
 Shadow Strike is a [[Technique]] that grants the following [[Melee Attack]]:
 
 ## Description ##

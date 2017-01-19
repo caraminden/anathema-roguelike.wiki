@@ -1,5 +1,3 @@
-# Katana Expertise #
-
 ## Description ##
 
 You have an affinity for a specific type of [[Long Blade]], the Katana.

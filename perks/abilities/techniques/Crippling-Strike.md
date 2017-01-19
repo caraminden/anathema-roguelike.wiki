@@ -1,5 +1,3 @@
-# Crippling Strike #
-
 ## Description ##
 
 You attack at a weak point [[Crippling]] your opponent.

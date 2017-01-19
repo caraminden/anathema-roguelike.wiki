@@ -1,5 +1,3 @@
-## Swiftness ##
-
 Increases the movement speed bonus provided by [[Agility]].
 
 ## Agility Bonus ##

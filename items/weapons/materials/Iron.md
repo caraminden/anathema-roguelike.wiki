@@ -1,5 +1,3 @@
-# Iron #
-
 Iron is a strong [[Metal]] used to make [[Weapons]] that can deal higher [Base Damage](Base Weapon Damage) than [[Bronze]] [[Weapons]] at a similar [Weight](Weapon Weight).
 
 ## List of Iron Weapons ##

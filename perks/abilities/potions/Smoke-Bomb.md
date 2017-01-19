@@ -1,5 +1,3 @@
-# Smoke Bomb #
-
 ## Description ##
 
 You throw a [[Bomb]] at your feet that explodes into a dark cloud of opaque smoke that spreads out over time becoming more and more translucent until it eventually dissipates completely.

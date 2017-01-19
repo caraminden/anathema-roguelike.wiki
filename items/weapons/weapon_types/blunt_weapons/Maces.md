@@ -1,5 +1,3 @@
-# Maces #
-
 Maces are the lightest type of [Blunt Weapon](Blunt Weapons).
 
 ## List of Maces ##

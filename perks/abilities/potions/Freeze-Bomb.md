@@ -1,5 +1,3 @@
-# Freezing Bomb #
-
 ## Description ##
 
 You throw a [[Bomb]] that explodes, [[Freezing]] characters in its path.

@@ -1,5 +1,3 @@
-# Evasion #
-
 ## Description ##
 
 You gain the ability to dodge out of the way of [[Melee Attacks]].

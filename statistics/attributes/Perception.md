@@ -1,5 +1,3 @@
-# Perception #
-
 Perception represents a characters ability to observe their surroundings, Perception grants characters the following bonuses:
 
 ## Vision ##

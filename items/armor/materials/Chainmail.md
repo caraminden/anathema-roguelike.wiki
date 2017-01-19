@@ -1,5 +1,3 @@
-# Chainmail #
-
 Chainmail is a basic, but fairly heavy armor, it has high [[Veil]], but its low [[Concealment]], and [[Attenuation]] penalties make it hard to maintain [[Stealth]] while wearing mostly Chainmail
 
 ## List of Chainmail Armors ##

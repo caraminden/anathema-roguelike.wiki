@@ -1,5 +1,3 @@
-# Equip Item #
-
 ## Description ##
 
 Equip Item allows a character to put an [[Item]] from their [[Inventory]] into one of their [[Equipment Slots]].

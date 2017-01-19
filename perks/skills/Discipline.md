@@ -1,5 +1,3 @@
-# Discipline #
-
 ## Description ##
 
 Your extensive self-control and training allow you to suppress your [[Arcane Resonance]] more efficiently.

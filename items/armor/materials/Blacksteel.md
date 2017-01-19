@@ -1,5 +1,3 @@
-# Blacksteel #
-
 Blacksteel is an extremely heavy armor, and like [[Plate]] it has very high [[Veil]] along with heavy [[Attenuation]] penalties, but unlike standard [[Plate]], it is specially treated to darken and dull the metal allowing for much better [[Concealment]].
 
 ## List of Blacksteel Armors ##

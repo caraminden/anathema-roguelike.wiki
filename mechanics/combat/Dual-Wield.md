@@ -1,5 +1,3 @@
-# Dual Wielding #
-
 It is possible to wield two one-handed [[Weapons]] at once, this has some benefits and some drawbacks.  When Dual Wielding, [[Attacks]] you make will attempt to [[Attack]] with each of the two [[Weapons]].
 
 ## Benefits ##

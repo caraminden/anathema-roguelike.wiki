@@ -1,5 +1,3 @@
-# Shurikens #
-
 Shurikens are the most common type of [Throwing Weapon](Throwing Weapons).
 
 ## List of Shurikens ##

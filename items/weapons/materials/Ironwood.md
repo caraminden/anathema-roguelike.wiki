@@ -1,5 +1,3 @@
-# Ironwood #
-
 Ironwood is type of [[Wood]] given its name due it its incredible strength, said to rival that of [[Iron]], but is pliable enough to be used to create [[Bows]] and [[Crossbows]].
 
 ## List of Ironwood Weapons ##

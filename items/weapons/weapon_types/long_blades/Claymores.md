@@ -1,5 +1,3 @@
-# Claymores #
-
 Claymores are the heaviest type of [Long Blade](Long Blades).
 
 ## List of Claymores ##

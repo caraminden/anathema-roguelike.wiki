@@ -1,5 +1,3 @@
-# Crossbows Mastery #
-
 Mastery Level | Benefits
 :-- | :--
 1 | +1 [[Sneak Attack Damage Bonus]] with [[Crossbows]]

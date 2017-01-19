@@ -1,5 +1,3 @@
-# Vault #
-
 ## Description ##
 
 You make an acrobatic leap, potentially through or over other characters, moving several spaces with a single [[Action]].

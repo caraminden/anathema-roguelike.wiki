@@ -1,5 +1,3 @@
-# Steel #
-
 Steel is a strong, heavy [[etal]] used to make [[Weapons]]. Steel [[Weapons]] deal similar [Base Damage](Base Weapon Damage) to [[Iron]] [[Weapons]], but are even heavier.
 
 ## List of Steel Weapons ##

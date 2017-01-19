@@ -1,5 +1,3 @@
-# Quiet Assassination #
-
 ## Description ##
 
 You have learned to [[Sneak Attack]] with almost complete silence.

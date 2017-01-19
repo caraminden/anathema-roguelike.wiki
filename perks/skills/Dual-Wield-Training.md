@@ -1,5 +1,3 @@
-# Dual Wield Training #
-
 ## Description ##
 
 Dual Wield Training represents a basic knowledge of [[Dual Wielding]], allowing a character to [[Dual Wield]] with significantly lower penalties.

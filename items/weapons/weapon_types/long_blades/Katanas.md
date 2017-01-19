@@ -1,5 +1,3 @@
-# Katanas #
-
 Katanas are the most common type of [Long Blade](Long Blades).
 
 ## List of Katanas ##

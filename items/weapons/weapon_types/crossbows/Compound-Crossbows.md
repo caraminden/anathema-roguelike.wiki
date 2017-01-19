@@ -1,5 +1,3 @@
-# Compound Crossbows #
-
 Compound Crossbows are the most common type of [Crossbow](Crossbows).
 
 ## List of Compound Crossbows ##

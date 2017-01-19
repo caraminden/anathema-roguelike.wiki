@@ -1,5 +1,3 @@
-# Light Sources #
-
 Light Sources project [[Light]] into the environment around them.
 
 **Examples:**

@@ -1,5 +1,3 @@
-# Iron Body #
-
 ## Description ##
 
 Your intense training toughens your body, allowing you to shrug off some [[Damage]].

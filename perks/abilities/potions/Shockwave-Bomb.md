@@ -1,5 +1,3 @@
-# Shockwave Bomb #
-
 ## Description ##
 
 You throw a [[Bomb]] that explodes in a wave of force knocking back characters in [[Range]].

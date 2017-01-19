@@ -1,5 +1,3 @@
-# Stealth #
-
 A character's Stealth represents how well [[Vision]] can be used to [Detect](Detection) that character.
 
 A character's Stealth is dependant on 3 factors

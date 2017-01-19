@@ -1,5 +1,3 @@
-# Effects #
-
 When a character performs an [[Action]], that [[Actions]] Effect is what happens.
 
 **Example:**

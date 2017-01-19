@@ -1,5 +1,3 @@
-# Recurve Bows #
-
 Recurve Bows are the most common type of [Bow](Bows).
 
 ## List of Recurve Bows ##

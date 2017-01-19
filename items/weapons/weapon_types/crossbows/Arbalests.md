@@ -1,5 +1,3 @@
-# Arbalests #
-
 Arbalests are the heaviest type of [Crossbow](Crossbows).
 
 ## List of Arbalests ##

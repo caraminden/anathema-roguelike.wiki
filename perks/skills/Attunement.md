@@ -1,5 +1,3 @@
-# Attunement #
-
 ## Description ##
 
 You have learned to harness you physical senses to aid in your detection of magic.

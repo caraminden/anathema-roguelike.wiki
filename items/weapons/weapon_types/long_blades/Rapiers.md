@@ -1,5 +1,3 @@
-# Rapiers #
-
 Rapiers are the lightest type of [Long Blade](Long Blades).
 
 ## List of Rapiers ##

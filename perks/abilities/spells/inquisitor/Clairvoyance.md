@@ -1,5 +1,3 @@
-# Clairvoyance #
-
 ## Description ##
 
 You gain magical sight of a remote [[Location]].

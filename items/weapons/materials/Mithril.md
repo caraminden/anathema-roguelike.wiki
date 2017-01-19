@@ -1,5 +1,3 @@
-# Mithril #
-
 Mithril is an inherently magical [[Metal]] that is extremely light and strong, Mithril [[Weapons]] can deal high amounts of [Base Damage](Base Weapon Damage) while barely burdening the wielder at all.
 
 ## List of Mithril Weapons ##

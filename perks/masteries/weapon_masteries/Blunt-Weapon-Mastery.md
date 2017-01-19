@@ -1,5 +1,3 @@
-# Blunt Weapon Mastery #
-
 Mastery Level | Benefits
 :-- | :--
 1 | 20% reduced endurance cost of [[Attacks]] with [[Blunt Weapons]]

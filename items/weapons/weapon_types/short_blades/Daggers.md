@@ -1,5 +1,3 @@
-# Daggers #
-
 Daggers are the most common type of [Short Blade](Short Blades).
 
 ## List of Daggers ##

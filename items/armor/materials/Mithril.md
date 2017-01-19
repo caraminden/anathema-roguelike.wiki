@@ -1,5 +1,3 @@
-# Mithril #
-
 Mithril is an inherently magical metal that is extremely light and strong, but its lustrous sheen makes it very hard to remain unseen
 
 ## List of Mithril Armors ##

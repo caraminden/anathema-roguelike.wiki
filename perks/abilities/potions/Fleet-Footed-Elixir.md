@@ -1,5 +1,3 @@
-# Fleet-Footed Elixir #
-
 ## Description ##
 
 You drink an [[Elixir]] that improves your [[Action Speed]] with [[Movement]].

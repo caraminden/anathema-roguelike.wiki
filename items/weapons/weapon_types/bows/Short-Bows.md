@@ -1,5 +1,3 @@
-# Short Bows #
-
 Short Bows are the lightest type of [Bow](Bows).
 
 ## List of Short Bows ##

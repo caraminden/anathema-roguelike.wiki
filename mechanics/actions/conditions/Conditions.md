@@ -1,5 +1,3 @@
-# Conditions #
-
 Conditions must be fulfilled in order for an [[Action]] to be usable.
 
 ## List of Common Conditions ##

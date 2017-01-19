@@ -1,5 +1,3 @@
-# Attacks #
-
 An Attack is any offensive [[Targeted Action]] that a character can take against an enemy.
 
 Other than the [[Basic Attack]] which all characters have, more complex Attacks can be granted to characters, most commonly via [[Perks]].

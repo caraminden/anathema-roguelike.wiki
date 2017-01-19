@@ -1,5 +1,3 @@
-# Staves #
-
 Staves are the most common type of [Blunt Weapon](Blunt Weapons).
 
 ## List of Staves ##

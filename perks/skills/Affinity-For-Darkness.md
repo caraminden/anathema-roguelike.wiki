@@ -1,5 +1,3 @@
-# Affinity for Darkness #
-
 ## Description ##
 
 As your power as a [[Shadow]] increases you become more and more comfortable in [[Low Light]] and it becomes harder to act when not surrounded by shadows.

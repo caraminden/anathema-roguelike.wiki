@@ -1,5 +1,3 @@
-# Throw Rock #
-
 ## Description ##
 
 You throw a rock to a point in the distance in order to distract from your true [[Location]].

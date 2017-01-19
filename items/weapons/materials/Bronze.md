@@ -1,5 +1,3 @@
-# Bronze #
-
 Bronze is the most basic [[Metal]] used to make [[Weapons]], it is an alloy of copper and tin and has no notable properties.
 
 ## List of Bronze Weapons ##

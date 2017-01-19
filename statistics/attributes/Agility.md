@@ -1,5 +1,3 @@
-# Agility #
-
 Agility represents a characters physical speed and dexterity, Agility grants characters the following bonuses:
 
 ## Movement Speed ##

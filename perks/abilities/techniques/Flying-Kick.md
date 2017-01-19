@@ -1,5 +1,3 @@
-# Flying Kick #
-
 ## Description ##
 
 You perform a flying kick towards your target, potentially stunning them.

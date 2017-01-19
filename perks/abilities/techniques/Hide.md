@@ -1,5 +1,3 @@
-# Hide #
-
 ## Description ##
 
 When you [[Wait]], you also take some time to hide yourself, either by crouching down, or sticking against walls, making yourself harder to see.

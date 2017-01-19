@@ -1,5 +1,3 @@
-# Ebony #
-
 Ebony is a black hardwood that is substantially stronger and heavier than [[Oak]].
 
 ## List of Ebony Weapons ##

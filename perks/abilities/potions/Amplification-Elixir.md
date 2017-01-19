@@ -1,5 +1,3 @@
-# Amplification Elixir #
-
 ## Description ##
 
 You drink an [[Elixir]] that improves your [[Hearing]].

@@ -1,5 +1,3 @@
-# Elixir of Purity #
-
 ## Description ##
 
 You drink an [[Elixir]] that cures you of all [[Status Effects]] caused by [[Magical Actions]] and gives [[Immunity]] to [[Status Effects]] caused by [[Magical Actions]].

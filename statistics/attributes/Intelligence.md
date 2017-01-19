@@ -1,5 +1,3 @@
-# Intelligence #
-
 Intelligence represents how smart a character is and their strength of will, Intelligence grants characters the following bonuses:
 
 ## Veil ##

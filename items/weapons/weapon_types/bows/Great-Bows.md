@@ -1,5 +1,3 @@
-# Great Bows #
-
 Great Bows are the heaviest type of [Bow](Bows).
 
 ## List of Great Bows ##

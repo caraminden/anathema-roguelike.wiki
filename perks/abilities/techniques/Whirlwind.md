@@ -1,5 +1,3 @@
-# Whirlwind #
-
 ## Description ##
 
 You whirl around in a circle, attacking with both [[Weapons]] dealing full [[Damage]] with each to all adjacent [[Enemies]].

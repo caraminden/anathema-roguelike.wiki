@@ -1,5 +1,3 @@
-# Ricochet #
-
 Ricochet is a [[Technique]] that grants the following [[Ranged Weapon Attack]]:
 
 ## Description ##

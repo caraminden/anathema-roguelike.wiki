@@ -1,5 +1,3 @@
-# Shadow Spell List #
-
 [[Level 1 Shadow Spells]]
 
 * [[Shadow Clone]]

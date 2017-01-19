@@ -1,5 +1,3 @@
-# Oak #
-
 Oak is the most basic [[Wood]] used to make [[Weapons]], it is fairly light, but not strong enough to make [[Weapons]] with very high [Base Damage](Base Weapon Damage).
 
 ## List of Oak Weapons ##

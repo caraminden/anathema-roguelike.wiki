@@ -1,5 +1,3 @@
-# Arcane Resonance #
-
 When a character casts a [Spell](Spells) (or uses some [[Elixirs]]) they must draw in large amounts of magical power in order to fuel the spell, this power builds up over successive [Spell](Spells) casts resonating along magical frequencies. Each [Spell](Spells) has a different Arcane Resonance value that indicates how much residual magic will continue to resonate within the body of the caster.
 
 Any kind of ongoing magical effect on a character, such as those caused by some [[Spells]], [[Elixirs]], or [[Magic Items]], will generate a baseline amount of Arcane Resonance for as long as they are active and will only begin to dissipate once they have worn off.

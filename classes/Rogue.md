@@ -1,5 +1,3 @@
-# Rogue #
-
 Level | Perks
 :-- | :--
 1  | [[Throw Rock]]

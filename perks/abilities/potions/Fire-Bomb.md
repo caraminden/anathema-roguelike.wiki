@@ -1,5 +1,3 @@
-# Fire Bomb #
-
 ## Description ##
 
 You throw a [[Bomb]] that explodes into a torrent of fire.

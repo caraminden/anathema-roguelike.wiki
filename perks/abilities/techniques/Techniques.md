@@ -1,5 +1,3 @@
-# Techniques #
-
 Techniques are physical [[Abilities]] a character can be granted as [[Perks]] when leveling up.
 
 Techniques mostly grant [[Weapon Attacks]] meaning their [[Damage]] is based on your [[Weapon]] and corresponding [[Weapon Mastery]]

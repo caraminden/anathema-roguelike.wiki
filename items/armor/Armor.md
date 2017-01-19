@@ -1,5 +1,3 @@
-# Armor #
-
 There are 4 types of Armor that each correspond to an [[Equipment Slot]]:
 
 * [Helm](Helms)

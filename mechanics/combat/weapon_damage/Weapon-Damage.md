@@ -1,5 +1,3 @@
-# Weapon Damage #
-
 Weapon Damage is the amount of [[Damage]] that is dealt by a character's currently equipped [Weapon](Weapons), this value is used by [[Weapon Attacks]].
 
 ## Statistics that affect Weapon Damage ##

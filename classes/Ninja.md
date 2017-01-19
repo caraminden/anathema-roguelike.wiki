@@ -1,5 +1,3 @@
-# Ninja #
-
 Level | Perks
 :-- | :--
 1  | [[Katana Expertise]]

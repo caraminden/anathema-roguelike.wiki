@@ -1,5 +1,3 @@
-# Vanish #
-
 ## Description ##
 
 You disappear from sight, becoming almost invisible for a short time, but any [[Action]] taken other than [[Movement]] will break the [[Effect]].

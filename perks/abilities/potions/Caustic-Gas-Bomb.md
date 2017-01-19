@@ -1,5 +1,3 @@
-# Caustic Gas Bomb #
-
 ## Description ##
 
 You throw a [[Bomb]] at that explodes into a cloud of [[Gas]] that damages characters standing in the gas.

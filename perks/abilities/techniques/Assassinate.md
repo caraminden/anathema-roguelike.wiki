@@ -1,5 +1,3 @@
-# Assassinate #
-
 ## Description ##
 
 You make an extremely powerful [[Attack]] that will probably leave you vulnerable in an attempt to kill even the most powerful foe in a single strike.

@@ -1,5 +1,3 @@
-# Light Step #
-
 ## Description ##
 
 You learn to walk very quietly making as little sound as possible.

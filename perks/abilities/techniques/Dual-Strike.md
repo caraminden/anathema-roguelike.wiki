@@ -1,5 +1,3 @@
-# Dual Strike #
-
 ## Description ##
 
 You attack simultaneously with both [[Weapons]] dealing full [[Damage]] with each.

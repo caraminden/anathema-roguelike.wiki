@@ -1,5 +1,3 @@
-# Leaping Strike #
-
 ## Description ##
 
 You jump to your target and perform a [[Melee Attack]] against it.

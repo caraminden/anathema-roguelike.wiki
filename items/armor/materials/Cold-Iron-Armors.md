@@ -1,5 +1,3 @@
-# Cold Iron #
-
 Cold Iron a form of Iron that is magically forged to be lighter than most metals and exceptional at containing [[Arcane Resonance]]
 
 ## List of Cold Iron Armors ##

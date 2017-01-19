@@ -1,5 +1,3 @@
-# Multistrike #
-
 ## Description ##
 
 You attack two [[Enemies]] within [[Weapon Range]], one with each of your [[Dual Wielded]] [[Weapons]].

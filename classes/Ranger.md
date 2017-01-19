@@ -1,5 +1,3 @@
-# Ranger #
-
 Level | Perks
 :-- | :--
 1  | [[Point Blank Shot]]

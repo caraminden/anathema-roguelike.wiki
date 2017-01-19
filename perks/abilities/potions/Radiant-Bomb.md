@@ -1,5 +1,3 @@
-# Radiant Bomb #
-
 ## Description ##
 
 You throw a [[Bomb]] that explodes in a flash of extremely bright [[Light]], [[Blinding]] anything close to the explosion.

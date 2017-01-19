@@ -1,5 +1,3 @@
-# Wait #
-
 ## Description ##
 
 Wait causes time to pass while doing nothing, this can be used to wait for a better time to act, or to invoke [[Wait Actions]].

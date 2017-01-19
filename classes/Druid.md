@@ -1,5 +1,3 @@
-# Druid #
-
 Level | Perks
 :-- | :--
 1  | [[Shapeshift: Panther]]

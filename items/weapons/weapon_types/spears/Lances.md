@@ -1,5 +1,3 @@
-# Lances #
-
 Lances are the heaviest type of [Spear](Spears).
 
 ## List of Lances ##

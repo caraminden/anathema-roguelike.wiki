@@ -1,5 +1,3 @@
-# Glaives #
-
 Glaives are the lightest type of [Spear](Spears).
 
 ## List of Glaives ##

@@ -1,5 +1,3 @@
-# Dual Wield Mastery #
-
 Mastery Level | Benefits
 :-- | :--
 1 | 10% increased [[Action Speed]] with [[Weapon Attacks]] while [[Dual Wielding]]

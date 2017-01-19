@@ -1,5 +1,3 @@
-# Hurl Blade #
-
 ## Description ##
 
 You throw your [[Long Blade]] at the target.

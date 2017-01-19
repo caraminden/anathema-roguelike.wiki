@@ -1,5 +1,3 @@
-# Alchemist #
-
 Level | Perks
 :-- | :--
 1  | [[Fire Bomb]]

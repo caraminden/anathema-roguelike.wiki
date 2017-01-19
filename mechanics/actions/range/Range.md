@@ -1,5 +1,3 @@
-# Range #
-
 Range represents the distance from a character which a [[Targeted Actions]] be used. While the Range of [[Actions]] can be increased, usually with [[Ability Specializations]], the default Ranges are as follows:
 
 Range | Range in Tiles

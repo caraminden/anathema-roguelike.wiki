@@ -1,5 +1,3 @@
-# Elemental Weapon #
-
 ## Description ##
 
 You transmute your [[Weapon]] into a raw elemental force aligned with a random element.

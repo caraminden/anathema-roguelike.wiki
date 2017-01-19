@@ -1,5 +1,3 @@
-## Wall Running ##
-
 You learn to take advantage of your surroundings to Hide yourself more easily from sight.
 
 Grants a 20% [[Action Speed]] bonus to [[Movement]] if you are adjacent to a [[Wall]].

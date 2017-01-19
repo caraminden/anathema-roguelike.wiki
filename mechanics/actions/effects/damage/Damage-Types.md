@@ -1,5 +1,3 @@
-# Damage Types #
-
 Each application of [[Damage]] has a type, this is used in many ways.
 
 **Examples:**

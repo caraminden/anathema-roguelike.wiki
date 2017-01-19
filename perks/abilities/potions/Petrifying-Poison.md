@@ -1,5 +1,3 @@
-# Petrifying Poison #
-
 ## Description ##
 
 When you [Apply](Apply Poison) the [[Poison]] to one of your [[Weapons]], [[Weapon Attacks]] made with that [[Weapon]] will apply [[Petrified]].

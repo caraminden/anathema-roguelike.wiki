@@ -1,5 +1,3 @@
-# Metal #
-
 [[Melee Weapons]] and [[Throwing Weapons]] are made of Metal.
 
 ## List of Metal [Materials](Weapon Materials) ##

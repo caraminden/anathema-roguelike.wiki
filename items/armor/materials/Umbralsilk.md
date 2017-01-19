@@ -1,5 +1,3 @@
-# Umbralsilk #
-
 A fabric spun from the silk of shadowspiders, it is incredibly light, but fairly unremarkable in other aspects
 
 ## List of Umbralsilk Armors ##

@@ -1,5 +1,3 @@
-# Point Blank Shot #
-
 ## Description ##
 
 You can take advantage of extremely close [[Range]] with your [[Ranged Weapon Attacks]] to deal additional damage.

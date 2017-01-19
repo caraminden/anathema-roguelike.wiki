@@ -1,5 +1,3 @@
-# Long Blade Mastery #
-
 Mastery Level | Benefits
 :-- | :--
 1 | 20% reduced endurance cost of [[Attacks]] with [[Long Blades]], [[Decapitate]]

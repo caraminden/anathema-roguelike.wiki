@@ -1,5 +1,3 @@
-# Inquisitor Spell List #
-
 [[Level 1 Inquisitor Spells]]
 
 * [[Enhance Attributes]]

@@ -1,5 +1,3 @@
-# Burst #
-
 Burst is a type of [[Area of Effect]] that creates a diamond shape centered on the target.
 
 ## Examples ##

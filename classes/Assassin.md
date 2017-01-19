@@ -1,5 +1,3 @@
-# Assassin #
-
 Level | Perks
 :-- | :--
 1  | [[Hidden Strike]]

@@ -1,5 +1,3 @@
-# Mauls #
-
 Mauls are the heaviest type of [Blunt Weapon](Blunt Weapons).
 
 ## List of Mauls ##

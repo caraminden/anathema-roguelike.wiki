@@ -1,5 +1,3 @@
-# Water Arrow #
-
 ## Description ##
 
 Shoots the target with an arrow that causes a large splash of water on contact.

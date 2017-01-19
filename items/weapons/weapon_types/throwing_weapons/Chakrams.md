@@ -1,5 +1,3 @@
-# Chakrams #
-
 Chakrams are the heaviest type of [Throwing Weapon](Throwing Weapons).
 
 ## List of Chakrams ##

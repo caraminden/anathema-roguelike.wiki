@@ -1,5 +1,3 @@
-# Sprint #
-
 ## Description ##
 
 You begin to run very quickly.

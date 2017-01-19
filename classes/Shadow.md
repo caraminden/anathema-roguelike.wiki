@@ -1,5 +1,3 @@
-# Shadow #
-
 //TODO replace long blades for Shadows
 
 Level | Perks

@@ -1,5 +1,3 @@
-# Elixir of Azure Flame #
-
 ## Description ##
 
 You drink an [[Elixir]] causes your body to erupt into bright blue fire granting Fire [[Damage]] to your [[Unarmed]] [[Melee Attacks]].

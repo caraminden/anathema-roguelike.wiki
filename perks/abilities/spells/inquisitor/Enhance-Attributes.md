@@ -1,5 +1,3 @@
-# Enhance Attributes #
-
 ## Description ##
 
 Magically improves all of the aspects of your physical body.

@@ -1,5 +1,3 @@
-# Druid Spell List #
-
 [[Level 1 Druid Spells]]
 
 * [[Track]]

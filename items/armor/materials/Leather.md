@@ -1,5 +1,3 @@
-# Leather #
-
 Leather is a basic and well rounded [Material](Armor Materials) with no particular strengths or drawbacks
 
 ## List of Leather Armors ##

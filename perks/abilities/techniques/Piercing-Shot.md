@@ -1,5 +1,3 @@
-# Piercing Shot #
-
 ## Description ##
 
 A [[Ranged Weapon Attack]] that pierces through characters instead of simply attacking a single target.

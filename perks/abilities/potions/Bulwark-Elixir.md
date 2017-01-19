@@ -1,5 +1,3 @@
-# Bulwark Elixir #
-
 ## Description ##
 
 You drink an [[Elixir]] that grants [[Temporary Health]].

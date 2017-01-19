@@ -1,5 +1,3 @@
-# Elixirs #
-
 Elixirs are a type of [[Potion]] that are consumed by a character to grant a [[Buff]] to that character. Elixirs are granted to [[Alchemists]] and [[Monks]].
 
 ## List of Elixirs ##

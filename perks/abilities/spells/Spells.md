@@ -1,5 +1,3 @@
-# Spells #
-
 Spells are a type of [[Ability]], casting Spells will increase a characters [[Arcane Resonance]].
 
 ## Spell Lists ##

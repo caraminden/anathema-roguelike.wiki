@@ -1,5 +1,3 @@
-# Analysis #
-
 ## Description ##
 
 You are exceptionally good at recognizing [[Enchantments]] on sight

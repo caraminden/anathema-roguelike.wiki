@@ -1,5 +1,3 @@
-# Monk #
-
 Level | Perks
 :-- | :--
 1  | [[Throat Strike]]

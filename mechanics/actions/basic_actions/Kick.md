@@ -1,5 +1,3 @@
-# Kick #
-
 ## Description ##
 
 Kicking a Locked [[Door]] in an attempt to knock the [[Door]] off of its hinges.

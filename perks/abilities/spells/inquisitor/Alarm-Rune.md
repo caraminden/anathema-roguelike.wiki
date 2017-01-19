@@ -1,5 +1,3 @@
-# Alarm Rune #
-
 ## Description ##
 
 You draw a magical rune on the ground that will alarm you if a monster walks over it.

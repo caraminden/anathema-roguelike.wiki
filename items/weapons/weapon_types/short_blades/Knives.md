@@ -1,5 +1,3 @@
-# Knives #
-
 Knives are the lightest type of [Short Blade](Short Blades).
 
 ## List of Knives ##

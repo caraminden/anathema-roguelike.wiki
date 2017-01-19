@@ -1,5 +1,3 @@
-# Cone #
-
 Cone is a type of [[Area of Effect]] that creates a cone shape from a targeted location in some direction
 
 ## Examples ##

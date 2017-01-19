@@ -1,5 +1,3 @@
-# Fixate #
-
 ## Description ##
 
 You focus intently on a single [[Enemy]].

@@ -1,5 +1,3 @@
-# Bow Mastery #
-
 Mastery Level | Benefits
 :-- | :--
 1 | +2 [[Weapon Damage]] with [[Bows]]

@@ -1,5 +1,3 @@
-# Constitution #
-
 Constitution represents a characters vitality and resistance to negative effects on your body, Constitution grants characters the following bonuses:
 
 ## Health Points ##

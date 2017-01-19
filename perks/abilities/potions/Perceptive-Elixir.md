@@ -1,5 +1,3 @@
-# Perceptive Elixir #
-
 ## Description ##
 
 You drink an [[Elixir]] that improves your [[Perception]].

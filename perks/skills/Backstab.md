@@ -1,5 +1,3 @@
-# Backstab #
-
 ## Description ##
 
 You can deal extra bonus damage with [[Sneak Attacks]] if additional conditions are met. 

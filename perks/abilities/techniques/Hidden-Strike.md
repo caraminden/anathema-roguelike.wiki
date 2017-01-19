@@ -1,5 +1,3 @@
-# Hidden Strike #
-
 ## Description ##
 
 You make a subtle [[Melee Attack]] that generates very little [[Motion]].

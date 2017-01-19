@@ -1,5 +1,3 @@
-# Fire Arrow #
-
 ## Description ##
 
 Fires an arrow that burns with a bright hot fire.

@@ -1,5 +1,3 @@
-If you want to avoid being [Detected](Detection) by your enemies, you should minimize the [[Stimuli]] you generate that can be percieved by your enemies.
-
 ## Common Methods of Detection Avoidance ##
 
 * Keep your [[Arcane Resonance]] below your [[Veil]]

@@ -1,5 +1,3 @@
-# Movement #
-
 ## Description ##
 
 Movement allows a character to move from one [[Location]] in the game world to an adjacent [Passable](Passability) [[Location]] via walking.

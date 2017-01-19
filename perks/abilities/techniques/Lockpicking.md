@@ -1,5 +1,3 @@
-# Lockpicking #
-
 ## Description ##
 
 You can unlock [[Doors]] with tools instead of [[Kicking]] them down.

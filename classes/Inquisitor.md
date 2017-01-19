@@ -1,5 +1,3 @@
-# Inquisitor #
-
 Level | Perks
 :-- | :--
 1  | Learn or Specialize in a [[Level 1 Inquisitor Spell]]
