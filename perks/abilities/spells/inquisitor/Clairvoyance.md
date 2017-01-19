@@ -6,7 +6,7 @@ You gain magical sight of a remote [[Location]].
 
 Action Type | [[Range]] | [[Action Speed]] | [[Stimuli]] Generation
 :-- | :-- | :-- | :-- | :-- | :-- | :-- | :--
-[[Magic Action]], [[Targeted Action]] | Long | Standard | 50 [[Sound]] and 80 [[Arcane Resonance]]
+[Magic Action](Magic Actions), [Targeted Action](Targeted Actions) | Long | Standard | 50 [[Sound]] and 80 [[Arcane Resonance]]
 
 ## Effect ##
 

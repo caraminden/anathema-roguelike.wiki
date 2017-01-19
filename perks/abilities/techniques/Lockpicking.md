@@ -6,7 +6,7 @@ You can unlock [[Doors]] with tools instead of [[Kicking]] them down.
 
 Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation
 :-- | :-- | :-- | :-- | :-- | :--
-[[Physical Action]], [[Targeted Action]] | Very Short | [[Line of Sight]], [[Line of Effect]], and Target: Locked [[Door]] | Very Slow | 60 [[Sound]]
+[Physical Action](Physical Actions), [Targeted Action](Targeted Actions) | Very Short | [[Line of Sight]], [[Line of Effect]], and Target: Locked [[Door]] | Very Slow | 60 [[Sound]]
 
 ## Effect ##
 

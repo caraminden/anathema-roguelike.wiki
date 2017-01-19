@@ -1,0 +1,1 @@
+Opacity is a value from 0 to 1 that represents how well [[Light]] can pass through a [[Location]], it is also important for calculating a character's [[Stealth]].

@@ -8,7 +8,7 @@ A [[Ranged Weapon Attack]] that can bounce off of walls to find a path to a targ
 
 Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation | [[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :-- | :-- | :--
-[[Physical Action]], [[Targeted Action]] | [[Weapon Range]] | Target: [[Enemy]] | Standard | 50 [[Motion]] and 30 [[Sound]] | 50
+[Physical Action](Physical Actions), [Targeted Action](Targeted Actions) | [[Weapon Range]] | Target: [[Enemy]] | Standard | 50 [[Motion]] and 30 [[Sound]] | 50
 
 ## Effect ##
 

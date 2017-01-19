@@ -6,7 +6,7 @@ You throw a [[Bomb]] at your feet that explodes into a dark cloud of opaque smok
 
 Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation | [[Endurance]] Cost | [[Charges]]
 :-- | :-- | :-- | :-- | :-- | :-- | :-- | :--
-[[Physical Action]], [[Targeted Action]] | Point Blank | [[Line of Sight]] and [[Line of Effect]] | Standard | 50 [[Motion]] and 30 [[Sound]] | 50 | 2
+[Physical Action](Physical Actions), [Targeted Action](Targeted Actions) | Point Blank | [[Line of Sight]] and [[Line of Effect]] | Standard | 50 [[Motion]] and 30 [[Sound]] | 50 | 2
 
 ## Effect ##
 

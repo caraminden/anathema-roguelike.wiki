@@ -6,7 +6,7 @@ A [[Ranged Weapon Attack]] that pierces through characters instead of simply att
 
 Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation | [[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :-- | :-- | :--
-[[Physical Action]], [[Targeted Action]] | [[Weapon Range]] | [[Line of Sight]], [[Line of Effect]], Target: [[Enemy]] | Standard | 50 [[Motion]] and 30 [[Sound]] | 75
+[Physical Action](Physical Actions), [Targeted Action](Targeted Actions) | [[Weapon Range]] | [[Line of Sight]], [[Line of Effect]], Target: [[Enemy]] | Standard | 50 [[Motion]] and 30 [[Sound]] | 75
 
 ## Effect ##
 

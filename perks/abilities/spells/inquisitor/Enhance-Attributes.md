@@ -6,7 +6,7 @@ Magically improves all of the aspects of your physical body.
 
 Action Type | [[Duration]] | [[Action Speed]] | [[Stimuli]] Generation
 :-- | :-- | :-- | :-- | :-- | :--
-[[Magic Action]], [[Buff Action]] | Permanent | Standard | 50 [[Sound]] and 75 [[Arcane Resonance]] for the [[Duration]]
+[Magic Action](Magic Actions), [[Buff Action]] | Permanent | Standard | 50 [[Sound]] and 75 [[Arcane Resonance]] for the [[Duration]]
 
 ## Effect ##
 

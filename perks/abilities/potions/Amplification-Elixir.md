@@ -6,7 +6,7 @@ You drink an [[Elixir]] that improves your [[Hearing]].
 
 Action Type | [[Duration]] | [[Action Speed]] | [[Stimuli]] Generation | [[Charges]]
 :-- | :-- | :-- | :-- | :-- | :-- | :-- | :--
-[[Magic Action]], [[Buff Action]] | Long | Standard | 20 [[Motion]], 10 [[Sound]], and 50 [[Arcane Resonance]] for the [[Duration]] | 3
+[Magic Action](Magic Actions), [[Buff Action]] | Long | Standard | 20 [[Motion]], 10 [[Sound]], and 50 [[Arcane Resonance]] for the [[Duration]] | 3
 
 ## Effect ##
 

@@ -6,7 +6,7 @@ You whirl around in a circle, attacking with both [[Weapons]] dealing full [[Dam
 
 Action Type | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation | [[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :-- | :-- | :--
-[[Physical Action]] | [[Line of Sight]], [[Line of Effect]], Target: [[Enemy]], and [[Dual Wielding]] | Slow | 150 [[Motion]] and 60 [[Sound]] | 100
+[Physical Action](Physical Actions) | [[Line of Sight]], [[Line of Effect]], Target: [[Enemy]], and [[Dual Wielding]] | Slow | 150 [[Motion]] and 60 [[Sound]] | 100
 
 ## Effect ##
 

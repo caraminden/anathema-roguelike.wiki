@@ -6,7 +6,7 @@ You begin to run very quickly.
 
 Action Type | [[Duration]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation | [[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :--
-[[Physical Action]], [[Buff Action]] | Permanent | Not [[Fatigued]] | Instant | None | 20 per [[Segment]]
+[Physical Action](Physical Actions), [[Buff Action]] | Permanent | Not [[Fatigued]] | Instant | None | 20 per [[Segment]]
 
 ## Effect ##
 

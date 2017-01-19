@@ -6,7 +6,7 @@ You draw a magical rune on the ground that will alarm you if a monster walks ove
 
 Action Type | [[Range]] | [[Action Speed]] | [[Stimuli]] Generation
 :-- | :-- | :-- | :-- | :-- | :-- | :-- | :--
-[[Magic Action]], [[Targeted Action]] | Point Blank | Standard | 50 [[Sound]] and 100 [[Arcane Resonance]]
+[Magic Action](Magic Actions), [Targeted Action](Targeted Actions) | Point Blank | Standard | 50 [[Sound]] and 100 [[Arcane Resonance]]
 
 ## Effect ##
 

@@ -6,7 +6,7 @@ You make a subtle [[Melee Attack]] that generates very little [[Motion]].
 
 Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation | [[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :-- | :-- | :--
-[[Physical Action]], [[Targeted Action]] | [[Weapon Range]] | [[Line of Sight]], [[Line of Effect]], and Target: [[Enemy]] | Standard | 20 [[Motion]] and 30 [[Sound]] | 75
+[Physical Action](Physical Actions), [Targeted Action](Targeted Actions) | [[Weapon Range]] | [[Line of Sight]], [[Line of Effect]], and Target: [[Enemy]] | Standard | 20 [[Motion]] and 30 [[Sound]] | 75
 
 ## Effect ##
 

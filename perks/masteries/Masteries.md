@@ -1,17 +1,17 @@
-When you gain a level in a [[Class]], one of the things you can gain is +1 to one of the following Masteries
+When you gain a level in a [[Class]], one of the things you may gain is +1 to one of the following Masteries
 
 * [[Spell Casting Mastery]]
 * [[Potion Mastery]]
 * Melee Weapon Masteries
-    * [[Short Blades]]
-    * [[Long Blades]]
-    * [[Spears]]
-    * [[Blunt Weapons]]
-    * [[Unarmed]]
-    * [[Dual Wield]]
+    * [[Short Blade Mastery]]
+    * [[Long Blade Mastery]]
+    * [[Spear Mastery]]
+    * [[Blunt Weapon Mastery]]
+    * [[Unarmed Mastery]]
+    * [[Dual Wield Mastery]]
 * Ranged Weapon Masteries
-    * [[Bows]]
-    * [[Crossbows]]
-    * [[Throwing Weapons]]
+    * [[Bow Mastery]]
+    * [[Crossbow Mastery]]
+    * [[Throwing Weapons Mastery]]
 
 Leveling up a mastery will increase the effectiveness of the associated playstyle, the pages on each individual mastery has more details about what you will gain from each level. Masteries gained from different [[Classes]] will stack with each other, so if you take levels from two different spell casting [[Classes]], like [[Inquisitor]] and [[Druid]], levels from both classes will increase your ability to cast all spells via [[Spell Casting Mastery]] levels.

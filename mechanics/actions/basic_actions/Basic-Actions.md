@@ -1,10 +1,12 @@
-Basic Actions and the [[Actions]] that all characters start the game with.
+Basic Actions are the [[Actions]] that all characters start the game with.
 
 ## List of Basic Actions ##
 
-* [[Movement]]
+* [[Walk]]
+* [[Run]]
 * [[Wait]]
 * [[Basic Attack]]
 * [[Equip Item]]
 * [[Weapon Swap]]
 * [[Kick]]
+* [[Reload Crossbow]]

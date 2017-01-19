@@ -6,7 +6,7 @@ Fires an arrow that burns with a bright hot fire.
 
 Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation | [[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :-- | :-- | :--
-[[Physical Action]], [[Targeted Action]] | [[Weapon Range]] | [[Line of Sight]], [[Line of Effect]], and [[Weapon Type]]: [[Bow]] or [[Weapon Type]]: [[Crossbow]] | Standard | 50 [[Motion]] and 30 [[Sound]] | 75
+[Physical Action](Physical Actions), [Targeted Action](Targeted Actions) | [[Weapon Range]] | [[Line of Sight]], [[Line of Effect]], and [[Weapon Type]]: [[Bow]] or [[Weapon Type]]: [[Crossbow]] | Standard | 50 [[Motion]] and 30 [[Sound]] | 75
 
 ## Effect ##
 

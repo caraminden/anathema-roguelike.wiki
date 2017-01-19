@@ -1,7 +1,7 @@
 ## Common Methods of Detection Avoidance ##
 
 * Keep your [[Arcane Resonance]] below your [[Veil]]
-* Keep your [[Attenuation]] high enough to silence the [[Sound]] of your [[Movement]]
+* Keep your [[Attenuation]] high enough to silence the [[Sound]] of your [Walking](Walk) and [Running](Run) if possible. 
 * Stay in areas of low [[Light]] in order to stay [[Concealed]]
 * Stay out of the [[Field of View]] of your enemies if you are [[Visible]] or only [[Parially Concealed]]
 * If your [[Concealment]] is only a few points over the threshold to stay [[Concealed]], try to avoid any [[Motion]] in view of enemies as it will probably result in becoming [[Visible]]

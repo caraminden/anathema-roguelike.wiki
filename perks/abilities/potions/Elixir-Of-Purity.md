@@ -6,7 +6,7 @@ You drink an [[Elixir]] that cures you of all [[Status Effects]] caused by [[Mag
 
 Action Type | [[Duration]] | [[Action Speed]] | [[Stimuli]] Generation | [[Charges]]
 :-- | :-- | :-- | :-- | :-- | :-- | :-- | :--
-[[Magic Action]], [[Buff Action]] | Medium | Standard | 20 [[Motion]], 10 [[Sound]], and 100 [[Arcane Resonance]] for the [[Duration]] | 2
+[Magic Action](Magic Actions), [[Buff Action]] | Medium | Standard | 20 [[Motion]], 10 [[Sound]], and 100 [[Arcane Resonance]] for the [[Duration]] | 2
 
 ## Effect ##
 

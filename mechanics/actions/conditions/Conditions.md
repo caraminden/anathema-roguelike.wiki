@@ -4,6 +4,5 @@ Conditions must be fulfilled in order for an [[Action]] to be usable.
 
 * [[Line of Sight]]
 * [[Line of Effect]]
-* [[Weapon Type]]
-* [[Low Light Level]]
-            
+* [[Primary Weapon Condition]]
+* [[Secondary Weapon Condition]]

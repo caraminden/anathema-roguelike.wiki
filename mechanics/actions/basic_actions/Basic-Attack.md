@@ -1,12 +1,10 @@
-## Description ##
-
 Basic Attack is a [[Weapon Attack]] with no additional [[Effect]].
 
 ## Action Properties ##
 
 Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation |[[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :-- | :-- | :--
-[[Physical Action]], [[Targeted Action]] | [[Weapon Range]] | [[Line of Sight]] and [[Line of Effect]] | Standard | Weapon Dependent | 20
+[Physical Action](Physical Actions), [Targeted Action](Targeted Actions) | [[Weapon Range]] | [[Line of Sight]] and [[Line of Effect]] | [[Weapon Speed]] | 50 [[Sound]] and 50 [[Motion]] | 30
 
 ## Effect ##
 

@@ -6,7 +6,7 @@ You disappear from sight, becoming almost invisible for a short time, but any [[
 
 Action Type | [[Duration]] | [[Action Speed]] | [[Stimuli]] Generation | [[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :--
-[[Physical Action]], [[Buff Action]] | Very Quick | Standard | None | 100
+[Physical Action](Physical Actions), [[Buff Action]] | Very Quick | Standard | None | 100
 
 ## Effect ##
 

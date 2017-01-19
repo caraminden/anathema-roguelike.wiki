@@ -1,0 +1,1 @@
+A Trigger declares what must occur in order to cause a specific [[Triggered Action]] to automatically happen, each [[Triggered Action]] defines its own Trigger.

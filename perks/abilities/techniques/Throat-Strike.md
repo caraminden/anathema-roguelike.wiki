@@ -6,7 +6,7 @@ You hit your target in the throat in order to make sure they cannot yell for hel
 
 Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation | [[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :-- | :-- | :--
-[[Physical Action]], [[Targeted Action]] | [[Weapon Range]] | [[Line of Sight]], [[Line of Effect]], Target: [[Enemy]], and [[Weapon Type]]: [[Unarmed]] | Standard | 50 [[Motion]] and 30 [[Sound]] | 60
+[Physical Action](Physical Actions), [Targeted Action](Targeted Actions) | [[Weapon Range]] | [[Line of Sight]], [[Line of Effect]], Target: [[Enemy]], and [[Weapon Type]]: [[Unarmed]] | Standard | 50 [[Motion]] and 30 [[Sound]] | 60
 
 ## Effect ##
 

@@ -6,7 +6,7 @@ You throw your [[Long Blade]] at the target.
 
 Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation | [[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :-- | :-- | :--
-[[Physical Action]], [[Targeted Action]] | Medium | [[Line of Sight]], [[Line of Effect]], Target: [[Enemy]], and [[Weapon Type]]: [[Long Blade]] | Standard | 80 [[Motion]] and 30 [[Sound]] | 75
+[Physical Action](Physical Actions), [Targeted Action](Targeted Actions) | Medium | [[Line of Sight]], [[Line of Effect]], Target: [[Enemy]], and [[Weapon Type]]: [[Long Blade]] | Standard | 80 [[Motion]] and 30 [[Sound]] | 75
 
 ## Effect ##
 

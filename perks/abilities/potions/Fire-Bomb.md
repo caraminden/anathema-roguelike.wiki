@@ -6,7 +6,7 @@ You throw a [[Bomb]] that explodes into a torrent of fire.
 
 Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation | [[Endurance]] Cost | [[Charges]]
 :-- | :-- | :-- | :-- | :-- | :-- | :-- | :--
-[[Physical Action]], [[Targeted Action]] | Short + [[Strength]] / 4 | [[Line of Sight]] and [[Line of Effect]] | Standard | 50 [[Motion]] and 30 [[Sound]] | 50 | 2
+[Physical Action](Physical Actions), [Targeted Action](Targeted Actions) | Short + [[Strength]] / 4 | [[Line of Sight]] and [[Line of Effect]] | Standard | 50 [[Motion]] and 30 [[Sound]] | 50 | 2
 
 ## Effect ##
 

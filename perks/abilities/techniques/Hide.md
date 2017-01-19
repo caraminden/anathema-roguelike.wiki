@@ -6,7 +6,7 @@ When you [[Wait]], you also take some time to hide yourself, either by crouching
 
 Action Type | [[Action Speed]]
 :-- | :--
-[[Physical Action]], [[Wait Action]] | Standard
+[Physical Action](Physical Actions), [[Wait Action]] | Standard
 
 Grants a 20% [[Concealment]] until your next turn
 

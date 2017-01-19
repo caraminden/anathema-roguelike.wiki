@@ -6,7 +6,7 @@ You throw a [[Bomb]] at that explodes into a cloud of [[Gas]] that damages chara
 
 Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation | [[Endurance]] Cost | [[Charges]]
 :-- | :-- | :-- | :-- | :-- | :-- | :-- | :--
-[[Physical Action]], [[Targeted Action]] | Very Short + [[Strength]] / 5 | [[Line of Sight]] and [[Line of Effect]] | Standard | 50 [[Motion]] and 30 [[Sound]] | 50 | 1
+[Physical Action](Physical Actions), [Targeted Action](Targeted Actions) | Very Short + [[Strength]] / 5 | [[Line of Sight]] and [[Line of Effect]] | Standard | 50 [[Motion]] and 30 [[Sound]] | 50 | 1
 
 ## Effect ##
 

@@ -6,7 +6,7 @@ You make an extremely powerful [[Attack]] that will probably leave you vulnerabl
 
 Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation | [[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :-- | :-- | :--
-[[Physical Action]], [[Targeted Action]] | [[Weapon Range]] | [[Line of Sight]], [[Line of Effect]], and Target: [[Enemy]] | Very Slow | 100 [[Motion]] and 50 [[Sound]] | 175
+[Physical Action](Physical Actions), [Targeted Action](Targeted Actions) | [[Weapon Range]] | [[Line of Sight]], [[Line of Effect]], and Target: [[Enemy]] | Very Slow | 100 [[Motion]] and 50 [[Sound]] | 175
 
 ## Effect ##
 

@@ -1,0 +1,1 @@
+Movement Actions are [[Actions]] that move a character from one [[Location]] to another [[Location]].

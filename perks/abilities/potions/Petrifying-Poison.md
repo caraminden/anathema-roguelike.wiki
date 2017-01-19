@@ -6,7 +6,7 @@ When you [Apply](Apply Poison) the [[Poison]] to one of your [[Weapons]], [[Weap
 
 Action Type | [[Duration]] | [[Action Speed]] | [[Stimuli]] Generation | [[Charges]]
 :-- | :-- | :-- | :-- | :-- | :-- | :-- | :--
-[[Physical Action]], [[Buff Action]] | Very Long | Very Long | 20 [[Motion]] and 10 [[Sound]] | 1
+[Physical Action](Physical Actions), [[Buff Action]] | Very Long | Very Long | 20 [[Motion]] and 10 [[Sound]] | 1
 
 ## Effect ##
 

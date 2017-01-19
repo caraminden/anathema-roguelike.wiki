@@ -6,7 +6,7 @@ You drink an [[Elixir]] that improves your [[Action Speed]] with [[Movement]].
 
 Action Type | [[Duration]] | [[Action Speed]] | [[Stimuli]] Generation | [[Charges]]
 :-- | :-- | :-- | :-- | :-- | :-- | :-- | :--
-[[Magic Action]], [[Buff Action]] | Quick | Standard | 20 [[Motion]], 10 [[Sound]], and 50 [[Arcane Resonance]] for the [[Duration]] | 2
+[Magic Action](Magic Actions), [[Buff Action]] | Quick | Standard | 20 [[Motion]], 10 [[Sound]], and 50 [[Arcane Resonance]] for the [[Duration]] | 2
 
 ## Effect ##
 

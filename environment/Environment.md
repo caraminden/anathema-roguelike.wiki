@@ -1,0 +1,1 @@
+An Environment represents an area a character may find themselves in, and describes any special properties of that area. For example, if a character is in a Crystal Cave, they are likely to find caves made of glowing crystals that make it hard to remain [[Concealed]] near the walls of the Environment.

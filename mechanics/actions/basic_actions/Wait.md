@@ -1,12 +1,12 @@
 ## Description ##
 
-Wait causes time to pass while doing nothing, this can be used to wait for a better time to act, or to invoke [[Wait Actions]].
+Wait causes time to pass while doing nothing, this can be used to wait for a better time to act, or to trigger [[Wait Actions]].
 
 ## Action Properties ##
 
 Action Type | [[Action Speed]]
 :-- | :--
-[[Physical Action]] | Standard
+[Physical Action](Physical Actions) | Standard
 
 ## Effect ##
 

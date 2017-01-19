@@ -6,7 +6,7 @@ You focus intently on a single [[Enemy]].
 
 Action Type | [[Duration]] | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :-- | :-- | :--
-[[Physical Action]], [[Targeted Action]], [[Buff Action]] | Permanent | Long | [[Line of Sight]], Target: [[Enemy]] and Not [[Fatigued]] | Long | 10 per [[Segment]]
+[Physical Action](Physical Actions), [Targeted Action](Targeted Actions), [[Buff Action]] | Permanent | Long | [[Line of Sight]], Target: [[Enemy]] and Not [[Fatigued]] | Long | 10 per [[Segment]]
 
 ## Effect ##
 

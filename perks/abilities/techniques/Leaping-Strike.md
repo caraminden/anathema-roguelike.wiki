@@ -6,7 +6,7 @@ You jump to your target and perform a [[Melee Attack]] against it.
 
 Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation | [[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :-- | :--
-[[Physical Action]], [[Targeted Action]] | Short | [[Line of Sight]], [[Line of Effect]], and Target: [[Enemy]] | Standard | 100 [[Motion]] and 50 [[Sound]] | 90
+[Physical Action](Physical Actions), [Targeted Action](Targeted Actions) | Short | [[Line of Sight]], [[Line of Effect]], and Target: [[Enemy]] | Standard | 100 [[Motion]] and 50 [[Sound]] | 90
 
 ## Effect ##
 

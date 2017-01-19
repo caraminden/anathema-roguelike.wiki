@@ -6,7 +6,7 @@ You perform a flying kick towards your target, potentially stunning them.
 
 Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation | [[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :-- | :--
-[[Physical Action]], [[Targeted Action]] | Short | [[Line of Sight]], [[Line of Effect]] | Standard | 100 [[Motion]] and 50 [[Sound]] | 100
+[Physical Action](Physical Actions), [Targeted Action](Targeted Actions) | Short | [[Line of Sight]], [[Line of Effect]] | Standard | 100 [[Motion]] and 50 [[Sound]] | 100
 
 ## Effect ##
 

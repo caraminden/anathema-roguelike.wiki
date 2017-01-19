@@ -6,7 +6,7 @@ You throw a rock to a point in the distance in order to distract from your true 
 
 Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation | [[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :--
-[[Physical Action]], [[Targeted Action]] | Medium | [[Line of Sight]] and [[Line of Effect]] | Standard | 75 [[Motion]] and 10 [[Sound]] | 60
+[Physical Action](Physical Actions), [Targeted Action](Targeted Actions) | Medium | [[Line of Sight]] and [[Line of Effect]] | Standard | 75 [[Motion]] and 10 [[Sound]] | 60
 
 ## Effect ##
 

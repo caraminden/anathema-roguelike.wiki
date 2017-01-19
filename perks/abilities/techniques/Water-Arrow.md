@@ -6,7 +6,7 @@ Shoots the target with an arrow that causes a large splash of water on contact.
 
 Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation | [[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :-- | :-- | :--
-[[Physical Action]], [[Targeted Action]] | [[Weapon Range]] | [[Line of Sight]], [[Line of Effect]], and [[Weapon Type]]: [[Bow]] | Standard | 30 [[Motion]] and 30 [[Sound]] | 30
+[Physical Action](Physical Actions), [Targeted Action](Targeted Actions) | [[Weapon Range]] | [[Line of Sight]], [[Line of Effect]], and [[Weapon Type]]: [[Bow]] | Standard | 30 [[Motion]] and 30 [[Sound]] | 30
 
 ## Effect ##
 

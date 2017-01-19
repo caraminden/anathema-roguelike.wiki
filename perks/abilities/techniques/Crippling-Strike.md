@@ -6,7 +6,7 @@ You attack at a weak point [[Crippling]] your opponent.
 
 Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation | [[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :-- | :-- | :--
-[[Physical Action]], [[Targeted Action]] | [[Weapon Range]] | [[Line of Sight]], [[Line of Effect]], and Target: [[Enemy]] | Standard | 50 [[Motion]] and 30 [[Sound]] | 50
+[Physical Action](Physical Actions), [Targeted Action](Targeted Actions) | [[Weapon Range]] | [[Line of Sight]], [[Line of Effect]], and Target: [[Enemy]] | Standard | 50 [[Motion]] and 30 [[Sound]] | 50
 
 ## Effect ##
 

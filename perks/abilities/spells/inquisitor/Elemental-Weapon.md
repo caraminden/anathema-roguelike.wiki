@@ -6,7 +6,7 @@ You transmute your [[Weapon]] into a raw elemental force aligned with a random e
 
 Action Type | [[Duration]] | [[Action Speed]] | [[Stimuli]] Generation
 :-- | :-- | :-- | :-- | :-- | :--
-[[Magic Action]], [[Spell Action]], [[Buff Action]] | Permanent | Standard | 150 Arcane Resonance
+[Magic Action](Magic Actions), [[Spell Action]], [[Buff Action]] | Permanent | Standard | 150 Arcane Resonance
 
 ## Effect ##
 

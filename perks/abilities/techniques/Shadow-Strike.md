@@ -8,7 +8,7 @@ You use your mastery over shadows to create a small portal in the shadows near y
 
 Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation | [[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :-- | :-- | :--
-[[Magic Action]], [[Targeted Action]] | Medium | [[Low Light Level]], [[Line of Sight]], and Target: [[Enemy]] and [[Low Light Level]] | Standard | 50 [[Motion]], 30 [[Sound]], and 50 [[Arcane Resonance]] | 20
+[Magic Action](Magic Actions), [Targeted Action](Targeted Actions) | Medium | [[Low Light Level]], [[Line of Sight]], and Target: [[Enemy]] and [[Low Light Level]] | Standard | 50 [[Motion]], 30 [[Sound]], and 50 [[Arcane Resonance]] | 20
 
 ## Effect ##
 

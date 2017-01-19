@@ -1,4 +1,4 @@
-An Action is anything a character can do in the game, while every character in the game has [[Basic Actions]] like [[Movement]] and [[Equipping Items]], additional Actions are often granted to characters by [[Perks]].
+An Action is anything a character can do in the game, while every character in the game has [[Basic Actions]] like [Walking](Walk) and [Equipping Items](Equip Items), additional Actions are often granted to characters by [[Perks]].
 
 Each Action has several properties that describe what they do and how their Effect can be applied.
 

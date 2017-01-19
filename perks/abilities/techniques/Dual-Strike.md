@@ -6,7 +6,7 @@ You attack simultaneously with both [[Weapons]] dealing full [[Damage]] with eac
 
 Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation | [[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :-- | :-- | :--
-[[Physical Action]], [[Targeted Action]] | [[Weapon Range]] | [[Line of Sight]], [[Line of Effect]], Target: [[Enemy]], and [[Dual Wielding]] | Standard | 50 [[Motion]] and 30 [[Sound]] | 60
+[Physical Action](Physical Actions), [Targeted Action](Targeted Actions) | [[Weapon Range]] | [[Line of Sight]], [[Line of Effect]], Target: [[Enemy]], and [[Dual Wielding]] | Standard | 50 [[Motion]] and 30 [[Sound]] | 60
 
 ## Effect ##
 

@@ -6,7 +6,7 @@ You drink an [[Elixir]] that grants [[Temporary Health]].
 
 Action Type | [[Duration]] | [[Action Speed]] | [[Stimuli]] Generation | [[Charges]]
 :-- | :-- | :-- | :-- | :-- | :-- | :-- | :--
-[[Magic Action]], [[Buff Action]] | Long | Standard | 20 [[Motion]], 10 [[Sound]], and 75 [[Arcane Resonance]] for the [[Duration]] | 2
+[Magic Action](Magic Actions), [[Buff Action]] | Long | Standard | 20 [[Motion]], 10 [[Sound]], and 75 [[Arcane Resonance]] for the [[Duration]] | 2
 
 ## Effect ##
 
