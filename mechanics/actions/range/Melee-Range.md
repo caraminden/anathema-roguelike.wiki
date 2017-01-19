@@ -1,3 +1,3 @@
 # Melee Range #
 
-A character's Melee Range is almost always 1, unless that character has [[Reach]].
+A character's Melee Range is the [[Range]] it has with [[Weapon Attacks]] when wielding a [Melee Weapon](Melee Weapons), Melee Range is always 1.

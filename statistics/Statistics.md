@@ -1,6 +1,6 @@
 # Statistics #
 
-Statistics are any property of a character that can be represented by a number.
+Statistics are various aspects of a character that are each represented by a number. Some Statistics are direct properties of a character like [[Attributes]], while some are a function of other properties of the character, like the [[Items]] the character is wearing, the [[Perks]] the character has, or even other Statistics.
 
 * [[Attributes]]
     * [[Strength]]
@@ -10,8 +10,10 @@ Statistics are any property of a character that can be represented by a number.
     * [[Perception]]
 * [[Resources]]
     * [[Health]]
+        * [[Temporary Health]]
     * [[Endurance]]
-* Detection Avoidance
+        * [[Fatigued]]
+Armor Statistics
     * [[Concealment]]
     * [[Attenuation]]
     * [[Veil]]
@@ -19,3 +21,8 @@ Statistics are any property of a character that can be represented by a number.
     * [[Vision]]
     * [[Hearing]]
     * [[Sense Magic]]
+* [[Weapon Damage]]
+    * [[Accuracy]]
+    * [[Static Weapon Damage]]
+    * [[Multiplicative Weapon Damage]]
+* [[Weapon Speed]]

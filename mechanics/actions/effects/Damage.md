@@ -2,13 +2,6 @@
 
 Damage is a type of [[Effect]], each application of Damage has a [[Damage Type]] and an amount of Damage.
 
-## Amount of Damage ##
+Each point of Damage dealt to a character removes 1 point of that character's [[Health]]. The most common way to deal Damage to your enemies is with [[Weapon Attacks]] which deal an amount of Damage to the attacked enemy based on the [[Weapon Damage]] calculation.
 
-The amount of Damage an [[Attack]] deals is represented in an amount of dice + a static [[Modifier]]
-
-**Examples:**
-
-* 2d8 + 3 = (1 to 8) + (1 to 8) + 3
-* 3d10 + 2 = (1 to 10) + (1 to 10) + (1 to 10) + 2
-* 1d12 + 6 = (1 to 12) + 6
 

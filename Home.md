@@ -31,9 +31,10 @@ Once you have reclaimed all of Nyx’s lost strength and released her people fro
                 * [[Temporary Health]]
             * [[Endurance]]
                 * [[Fatigued]]
-        * [[Concealment]]
-        * [[Attenuation]]
-        * [[Veil]]
+        Armor Statistics
+            * [[Concealment]]
+            * [[Attenuation]]
+            * [[Veil]]
         * Senses
             * [[Vision]]
             * [[Hearing]]
@@ -88,6 +89,13 @@ Once you have reclaimed all of Nyx’s lost strength and released her people fro
 * [[Items]]
     * [[Inventory]]
     * [[Equipment Slots]]
+        * [[Primary Weapon]]
+        * [[Secondary Weapon]]
+        * [[Chest]]
+        * [[Head]]
+        * [[Legs]]
+        * [[Feet]]
+        * [[Neck]]
     * [[Weapons]]
         * [Materials](Weapon Materials)
             * [[Metal]]

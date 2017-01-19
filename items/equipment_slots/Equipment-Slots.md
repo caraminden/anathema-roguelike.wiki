@@ -4,10 +4,10 @@ Equipment Slots are the places a character can [Equip Items](Equip Item) to. Eac
 
 ## List of Equipment Slots ##
 
-* Primary Weapon
-* Secondary Weapon
-* Chest
-* Head
-* Legs
-* Feet
-* Neck
+* [[Primary Weapon]]
+* [[Secondary Weapon]]
+* [[Chest]]
+* [[Head]]
+* [[Legs]]
+* [[Feet]]
+* [[Neck]]

@@ -2,7 +2,7 @@
 
 ## Description ##
 
-Weapon Swap is a [[Basic Action]] that allows a character swap the [[Weapons]] in their Primary Weapon slot with the [[Weapons]] in their Secondary Weapon slot.
+Weapon Swap is a [[Basic Action]] that allows a character swap the [[Weapons]] in their [[Primary Weapon]] slot with the [[Weapons]] in their [[Secondary Weapon]] slot.
 
 ## Action Properties ##
 

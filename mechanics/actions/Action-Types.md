@@ -6,7 +6,6 @@ Every [[Action]] has one or more Action Type that describe its general usage and
 
 * [[Physical Actions]]
 * [[Magic Actions]]
-* [[Spell Actions]]
 * [[Targeted Actions]]
 * [[Buff Actions]]
 * [[Wait Actions]]

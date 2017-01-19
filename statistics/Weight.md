@@ -1,9 +1,3 @@
 # Weight #
 
-Weight represents how heavy the [[Items]] you are wearing are, the heavier your gear is, the more difficult it becomes to exert yourself.
-
-Each point of Weight makes [[Actions]] cost 1% more [[Endurance]]
-
-The Weight of your [[Weapons]] has a much larger effect on [[Weapon Attacks]] than on other types of [[Actions]]
-
-Each point of [[Weapon Weight]] makes [[Weapon Attacks]] cost 5% more [[Endurance]]
+Weight represents how heavy the [[Items]] a character is wearing are, the heavier their gear is, the more their [[Actions]] will be [Encumbered](Encumbrance). The Weight of a character's [[Weapon]] is especially relevant as it confers additional [[Encumbrance]] penalties to [[Weapon Attacks]].

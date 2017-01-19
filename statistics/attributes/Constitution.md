@@ -1,12 +1,12 @@
 # Constitution #
 
-Constitution represents a characters vitality and resistance to negative effects on your body,Constitution grants characters the following bonuses:
+Constitution represents a characters vitality and resistance to negative effects on your body, Constitution grants characters the following bonuses:
 
 ## Health Points ##
-Constitution increases a characters [[Health Points]]
+Each point of Constitution increases a characters [[Health Points]] by 1 per [[Level]].
 
 ## Endurance ##
-Constitution increases a characters [[Endurance]]
+Each point of Constitution increases a characters [[Endurance]] by 5 points.
 
 ## Reduced Status Effect Duration ##
 

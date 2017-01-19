@@ -1,3 +1,5 @@
 # Movement Speed #
 
-An important aspect of the [[Turn System]] is Movement Speed, this is a property of a character that represents how long it takes them to move a single space in the game. A characters base movement speed can be modified by [[Buffs]] and [[Status Effects]].
+One of the most important [[Actions]] in the game is [[Movement]], by default [[Movement]] has a Standard [[Action Speed]], but is the [[Action]] whose speed is most commonly modified, [Movement's](Movement) [[Action Speed]] is hindered by a character's [[Encumbrance]] and increased by [[Agility]], and certain [[Perks]].
+
+The most common way to increase Movement Speed is by [Sprinting](Sprint).

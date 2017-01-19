@@ -1,3 +1,0 @@
-A Natural Weapon is a weapon made from the body of a character, this includes [[Unarmed]], as well as things like the claws and bites of [[Shapeshifted]] [[Druids]].  Certain [[Enemies]] may also employ Natural Weapons.
-
-The main difference between Natural Weapons and normal [[Weapons]] is that the [[Damage]] they deal is based on a character's [[Masteries]] or [[Specializations]] instead of the properties of the [[Weapon]] wielded by the character. For example, the [[Damage]] dealt by [[Unarmed]] is purely a function of a character's [[Unarmed Mastery]].
