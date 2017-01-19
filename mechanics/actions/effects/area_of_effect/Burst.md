@@ -4,7 +4,7 @@ Burst is a type of [[Area of Effect]] that creates a diamond shape centered on t
 
 ## Examples ##
 
-In each example the "X" is the targeted [[Location]] and each "#" represents a [[Location]] that is considered insidde the [[Area of Effect]].
+In each example the "X" is the targeted [[Location]] and each "#" represents a [[Location]] that is considered inside the [[Area of Effect]].
 
 ### Burst:1 ###
 ```
