@@ -1,0 +1,1 @@
+Volcanic Tunnels are a type of [[Cave]] very similar to [[Stone Caves]], but are filled with pools of [[Lava]].

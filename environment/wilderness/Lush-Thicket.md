@@ -1,0 +1,1 @@
+Lush Thickets are dense areas filled mostly with [Bushes](Bush).

@@ -1,0 +1,1 @@
+When activated the Deafening Trap causes the character that activated become [[Deafened]] for a Long [[Duration]].

@@ -1,0 +1,1 @@
+Trees have 0.7 [[Opacity]] and are not [Passable](Passability).

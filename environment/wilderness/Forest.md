@@ -1,0 +1,1 @@
+Forests are wide open areas mostly filled with [Trees](Tree) and some [Bushes](Bush).

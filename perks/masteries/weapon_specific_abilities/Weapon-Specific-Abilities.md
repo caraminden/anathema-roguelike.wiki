@@ -1,1 +1,1 @@
-Some [[Weapon Masteries]] grant [[Abilities]] that have the [Condition](Conditions) that they only work when wielding a [[Weapon]] of the type that corresponds with the [[Weapon Mastery]] that granted the Weapon Specific Ability.
+Weapon Specific Abilities are [[Abilities]] that have the [Condition](Conditions) that they only work when wielding a specific type of [[Weapon]]. Most Weapon Specific Abilities are granted my the [[Weapon Mastery]] that corresponds with that specific type of [[Weapon]].

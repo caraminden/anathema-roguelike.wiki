@@ -1,0 +1,1 @@
+Foxfire is a bioluminescent fungus that glows green.

@@ -1,0 +1,1 @@
+Characters moving over a [[Location]] covered in Mud have some difficulty moving. While standing on Mud characters have a 25% penalty to [[Movement Speed]] and [Physical](Physical Actions) [[Movement Actions]] cost 25% more [[Endurance]].

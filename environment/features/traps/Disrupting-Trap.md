@@ -1,0 +1,1 @@
+When activated the Disrupting Trap causes the character that activated become [[Disrupted]] for a Long [[Duration]].

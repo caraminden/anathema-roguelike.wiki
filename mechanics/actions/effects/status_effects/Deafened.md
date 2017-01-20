@@ -1,0 +1,1 @@
+When a character is Deafened they are unable to use their [[Hearing]], they cannot hear anything around them.

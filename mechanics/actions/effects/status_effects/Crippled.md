@@ -1,0 +1,1 @@
+When a character is Crippled they have a 50% penalty to [[Movement Speed]].

@@ -1,0 +1,1 @@
+When a character is Slowed they have a 50% penalty to [[Action Speed]].

@@ -1,0 +1,1 @@
+When activated the Teleportation Trap causes the character that activated it to be randomly teleported to another [[Location]] in the [[Environment]].

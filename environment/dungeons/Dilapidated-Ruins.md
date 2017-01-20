@@ -1,0 +1,1 @@
+Dilaplidated Ruins are a type of [[Dungeon]] which has been ravaged by time. It is very unlikely to come across a locked [[Door]] in a Dilapidated Ruin.

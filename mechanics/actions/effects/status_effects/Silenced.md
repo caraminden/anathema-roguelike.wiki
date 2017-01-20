@@ -1,0 +1,1 @@
+When a character is [[Silenced]] it cannot yell to its allies to alert them or cast any [[Spells]].

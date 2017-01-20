@@ -1,0 +1,1 @@
+When a character is Blinded they are unable to use their [[Vision]], they cannot see anything around them.

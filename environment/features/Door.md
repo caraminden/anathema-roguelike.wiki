@@ -1,0 +1,8 @@
+Doors can be in one of two states, locked or open.
+
+If a Door is locked it has 1 [[Opacity]] and is not [Passable](Passability)
+If a Door is open it has 0 [[Opacity]] and is [Passable](Passability)
+
+If a Door is locked there are multiple ways to bypass this barrier, for example, [Rogues](Rogue) can [Pick](Pick Lock) the lock. If a character doesnt have any better way to handle a locked Door, they can always [[Kick]] the Door down.
+
+If a Door is lit on [[Fire]] when the fire is extinguished the Door will be destroyed.

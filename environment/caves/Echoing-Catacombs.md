@@ -1,0 +1,1 @@
+Echoing Catacombs are constructed in such a way as to exaggerate and amplify [[Sound]] generation, all [[Sound]] generated in an Echoing Catacomb will have its value doubled.

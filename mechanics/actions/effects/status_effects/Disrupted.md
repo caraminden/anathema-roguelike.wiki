@@ -1,0 +1,1 @@
+When a character is Disrupted they are unable to use their [[Sense Magic]], they cannot sense any magical auras around them.

@@ -1,0 +1,1 @@
+When a character is Petrified they have been turned completely to stone, they cannot take [[Actions]], but they are [Immune](Immunity) to [[Damage]].

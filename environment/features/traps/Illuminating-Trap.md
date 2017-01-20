@@ -1,0 +1,1 @@
+When activated the Illuminating Trap causes the character that activated glow with a bright white [[Light]] for a Long [[Duration]].

@@ -1,0 +1,1 @@
+Bogs are similar to [Swamps](Swamp), but instead of pools of [[Water]], they have pools of [[Tar]].

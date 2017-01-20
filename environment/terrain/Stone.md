@@ -1,0 +1,1 @@
+Stone is the most common type of ground, it has no special properties.

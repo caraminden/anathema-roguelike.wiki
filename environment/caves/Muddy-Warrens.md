@@ -1,0 +1,1 @@
+Muddy Warrens are a type of [[Cave]] made from [[Dirt]] and with [[Mud]] covering most of the [[Floor]].

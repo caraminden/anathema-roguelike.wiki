@@ -1,0 +1,1 @@
+When activated the Blinding Trap causes the character that activated become [[Blinded]] for a Long [[Duration]].

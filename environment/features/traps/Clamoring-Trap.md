@@ -1,0 +1,1 @@
+When activated the Clamoring Trap generates 200 [[Sound]].

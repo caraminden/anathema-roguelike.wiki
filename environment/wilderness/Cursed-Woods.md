@@ -1,0 +1,1 @@
+Cursed Woods are similar to [Forests](Forest) but have a bit denser coverage of foliage and contain a special kind of bioluminescent fungus called [[Foxfire]]. Cursed Woods also have an oppressive curse laid upon them that renders all characters in the Cursed Wood [[Deafened]] and [[Silenced]].
