@@ -11,5 +11,5 @@ Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Genera
 
 ## Effect ##
 
-Increases [[Bonus Weapon Damage]] by 40
+Increases [[Weapon Damage Multiplier]] by 150% + 10% per [[Shapeshifting Mastery]]
 Attacks the targeted enemy, dealing [[Weapon Damage]]

@@ -1,10 +1,13 @@
-Shapeshifting is a category of [[Perks]] that allow you to take on the physical form of an animal, each different form has special [[Stats]] and [[Abilities]] that it grants. Shapeshifting is granted by the Shapeshifter [[Subclass]] of [[Druid]].
+Shapeshifting is a category of [[Perks]] that allow the user to take on the physical form of an animal, each different form has special [[Stats]] and [[Abilities]] that it grants. Shapeshifting is granted only to [Druids](Druid).
+
+It is impossible to Shapeshift when [[Fatigued]]
 
 While in a Shapeshift form:
 
- * You do not gain any [[Concealment]] or [[Attenuation]] from the [[Items]] you are wearing, but any other benefits those [[Items]] will still apply.
-* Your [[Weapon]] will be replaced by a [[Natural Weapon]] such as claws or a bite
-* You cannot cast [[Spells]] unless you have [[Animalistic Casting]]
+* [[Concealment]] and [[Attenuation]] from [[Items]] has no effect, but any other benefits of those [[Items]] will still apply
+* [[Weapon Attacks]] are based on a form specific [Natural Weapon](Natural Weapons) such as claws or a bite
+* Only [[Basic Actions]] and [[Actions]] explicity granted to the specific Shapeshift form can be used
+* [[Strength]], [[Agility]], and [[Constitution]] are based on [[Shapeshifting Mastery]] and the character's level of [Specialization](Ability Specialization) into the specific form instead of the character's normal amounts of those [[Attributes]].
 
 # Shapeshift Forms #
 

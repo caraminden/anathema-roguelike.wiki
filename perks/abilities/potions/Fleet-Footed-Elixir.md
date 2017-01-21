@@ -12,9 +12,9 @@ Action Type | [[Duration]] | [[Action Speed]] | [[Stimuli]] Generation | [[Charg
 
 40% improved [[Action Speed]] with [[Movement]] for the [[Duration]] of Fleet-Footed Elixir.
 
-## Potion Mastery Bonus ##
+## Brewing Mastery Bonus ##
 
-Each level of [[Potion Mastery]] grants an additional 2% [[Action Speed]] with [[Movement]] for the [[Duration]] of Fleet-Footed Elixir.
+Each level of [[Brewing Mastery]] grants an additional 2% [[Action Speed]] with [[Movement]] for the [[Duration]] of Fleet-Footed Elixir.
 
 ## Benefits of Specialization ##
 

@@ -14,9 +14,9 @@ Creates [[Freezes]] all characters in [[Square]]:1 around the target.
 
 Creates 150 [[Sound]] at the targeted [[Location]].
 
-## Potion Mastery Bonus ##
+## Brewing Mastery Bonus ##
 
-[[Frozen]] caused by Freezing Bomb gain 5% increased duration per [[Potion Mastery]]
+[[Frozen]] caused by Freezing Bomb gain 5% increased duration per [[Brewing Mastery]]
 
 ## Benefits of Specialization ##
 

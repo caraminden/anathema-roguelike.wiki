@@ -12,9 +12,9 @@ Action Type | [[Duration]] | [[Action Speed]] | [[Stimuli]] Generation | [[Charg
 
 [[Weapon Attacks]] made with the [[Poisoned]] [[Weapon]] will have the additional [[Effect]] of applying [[Slowed]] to the target of the [[Weapon Attack]].
 
-## Potion Mastery Bonus ##
+## Brewing Mastery Bonus ##
 
-Each level of [[Potion Mastery]] grants an additional grants 5% increased [[Duration]] of Silencing Poison
+Each level of [[Brewing Mastery]] grants an additional grants 5% increased [[Duration]] of Silencing Poison
 
 ## Benefits of Specialization ##
 

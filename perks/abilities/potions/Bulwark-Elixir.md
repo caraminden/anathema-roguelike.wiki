@@ -12,9 +12,9 @@ Action Type | [[Duration]] | [[Action Speed]] | [[Stimuli]] Generation | [[Charg
 
 +10 [[Temporary Health]] for the [[Duration]] of Bulwark Elixir.
 
-## Potion Mastery Bonus ##
+## Brewing Mastery Bonus ##
 
-Each level of [[Potion Mastery]] grants an additional +3 [[Temporary Health]] for the [[Duration]] of Bulwark Elixir.
+Each level of [[Brewing Mastery]] grants an additional +3 [[Temporary Health]] for the [[Duration]] of Bulwark Elixir.
 
 ## Benefits of Specialization ##
 

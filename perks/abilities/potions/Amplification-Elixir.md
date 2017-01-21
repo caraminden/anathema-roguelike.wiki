@@ -12,9 +12,9 @@ Action Type | [[Duration]] | [[Action Speed]] | [[Stimuli]] Generation | [[Charg
 
 +10 [[Hearing]] for the [[Duration]] of Amplification Elixir.
 
-## Potion Mastery Bonus ##
+## Brewing Mastery Bonus ##
 
-Each level of [[Potion Mastery]] grants an additional +2 [[Hearing]] for the [[Duration]] of Amplification Elixir.
+Each level of [[Brewing Mastery]] grants an additional +2 [[Hearing]] for the [[Duration]] of Amplification Elixir.
 
 ## Benefits of Specialization ##
 
@@ -22,4 +22,4 @@ Each level of [[Potion Mastery]] grants an additional +2 [[Hearing]] for the [[D
 :-- | :--
 1 | -10 [[Arcane Resonance]]
 2 | -10 [[Arcane Resonance]]
-3 | +1 [[Hearing]] per [[Potion Mastery]] for the [[Duration]] of Amplification Elixir
+3 | +1 [[Hearing]] per [[Brewing Mastery]] for the [[Duration]] of Amplification Elixir

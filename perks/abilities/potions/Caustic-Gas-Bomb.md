@@ -14,9 +14,9 @@ Creates a flammable [[Gas]] in [[Burst]]:3. This [[Gas]] deals 2 Acid [[Damage]]
 
 Creates 150 [[Sound]] at the targeted [[Location]].
 
-## Potion Mastery Bonus ##
+## Brewing Mastery Bonus ##
 
-Every two levels of [[Potion Mastery]] grant an additional point of Acid [[Damage]] per [[Segment]].
+Every two levels of [[Brewing Mastery]] grant an additional point of Acid [[Damage]] per [[Segment]].
 
 ## Benefits of Specialization ##
 

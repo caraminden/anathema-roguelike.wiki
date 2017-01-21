@@ -28,10 +28,9 @@ Once you have reclaimed all of Nyx’s lost strength and released her people fro
             * [[Perception]]
         * [[Resources]]
             * [[Health]]
-                * [[Temporary Health]]
             * [[Endurance]]
                 * [[Fatigued]]
-        Armor Statistics
+        * Armor Statistics
             * [[Concealment]]
             * [[Attenuation]]
             * [[Veil]]
@@ -55,7 +54,7 @@ Once you have reclaimed all of Nyx’s lost strength and released her people fro
     * [[Perks]]
         * [[Masteries]]
             * [[Spell Mastery]]
-            * [[Potion Mastery]]
+            * [[Brewing Mastery]]
             * [[Shapeshifting Mastery]]
             * [[Throwing Mastery]]
             * [[Weapon Masteries]]
@@ -95,7 +94,6 @@ Once you have reclaimed all of Nyx’s lost strength and released her people fro
         * [[Attacks]]
         * [[Conditions]]
         * [[Range]]
-        * [[Cooldown]]
         * [[Action Speed]]
         * [[Effects]]
     * Weapons

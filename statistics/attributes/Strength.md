@@ -3,5 +3,5 @@ Strength represents a character's physical ability to deal with heavy equipment,
 ## Encumbrance ##
 Strength's main use is reducing a character's Encumbrance, allowing them to more freely use heavier [[Weapons]] and [[Armor]].
 
-## Range ##
-A character's [[Range]] with [[Throwing Weapons]] and [[Bombs]] increased by 1 for every 3 points of Strength that character has.
+## Throwing Range ##
+A character's [[Throwing Range]] is partially based on that character's Strength

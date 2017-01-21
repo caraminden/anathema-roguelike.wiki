@@ -14,7 +14,7 @@ Amulets all come with one or more magical properties, each magical property an a
 
 Amulet:
 * +3 [[Vision]], +25 [[Arcane Resonance]]
-* -2 [[Spell Casting Mastery]], +15 [[Arcane Resonance]]
+* -2 [[Spellf Mastery]], +15 [[Arcane Resonance]]
 * Grants [[Swiftness]], +40 [[Arcane Resonance]]
 
-This is a fairly powerful Amulet, but certainly not for everyone, +3 [[Vision]] is generally useful, but -2 [[Spell Casting Mastery]] would be very bad for a character that focuses on casting [[Spells]]. Getting [[Swiftness]] from an item is extremely powerful, but only useful if the character does not already have that skill. This Amulet also generates 80 [[Arcane Resonance]] for as long as it is worn which may or may not be worth the various benefits this Amulet provides.
+This is a fairly powerful Amulet, but certainly not for everyone, +3 [[Vision]] is generally useful, but -2 [[Spell Mastery]] would be very bad for a character that focuses on casting [[Spells]]. Getting [[Swiftness]] from an item is extremely powerful, but only useful if the character does not already have that skill. This Amulet also generates 80 [[Arcane Resonance]] for as long as it is worn which may or may not be worth the various benefits this Amulet provides.

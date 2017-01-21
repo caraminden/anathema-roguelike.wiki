@@ -11,5 +11,5 @@ Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Genera
 
 ## Effect ##
 
-Increases [[Weapon Damage Multiplier]] by 200%
+Increases [[Weapon Damage Multiplier]] by 200% + 20% per [[Bow Mastery]]
 Attacks the targeted enemy, dealing [[Weapon Damage]]

@@ -16,9 +16,9 @@ Creates a very bright [[Light Source]] that lasts 3 [[Segments]] at the targeted
 
 Creates 100 [[Sound]] at the targeted [[Location]].
 
-## Potion Mastery Bonus ##
+## Brewing Mastery Bonus ##
 
-[[Blind]] caused by Radiant Bomb gain 10% increased duration per [[Potion Mastery]]
+[[Blind]] caused by Radiant Bomb gain 10% increased duration per [[Brewing Mastery]]
 
 ## Benefits of Specialization ##
 

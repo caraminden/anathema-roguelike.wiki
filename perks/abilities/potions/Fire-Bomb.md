@@ -16,14 +16,14 @@ Creates [[Fire]] in [[Square]]:1.
 
 Creates 150 [[Sound]] at the targeted [[Location]].
 
-## Potion Mastery Bonus ##
+## Brewing Mastery Bonus ##
 
-Every level of [[Potion Mastery]] grants an additional 1d4 Fire [[Damage]]
+Every level of [[Brewing Mastery]] grants an additional 1d4 Fire [[Damage]]
 
 ## Benefits of Specialization ##
 
 [[Specialization]] Level | Benefit
 :-- | :--
 1 | +1 [[Charge]]
-2 | +1 Fire [[Damage]] per [[Potion Mastery]]
+2 | +1 Fire [[Damage]] per [[Brewing Mastery]]
 3 | Increases the [[Area of Effect]] to [[Square]]:2

@@ -1,7 +1,9 @@
+Spear Mastery improves a character's ability to use [[Spears]], along with the bonuses listed below Spear Mastery also increases the power of [[Lunge]], the [[Weapon Specific Ability]] granted by Spear Mastery.
+
 Mastery Level | Benefits
 :-- | :--
-1 | 20% reduced endurance cost of [[Attacks]] with [[Spears]], [[Lunge]]
-2 | 15% reduced endurance cost of [[Attacks]] with [[Spears]]
-3 | 15% reduced endurance cost of [[Attacks]] with [[Spears]]
-4 | 10% reduced endurance cost of [[Attacks]] with [[Spears]]
-5+ | 5% reduced endurance cost of [[Attacks]] with [[Spears]], 5% increased [[Melee Damage]] with [[Spears]]
+1 | 10% reduced endurance cost of [[Weapon Attacks]] with [[Spears]], [[Lunge]]
+2 | +10% [[Weapon Damage Multiplier]] with [[Spears]]
+3 | 10% reduced endurance cost of [[Weapon Attacks]] with [[Spears]]
+4 | +10% [[Weapon Damage Multiplier]] with [[Spears]]
+5+ | 5% reduced endurance cost of [[Weapon Attacks]] with [[Spears]], +5% [[Weapon Damage Multiplier]] with [[Spears]]

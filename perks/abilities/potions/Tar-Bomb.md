@@ -14,9 +14,9 @@ Creates [[Tar]] in [[Square]]:1.
 
 Creates 100 [[Sound]] at the targeted [[Location]].
 
-## Potion Mastery Bonus ##
+## Brewing Mastery Bonus ##
 
-Each level of [[Potion Mastery]] reduces the [[Sound]] generated at the targeted [[Location]] by 5.
+Each level of [[Brewing Mastery]] reduces the [[Sound]] generated at the targeted [[Location]] by 5.
 
 ## Benefits of Specialization ##
 

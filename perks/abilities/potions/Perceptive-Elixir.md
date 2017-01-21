@@ -12,9 +12,9 @@ Action Type | [[Duration]] | [[Action Speed]] | [[Stimuli]] Generation | [[Charg
 
 +5 [[Perception]] for the [[Duration]] of Perceptive Elixir.
 
-## Potion Mastery Bonus ##
+## Brewing Mastery Bonus ##
 
-Each level of [[Potion Mastery]] grants an additional point of [[Perception]] for the [[Duration]] of Perceptive Elixir.
+Each level of [[Brewing Mastery]] grants an additional point of [[Perception]] for the [[Duration]] of Perceptive Elixir.
 
 ## Benefits of Specialization ##
 
@@ -22,4 +22,4 @@ Each level of [[Potion Mastery]] grants an additional point of [[Perception]] fo
 :-- | :--
 1 | -10 [[Arcane Resonance]]
 2 | -10 [[Arcane Resonance]]
-3 | +1 [[Perception]] per [[Potion Mastery]] for the [[Duration]] of Perceptive Elixir
+3 | +1 [[Perception]] per [[Brewing Mastery]] for the [[Duration]] of Perceptive Elixir

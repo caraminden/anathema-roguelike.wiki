@@ -1,8 +1,9 @@
+Bow Mastery improves a character's ability to use [[Bows]], along with the bonuses listed below Bow Mastery also increases the power of [[Headshot]], the [[Weapon Specific Ability]] granted by Bow Mastery.
+
 Mastery Level | Benefits
 :-- | :--
-1 | +2 [[Weapon Damage]] with [[Bows]]
-2 | +1 [[Sneak Attack Damage Bonus]] with [[Bows]]
-3 | +2 [[Weapon Damage]] with [[Bows]], [[Headshot]]
-4 | +1 [[Sneak Attack Damage Bonus]] with [[Bows]]
-5 | +2 [[Weapon Damage]] with [[Bows]]
-6+ | +1 [[Weapon Damage]] with [[Bows]]
+1 | 10% increased [[Weapon Speed]] with [[Bows]], [[Headshot]]
+2 | +10 [[Bonus Weapon Damage]] with [[Bows]]
+3 | 10% increased [[Weapon Speed]] with [[Bows]]
+4 | +10 [[Bonus Weapon Damage]] with [[Bows]]
+5+ | 5% reduced endurance cost of [[Weapon Attacks]] with [[Bows]], +5 [[Bonus Weapon Damage]] with [[Bows]]

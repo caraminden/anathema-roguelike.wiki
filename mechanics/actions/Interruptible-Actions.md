@@ -1,0 +1,1 @@
+Interruptible Actions are [[Actions]] that tend to take a fairly long amount of time, and as such character's performing those [[Actions]] will stop if they see any enemy activity. If an Interruptible Action is interrupted the next time it is used it will resume where it left off.

@@ -15,9 +15,9 @@ Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Genera
 Creates 300 [[Sound]] at the targeted [[Location]].
 Creates a bright [[Light Source]] that lasts 1 [[Segment]] the targeted [[Location]].
 
-## Potion Mastery Bonus ##
+## Brewing Mastery Bonus ##
 
-[[Blind]] and [[Deafen]] caused by Flash Bomb gain 5% increased duration per [[Potion Mastery]]
+[[Blind]] and [[Deafen]] caused by Flash Bomb gain 5% increased duration per [[Brewing Mastery]]
 
 ## Benefits of Specialization ##
 

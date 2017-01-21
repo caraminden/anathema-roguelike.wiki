@@ -14,9 +14,9 @@ Your body becomes a very bright blue [[Light Source]].
 
 Your [[Unarmed]] [[Melee Attacks]] deal an additional 20 Fire [[Damage]]
 
-## Potion Mastery Bonus ##
+## Brewing Mastery Bonus ##
 
-Each level of [[Potion Mastery]] grants an additional 1d4 Fire [[Damage]] to your [[Unarmed]] [[Melee Attacks]].
+Each level of [[Brewing Mastery]] grants an additional 1d4 Fire [[Damage]] to your [[Unarmed]] [[Melee Attacks]].
 
 ## Benefits of Specialization ##
 

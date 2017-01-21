@@ -7,11 +7,11 @@ Findind a weak point in the back of your enemies armor you strike them in the ba
 
 Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation |[[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :-- | :-- | :--
-[Physical Action](Physical Actions), [Targeted Action](Targeted Actions) | [[Weapon Range]] | [[Line of Sight]] and [[Line of Effect]] | [[Weapon Speed]] | 50 [[Sound]] and 50 [[Motion]] | 30
+[Physical Action](Physical Actions), [Targeted Action](Targeted Actions) | [[Weapon Range]] | [[Line of Sight]] and [[Line of Effect]] | [[Weapon Speed]] | None | 0
 
 ## Special Conditions ##
 Only triggers if the targeted enemy is [[Facing]] at least 120 degrees away from the attacker.
 
 ## Effect ##
 
-Increases [[Weapon Damage Multiplier]] by 300%
+Increases [[Weapon Damage Multiplier]] by 300% + 15% per [[Short Blade Mastery]]

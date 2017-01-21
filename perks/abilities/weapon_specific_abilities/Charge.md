@@ -7,11 +7,11 @@ As you run up to your enemy you leverage your speed to run them through with you
 
 Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation |[[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :-- | :-- | :--
-[Physical Action](Physical Actions), [Targeted Action](Targeted Actions) | [[Weapon Range]] | [[Line of Sight]] and [[Line of Effect]] | [[Weapon Speed]] | 50 [[Sound]] and 50 [[Motion]] | 30
+[Physical Action](Physical Actions), [Targeted Action](Targeted Actions) | [[Weapon Range]] | [[Line of Sight]] and [[Line of Effect]] | [[Weapon Speed]] | 25 [[Motion]] | 0
 
 ## Special Conditions ##
-Only triggers if the last action the character took was [[Run]].
+Only triggers when [Attacking](Weapon Attacks) and if the last action the character took was [[Run]] in the same direction as the [Attack](Weapon Attacks).
 
 ## Effect ##
 
-Increases [[Weapon Damage Multiplier]] by 250%
+Increases [[Weapon Damage Multiplier]] by 250% + 15% per [[Long Blade Mastery]]

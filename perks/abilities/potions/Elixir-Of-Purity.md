@@ -12,9 +12,9 @@ Action Type | [[Duration]] | [[Action Speed]] | [[Stimuli]] Generation | [[Charg
 
 Removes all [[Status Effects]] caused by [[Magical Actions]] and grants [[Immunity]] to [[Status Effects]] caused by [[Magical Actions]] for the [[Duration]] of Elixir of Purity.
 
-## Potion Mastery Bonus ##
+## Brewing Mastery Bonus ##
 
-Each level of [[Potion Mastery]] grants an additional grants 3% increased [[Duration]] of Elixir of Purity.
+Each level of [[Brewing Mastery]] grants an additional grants 3% increased [[Duration]] of Elixir of Purity.
 
 ## Benefits of Specialization ##
 
