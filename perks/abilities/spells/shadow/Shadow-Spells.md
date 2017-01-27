@@ -7,7 +7,7 @@
 [[Level 2 Shadow Spells]]
 
 * [[Shadowflame]]
-* [[Oppressive Apparitions]]
+* [[Vague Apparitions]]
 * [[Indistinct Visage]]
 
 [[Level 3 Shadow Spells]]

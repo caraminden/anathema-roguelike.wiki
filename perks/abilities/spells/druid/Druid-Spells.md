@@ -17,7 +17,7 @@
 * [[Insight]]
 * [[Flash Freeze]]
 * [[Grasping Vines]]
-* [[Nature's Remedy]]
+* [Nature's Remedy](Natures Remedy)
 
 [[Level 4 Druid Spells]]
 

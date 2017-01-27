@@ -3,4 +3,4 @@
 * [[Insight]]
 * [[Flash Freeze]]
 * [[Grasping Vines]]
-* [[Nature's Remedy]]
+* [Nature's Remedy](Natures Remedy)

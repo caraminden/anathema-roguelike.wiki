@@ -2,18 +2,18 @@ Druids are stongly attuned with nature teaching them [[Spells]] that harness the
 
 Level | Perks
 :-- | :--
-1  | [[Shapeshift: Panther]], Learn or Specialize in a [[Level 1 Druid Spell]]
+1  | [Shapeshift: Panther](Shapeshift Panther), Learn or Specialize in a [[Level 1 Druid Spell]]
 2  | Learn or Specialize in a [[Level 1 Druid Spell]], +1 [[Spell Mastery]]
 3  | +1 [[Blunt Weapon Mastery]], +1 [[Shapeshifting Mastery]]
 4  | Learn or Specialize in a [[Level 1 Druid Spell]], +1 [[Spell Mastery]]
 5  | Learn or Specialize in a [[Level 1 Druid Spell]], +1 [[Blunt Weapon Mastery]], +1 [[Shapeshifting Mastery]]
 6  | Learn or Specialize in a [[Level 1 Druid Spell]], +1 [[Spell Mastery]]
-7  | Learn or Specialize in a [[Level 2 Druid Spell]], [[Shapeshift: Bat]]
+7  | Learn or Specialize in a [[Level 2 Druid Spell]], [Shapeshift: Bat](Shapeshift Bat)
 8  | +1 [[Spell Mastery]], +1 [[Shapeshifting Specialization]]
 9  | Learn or Specialize in a [[Level 2 Druid Spell]], +1 [[Shapeshifting Mastery]]
 10  | +1 [[Spell Mastery]], Learn or Specialize in a [[Level 2 Druid Spell]], [[Discipline]]
 11  | +1 [[Shapeshifting Specialization]], +1 [[Shapeshifting Mastery]]
-12  | Learn or Specialize in a [[Level 2 Druid Spell]], [[Shapeshift: Bear]]
+12  | Learn or Specialize in a [[Level 2 Druid Spell]], [Shapeshift: Bear](Shapeshift Bear)
 13  | [[Attunement]], +1 [[Shapeshifting Mastery]]
 14  | Learn or Specialize in a [[Level 3 Druid Spell]], +1 [[Spell Mastery]]
 15  | +1 [[Blunt Weapon Mastery]], +1 [[Shapeshifting Specialization]], [[Sure Footing]]
