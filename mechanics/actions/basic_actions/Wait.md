@@ -1,6 +1,6 @@
 ## Description ##
 
-Wait causes time to pass while doing nothing, this can be used to wait for a better time to act, or to trigger [[Wait Actions]].
+Wait causes time to pass while a character does nothing but watching and listening to its surroundings. Waiting can be used to simply bide time until a better opportunity to act presents itself, to focus on [[Senses]], or to trigger [[Wait Actions]].
 
 ## Action Properties ##
 
@@ -10,4 +10,6 @@ Action Type | [[Action Speed]]
 
 ## Effect ##
 
-Activates any [[Wait Actions]] a character may have, but otherwise has no effect other than passing time.
++5 [[Vision]]
++5 [[Hearing]]
+Activates any [[Wait Actions]] a character may have.

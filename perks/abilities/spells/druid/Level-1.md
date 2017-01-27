@@ -1,4 +1,0 @@
-* [[Vigor]]
-* [[Might]]
-* [[Track]]
-* [[Overgrowth]]

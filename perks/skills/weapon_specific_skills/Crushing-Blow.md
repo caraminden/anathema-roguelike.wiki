@@ -1,4 +1,4 @@
-Crushing Blow is a [[Weapon Specific Ability]] that can only be used with a [Blunt Weapon](Blunt Weapons).
+Crushing Blow is a [[Weapon Specific Skill]] that can only be used with a [Blunt Weapon](Blunt Weapons).
 
 ## Description ##
 Crushing Blow brings your [Blunt Weapon](Blunt Weapons) down on your enemies head with all your might. Dealing massive damage, but at a great cost.

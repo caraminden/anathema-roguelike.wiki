@@ -1,4 +1,4 @@
-Backstab is a [[Weapon Specific Ability]] that triggers automatically when [Attacking](Weapon Attack) with a [Short Blade](Short Blades) from behind an enemy.
+Backstab is a [[Weapon Specific Skill]] that triggers automatically when [Attacking](Weapon Attack) with a [Short Blade](Short Blades) from behind an enemy.
 
 ## Description ##
 Findind a weak point in the back of your enemies armor you strike them in the back for a huge damage bonus.

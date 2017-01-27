@@ -1,3 +1,0 @@
-* [[Blind]]
-* [[Teleport Enemy]]
-* [[Haste]]

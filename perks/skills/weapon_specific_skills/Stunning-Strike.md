@@ -1,4 +1,4 @@
-Stunning Strike is a [[Weapon Specific Ability]] that triggers automatically when [Attacking](Weapon Attack) with [[Unarmed]] on an undamaged enemy.
+Stunning Strike is a [[Weapon Specific Skill]] that triggers automatically when [Attacking](Weapon Attack) with [[Unarmed]] on an undamaged enemy.
 
 ## Description ##
 Strike your enemy at just the exact right pressure point leaving it [[Stunned]].

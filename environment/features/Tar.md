@@ -1,0 +1,1 @@
+Tar is similar to [[Mud]], but much more inconvenient. Characters moving over a [[Location]] covered in Tar have some difficulty moving. While standing on Tar characters have a 50% penalty to [[Movement Speed]] and [Physical](Physical Actions) [[Movement Actions]] cost 50% more [[Endurance]].

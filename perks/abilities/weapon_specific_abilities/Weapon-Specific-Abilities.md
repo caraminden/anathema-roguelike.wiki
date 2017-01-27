@@ -1,3 +1,0 @@
-Weapon Specific Abilities are [[Abilities]] that have the [Condition](Conditions) that they only work when wielding a specific type of [[Weapon]]. Most Weapon Specific Abilities are granted my the [[Weapon Mastery]] that corresponds with that specific type of [[Weapon]].
-
-It is not possible to [Specialize](Ability Specializations) in Weapon Specific Abilities, but their effectiveness is improved by the corresponding [[Weapon Mastery]].

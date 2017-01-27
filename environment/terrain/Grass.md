@@ -1,0 +1,1 @@
+Grass is very similar to [[Stone]] and has no notable properties.

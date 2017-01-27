@@ -22,3 +22,8 @@ Level | Leveling Bonus
 18 | +10 [[Veil]]
 19 | +1 to any [[Mastery]]
 20 | +1 to any [[Attribute]]
+21 | +1 [[Specialization]] in any [[Spell]], [[Technique]], [[Potion]], or [[Shapeshifting]] form
+22 | +10 [[Veil]]
+23 | +1 to any [[Mastery]]
+24 | +1 to any [[Attribute]]
+24 | +1 to any [[Attribute]], +1 to any [[Mastery]], and +1 [[Specialization]] in any [[Spell]], [[Technique]], [[Potion]], or [[Shapeshifting]] form

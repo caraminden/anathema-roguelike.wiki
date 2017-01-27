@@ -1,4 +1,4 @@
-Weapon Masteries improve your ability to use the specified [Weapon](Weapons). The first point of Weapon Mastery with some types of [[Weapons]] grants a special [Weapon Specific Ability](Weapon Specific Abilities).
+Weapon Masteries improve your ability to use the specified [Weapon](Weapons). The first point of Weapon Mastery with some types of [[Weapons]] grants a special [Weapon Specific Skill](Weapon Specific Skills).
 
 ## List of Weapon Masteries ##
 

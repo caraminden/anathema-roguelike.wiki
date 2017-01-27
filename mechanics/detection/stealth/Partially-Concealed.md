@@ -1,1 +1,1 @@
-If a character is only Partially Concealed it can be [[Detected]] with [[Vision]], but its enemies will only be able to determine its approximate [[Location]]. 
+If a character is only Partially Concealed it can be [[Detected]] with [[Vision]], but its enemies will only be able to determine its approximate [[Location]]. Proximity to the enemy, and that enemy's [[Vision]] improve its ability to more accurately determine the [[Location]] of the character.

@@ -1,4 +1,4 @@
-Short Blade Mastery improves a character's ability to use [[Short Blades]], along with the bonuses listed below Short Blade Mastery also increases the power of [[Backstab]], the [[Weapon Specific Ability]] granted by Short Blade Mastery.
+Short Blade Mastery improves a character's ability to use [[Short Blades]], along with the bonuses listed below Short Blade Mastery also increases the power of [[Backstab]], the [[Weapon Specific Skill]] granted by Short Blade Mastery.
 
 Mastery Level | Benefits
 :-- | :--

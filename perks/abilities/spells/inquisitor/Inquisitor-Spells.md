@@ -14,18 +14,12 @@
 
 [[Level 3 Inquisitor Spells]]
 
-* [[Teleport]]
+* [[Haste]]
 * [[Magic Mapping]]
-* [[Terrify]]
 * [[Illusory Wall]]
+* [[Blind]]
 
 [[Level 4 Inquisitor Spells]]
 
-* [[Blind]]
-* [[Teleport Enemy]]
-* [[Haste]]
-
-[[Level 5 Inquisitor Spells]]
-
-* [[Death Ray]]
+* [[Teleport]]
 * [[Invisibility]]

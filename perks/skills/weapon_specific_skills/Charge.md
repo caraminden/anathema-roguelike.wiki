@@ -1,4 +1,4 @@
-Charge is a [[Weapon Specific Ability]] that triggers automatically when [Attacking](Weapon Attack) with a [Long Blade](Long Blades) while running.
+Charge is a [[Weapon Specific Skill]] that triggers automatically when [Attacking](Weapon Attack) with a [Long Blade](Long Blades) while running.
 
 ## Description ##
 As you run up to your enemy you leverage your speed to run them through with your [Long Blade](Long Blades) dealing a large amount of extra [[Damage]].

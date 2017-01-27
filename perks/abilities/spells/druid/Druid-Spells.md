@@ -1,31 +1,25 @@
 [[Level 1 Druid Spells]]
 
+* [[Might]]
+* [[Grace]]
 * [[Track]]
 * [[Overgrowth]]
-* [[Vigor]]
-* [[Might]]
 
 [[Level 2 Druid Spells]]
 
-* [[Insight]]
+* [[Vigor]]
 * [[Vigilance]]
 * [[Freedom of Movement]]
 * [[Gust of Wind]]
 
 [[Level 3 Druid Spells]]
 
-* [[Grace]]
-* [[Celerity]]
+* [[Insight]]
+* [[Flash Freeze]]
 * [[Grasping Vines]]
-* [[Obscuring Fog]]
+* [[Nature's Remedy]]
 
 [[Level 4 Druid Spells]]
 
 * [[Lightning Leap]]
-* [[Flash Freeze]]
-* [[Nature's Remedy]]
-
-[[Level 5 Druid Spells]]
-
-* [[Restoration]]
-* [[Barkskin]]
+* [[Obscuring Fog]]

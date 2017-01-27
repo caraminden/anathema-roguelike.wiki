@@ -1,4 +1,4 @@
-Bow Mastery improves a character's ability to use [[Bows]], along with the bonuses listed below Bow Mastery also increases the power of [[Headshot]], the [[Weapon Specific Ability]] granted by Bow Mastery.
+Bow Mastery improves a character's ability to use [[Bows]], along with the bonuses listed below Bow Mastery also increases the power of [[Headshot]], the [[Weapon Specific Skill]] granted by Bow Mastery.
 
 Mastery Level | Benefits
 :-- | :--

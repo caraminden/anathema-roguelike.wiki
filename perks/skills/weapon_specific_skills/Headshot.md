@@ -1,4 +1,4 @@
-Headshot is a [[Weapon Specific Ability]] that can only be used with a [Bow](Bows).
+Headshot is a [[Weapon Specific Skill]] that can only be used with a [Bow](Bows).
 
 ## Description ##
 You take your time to aim exactly where you know your arrow will deal the most damage, firing your arrow straight for your enemies head, you deal far more damage than is possible with a normal body shot.
