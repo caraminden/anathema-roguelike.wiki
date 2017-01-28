@@ -1,5 +1,7 @@
 If a [[Location]] is lit on Fire any character at that [[Location]] counts as [[Burning]]. The [[Location]] also emits an orange light with magnitude as a function of remaining fuel.
 
+While a [[Location]] contains Fire, it will generate a small amount of [[Smoke]] every [[Segment]].
+
 Fire can spread or be extinguished according to these rules:
 
 * When a Fire is started it has some fuel value, each [[Segment]] this value is reduced by 10

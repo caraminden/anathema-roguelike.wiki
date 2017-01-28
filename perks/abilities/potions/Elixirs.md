@@ -2,12 +2,13 @@ Elixirs are a type of [[Potion]] that are consumed by a character to grant a [[B
 
 ## List of Elixirs ##
 
-* Alchemist Elixirs
-    * [[Amplification Elixir]]
+* [[Alchemist]] Elixirs
     * [[Fleet Footed Elixir]]
-    * [[Invulnerability Elixir]]
-* Monk Elixirs
+    * [[Amplification Elixir]]
+    * [[Elixir of Purity]]
+    * [[Displacement Bulwark Elixir]]
+* [[Monk]] Elixirs
     * [[Perceptive Elixir]]
-    * [[Bulwark Elixir]]
+    * [[Fortification Elixir]]
     * [[Elixir of Purity]]
     * [[Elixir of Azure Flame]]

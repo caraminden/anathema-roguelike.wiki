@@ -1,25 +1,20 @@
-## Description ##
+An [[Elixir]] that improves a character's [[Movement Speed]].
 
-You drink an [[Elixir]] that improves your [[Action Speed]] with [[Movement]].
+## Potion Properties ##
 
-## Action Properties ##
 
-Action Type | [[Duration]] | [[Action Speed]] | [[Stimuli]] Generation | [[Charges]]
-:-- | :-- | :-- | :-- | :-- | :-- | :-- | :--
-[Magic Action](Magic Actions), [[Buff Action]] | Quick | Standard | 20 [[Motion]], 10 [[Sound]], and 50 [[Arcane Resonance]] for the [[Duration]] | 2
+[[Weight]] | [[Brew]] [[Action Speed]] | [[Duration]] | [[Arcane Resonance]]
+:-- | :-- | :-- | :--
+5 | 15 [[Segments]] | Long | 30
 
 ## Effect ##
 
-40% improved [[Action Speed]] with [[Movement]] for the [[Duration]] of Fleet-Footed Elixir.
-
-## Brewing Mastery Bonus ##
-
-Each level of [[Brewing Mastery]] grants an additional 2% [[Action Speed]] with [[Movement]] for the [[Duration]] of Fleet-Footed Elixir.
+40% increased [[Movement Speed]]  for the [[Duration]] of Fleet-Footed Elixir.
 
 ## Benefits of Specialization ##
 
 [[Specialization]] Level | Benefit
 :-- | :--
-1 | -10 [[Arcane Resonance]]
+1 | +10% Potency
 2 | -10 [[Arcane Resonance]]
-3 | +15% improved [[Action Speed]] with [[Movement]] for the [[Duration]] of the [[Elixir]].
+3 | +20% Potency

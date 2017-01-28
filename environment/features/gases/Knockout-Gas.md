@@ -1,0 +1,11 @@
+Knockout Gas is a [[Gas]] that has a chance to apply the [[Sleeping]] [Status Effect](Status Effects).
+
+## Gas Properties ##
+
+[[Opacity]] | Color
+:-- | :--
+0.2 | Orange
+
+## Effect ##
+
+Has a 50% * [[Density]] chance each [[Segment]] to apply [[Sleeping]] for a Medium [[Duration]].

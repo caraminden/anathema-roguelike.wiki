@@ -1,27 +1,21 @@
-## Description ##
+When [Thrown](Throw Bomb), this [[Bomb]] explodes into a large glob of [[Tar]].
 
-You throw a [[Bomb]] that explodes into a large glob of [[Tar]].
+## Potion Properties ##
 
-## Action Properties ##
-
-Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation | [[Endurance]] Cost | [[Charges]]
-:-- | :-- | :-- | :-- | :-- | :-- | :-- | :--
-[Physical Action](Physical Actions), [Targeted Action](Targeted Actions) | Short + [[Strength]] / 3 | [[Line of Sight]] and [[Line of Effect]] | Standard | 50 [[Motion]] and 30 [[Sound]] | 50 | 2
+[[Weight]] | [[Brew]] [[Action Speed]] | [[Duration]] | [[Arcane Resonance]]
+:-- | :-- | :-- | :--
+10 | 30 [[Segments]] | Instant | 0
 
 ## Effect ##
 
 Creates [[Tar]] in [[Square]]:1.
 
-Creates 100 [[Sound]] at the targeted [[Location]].
-
-## Brewing Mastery Bonus ##
-
-Each level of [[Brewing Mastery]] reduces the [[Sound]] generated at the targeted [[Location]] by 5.
+Creates 150 [[Sound]] at the targeted [[Location]].
 
 ## Benefits of Specialization ##
 
 [[Specialization]] Level | Benefit
 :-- | :--
-1 | +1 [[Charge]]
+1 | +10% Potency
 2 | Increases the [[Area of Effect]] to [[Square]]:2
-3 | +1 [[Charge]]
+3 | +15% Potency
