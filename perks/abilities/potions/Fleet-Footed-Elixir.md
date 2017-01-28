@@ -2,7 +2,6 @@ An [[Elixir]] that improves a character's [[Movement Speed]].
 
 ## Potion Properties ##
 
-
 [[Weight]] | [[Brew]] [[Action Speed]] | [[Duration]] | [[Arcane Resonance]]
 :-- | :-- | :-- | :--
 5 | 15 [[Segments]] | Long | 30

@@ -8,6 +8,8 @@ Each point of Constitution increases a characters [[Endurance]] by 5 points.
 
 ## Reduced Status Effect Duration ##
 
+//TODO: Diminishing Returns
+
 Each point of Constitution reduces the [[Duration]] of [[Status Effects]] caused by [[Physical Actions]] by 3%.
 
 ## Skills Improved By Constitution ##

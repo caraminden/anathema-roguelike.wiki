@@ -1,29 +1,24 @@
-## Description ##
+A [[Bomb]] that explodes in a flash of extremely bright [[Light]], [Blinding](Blinded) anything close to the explosion.
 
-You throw a [[Bomb]] that explodes in a flash of extremely bright [[Light]], [[Blinding]] anything close to the explosion.
+## Potion Properties ##
 
-## Action Properties ##
-
-Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation | [[Endurance]] Cost | [[Charges]]
-:-- | :-- | :-- | :-- | :-- | :-- | :-- | :--
-[Physical Action](Physical Actions), [Targeted Action](Targeted Actions) | Short + [[Strength]] / 4 | [[Line of Sight]] and [[Line of Effect]] | Standard | 50 [[Motion]] and 30 [[Sound]] | 50 | 1
+[[Weight]] | [[Brew]] [[Action Speed]] | [[Duration]] | [[Arcane Resonance]]
+:-- | :-- | :-- | :--
+15 | 25 [[Segments]] | Instant | 20
 
 ## Effect ##
 
-[[Blinds]] characters in [[Square]]:1.
+Applies [[Blinded]] to characters within [[Square]]:1 for a Medium [[Duration]].
 
 Creates a very bright [[Light Source]] that lasts 3 [[Segments]] at the targeted [[Location]].
 
 Creates 100 [[Sound]] at the targeted [[Location]].
 
-## Brewing Mastery Bonus ##
-
-[[Blind]] caused by Radiant Bomb gain 10% increased duration per [[Brewing Mastery]]
 
 ## Benefits of Specialization ##
 
 [[Specialization]] Level | Benefit
 :-- | :--
-1 | -20 [[Sound]] at the targeted [[Location]].
-2 | +1 [[Charge]]
-3 | -20 [[Sound]] at the targeted [[Location]].
+1 | +10% Potency
+2 | -20% [[Weight]]
+3 | Increased [[Area of Effect]] to [[Burst]]:2, +25% brighter [[Light Source]], +10 [[Arcane Resonance]]

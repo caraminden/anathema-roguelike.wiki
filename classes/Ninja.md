@@ -6,7 +6,7 @@ Level | Perks
 :-- | :--
 1  | [[Katana Expertise]]
 2  | +1 [[Long Blade Mastery]], [[Light Step]]
-3  | [[Flash Bomb]], +1 [[Throwing Mastery]]
+3  | [[Radiant Bomb]], +1 [[Throwing Mastery]]
 4  | +1 [[Brewing Mastery]], [[Hide]]
 5  | +1 [[Technique Specialization]], +1 [[Long Blade Mastery]], +1 [[Unarmed Mastery]]
 6  | +1 [[Brewing Mastery]], [[Slowing Poison]]

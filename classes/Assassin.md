@@ -1,4 +1,4 @@
-An Assassin has a singular focus, kill fast, without a trace. Assassins use [[Short Blades]] and [[Long Blades]] to assassinate thier enemies, aided by [[Crossbows]] and some [[Shadow Spells]].
+An Assassin has a singular focus, kill fast, without a trace. Assassins use [[Short Blades]] and [[Long Blades]] to assassinate their enemies, aided by [[Crossbows]] and some [[Shadow Spells]].
 
 Level | Perks
 :-- | :--

@@ -1,25 +1,19 @@
-## Description ##
+An [[Elixir]] that cures you of all [[Status Effects]] caused by [[Magical Actions]] and gives [[Immunity]] to [[Status Effects]] caused by [[Magical Actions]].
 
-You drink an [[Elixir]] that cures you of all [[Status Effects]] caused by [[Magical Actions]] and gives [[Immunity]] to [[Status Effects]] caused by [[Magical Actions]].
+## Potion Properties ##
 
-## Action Properties ##
-
-Action Type | [[Duration]] | [[Action Speed]] | [[Stimuli]] Generation | [[Charges]]
-:-- | :-- | :-- | :-- | :-- | :-- | :-- | :--
-[Magic Action](Magic Actions), [[Buff Action]] | Medium | Standard | 20 [[Motion]], 10 [[Sound]], and 100 [[Arcane Resonance]] for the [[Duration]] | 2
+[[Weight]] | [[Brew]] [[Action Speed]] | [[Duration]] | [[Arcane Resonance]]
+:-- | :-- | :-- | :--
+5 | 20 [[Segments]] | Quick | 60
 
 ## Effect ##
 
 Removes all [[Status Effects]] caused by [[Magical Actions]] and grants [[Immunity]] to [[Status Effects]] caused by [[Magical Actions]] for the [[Duration]] of Elixir of Purity.
 
-## Brewing Mastery Bonus ##
-
-Each level of [[Brewing Mastery]] grants an additional grants 3% increased [[Duration]] of Elixir of Purity.
-
 ## Benefits of Specialization ##
 
 [[Specialization]] Level | Benefit
 :-- | :--
-1 | -15 [[Arcane Resonance]]
-2 | +1 [[Charge]]
-3 | -15 [[Arcane Resonance]]
+1 | +15% [[Duration]]
+2 | -10 [[Arcane Resonance]]
+3 | +25% [[Duration]]

@@ -1,27 +1,21 @@
-## Description ##
+A [[Bomb]] that explodes, [[Freezing]] everything in its path.
 
-You throw a [[Bomb]] that explodes, [[Freezing]] characters in its path.
+## Potion Properties ##
 
-## Action Properties ##
-
-Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation | [[Endurance]] Cost | [[Charges]]
-:-- | :-- | :-- | :-- | :-- | :-- | :-- | :--
-[Physical Action](Physical Actions), [Targeted Action](Targeted Actions) | Short + [[Strength]] / 5 | [[Line of Sight]] and [[Line of Effect]] | Standard | 50 [[Motion]] and 30 [[Sound]] | 50 | 1
+[[Weight]] | [[Brew]] [[Action Speed]] | [[Duration]] | [[Arcane Resonance]]
+:-- | :-- | :-- | :--
+10 | 30 [[Segments]] | Instant | 50
 
 ## Effect ##
 
-Creates [[Freezes]] all characters in [[Square]]:1 around the target.
+Applies [[Frozen]] for a Quick [[Duration]] to everything in [[Burst]]:1.
 
-Creates 150 [[Sound]] at the targeted [[Location]].
-
-## Brewing Mastery Bonus ##
-
-[[Frozen]] caused by Freezing Bomb gain 5% increased duration per [[Brewing Mastery]]
+Creates 100 [[Sound]] at the targeted [[Location]].
 
 ## Benefits of Specialization ##
 
 [[Specialization]] Level | Benefit
 :-- | :--
-1 | -20 [[Sound]] at the targeted [[Location]].
-2 | +1 [[Charge]]
-3 | -20 [[Sound]] at the targeted [[Location]].
+1 | +10% Potency
+2 | Increases the [[Area of Effect]] to [[Square]]:1
+3 | +20% Potency
