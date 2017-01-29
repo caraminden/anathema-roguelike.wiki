@@ -11,7 +11,7 @@ Level | Perks
 7  | +1 [[Unarmed Mastery]], +1 [[Potion Specialization]]
 8  | +1 [[Technique Specialization]], [[Flying Kick]]
 9  | +1 [[Potion Specialization]], +1 [[Unarmed Mastery]]
-10  | +1 [[Technique Specialization]], [[Empowered Fists]], [[Sure Footing]]
+10  | +1 [[Technique Specialization]], [[Hidden Strikes]], [[Sure Footing]]
 11  | +1 [[Potion Specialization]], +1 [[Unarmed Mastery]]
 12  | +1 [[Technique Specialization]], [[Swiftness]]
 13  | +1 [[Brewing Mastery]], +1 [[Unarmed Mastery]]

@@ -1,5 +1,5 @@
 Increases the movement speed bonus provided by [[Agility]].
 
-## Agility Bonus ##
+## Effect ##
 
-Each point of [[Agility]] grants and additional 3% [[Action Speed]] for [[Movement]]
+Each point of [[Agility]] grants an additional 3% [[Movement Speed]]

@@ -1,1 +1,5 @@
-Grandmaster Brewer is a [[Skill]] that represents an unparallelled level of efficiency in [Brewing](Brew) [[Potions]]. A character with Grandmaster Brewer can [[Brew]] [[Potions]] in half the time it would take other characters.
+Grandmaster Brewer is a [[Skill]] that represents an unparallelled level of efficiency in [Brewing](Brew) [[Potions]].
+
+## Effect ##
+
+[Brewing](Brew) [[Potions]] takes half the normal amount of time.

@@ -16,7 +16,7 @@ Level | Perks
 12  | +1 [[Short Blade Mastery]], +1 [[Bow Mastery]]
 13  | +1 [[Technique Specialization]], [[Vanish]]
 14  | +1 [[Long Blade Mastery]], +1 [[Dual Wield Mastery]]
-15  | +1 [[Technique Specialization]], +1 [[Short Blade Mastery]], [[Evasion]]
+15  | +1 [[Technique Specialization]], +1 [[Short Blade Mastery]], [[Slowing Poison]]
 16  | +1 [[Technique Specialization]], +1 [[Bow Mastery]]
 17  | +1 [[Technique Specialization]], +1 [[Long Blade Mastery]]
 18  | +1 [[Technique Specialization]], +1 [[Short Blade Mastery]]

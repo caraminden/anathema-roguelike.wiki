@@ -1,11 +1,5 @@
-## Description ##
-
-Your intense training toughens your body, allowing you to shrug off some [[Damage]].
+Intense training toughens the body, allowing the character to shrug off some [[Damage]] it would otherwise have taken.
 
 ## Effect ##
 
-+5 [[Damage Reduction]]
-
-## Constitution Bonus ##
-
-Each two points of [[Constitution]] grant and additional point of [[Damage Reduction]].
++(5 + [[Constitution]] / 2) [[Damage Reduction]]

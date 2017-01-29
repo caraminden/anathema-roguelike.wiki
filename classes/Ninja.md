@@ -1,12 +1,10 @@
 Ninjas exploit [[Bombs]] for distraction or escape, and use [[Long Blades]] as their main weapon. Ninjas also use [[Throwing Weapons]] to apply [[Poisons]] to their enemies, and learn a bit of [[Unarmed Mastery]].
 
-TODO needs lower level technique so specialization makes sense, i would like to give wall running earlyish as a playstyle differentator
-
 Level | Perks
 :-- | :--
 1  | +1 [[Long Blade Mastery]], [[Katana Expertise]]
 2  | +1 [[Unarmed Mastery]], [[Light Step]]
-3  | [[Radiant Bomb]], +1 [[Throwing Mastery]]
+3  | +1 [[Throwing Mastery]], [[Radiant Bomb]]
 4  | +1 [[Brewing Mastery]], [[Hide]]
 5  | +1 [[Technique Specialization]], +1 [[Long Blade Mastery]], +1 [[Unarmed Mastery]]
 6  | +1 [[Brewing Mastery]], [[Slowing Poison]]

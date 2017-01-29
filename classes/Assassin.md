@@ -2,7 +2,7 @@ An Assassin has a singular focus, kill fast, without a trace. Assassins use [[Sh
 
 Level | Perks
 :-- | :--
-1  | [[Hidden Strike]], +1 [[Short Blade Mastery]]
+1  | [[Hidden Strikes]], +1 [[Short Blade Mastery]]
 2  | Learn or Specialize in a [[Level 1 Shadow Spell]], +1 [[Crossbow Mastery]]
 3  | +1 [[Short Blade Mastery]], [[Hide]]
 4  | +1 [[Spell Mastery]], +1 [[Technique Specialization]]

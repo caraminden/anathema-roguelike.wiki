@@ -1,25 +1,19 @@
-## Description ##
+A [[Poison]] that applies [[Slowed]].
 
-You apply the [[Poison]] to one of your [[Weapons]] and [[Weapon Attacks]] made with that [[Weapon]] will apply [[Slowed]].
+## Potion Properties ##
 
-## Action Properties ##
-
-Action Type | [[Duration]] | [[Action Speed]] | [[Stimuli]] Generation | [[Charges]]
-:-- | :-- | :-- | :-- | :-- | :-- | :-- | :--
-[Physical Action](Physical Actions), [[Buff Action]] | Very Long | Very Long | 20 [[Motion]] and 10 [[Sound]] | 1
+[[Weight]] | [[Brew]] [[Action Speed]] | [[Duration]] | [[Arcane Resonance]]
+:-- | :-- | :-- | :--
+5 | 20 [[Segments]] | Long | 35
 
 ## Effect ##
 
-[[Weapon Attacks]] made with the [[Poisoned]] [[Weapon]] will have the additional [[Effect]] of applying [[Slowed]] to the target of the [[Weapon Attack]].
-
-## Brewing Mastery Bonus ##
-
-Each level of [[Brewing Mastery]] grants an additional grants 5% increased [[Duration]] of Silencing Poison
+[[Slowed]]
 
 ## Benefits of Specialization ##
 
 [[Specialization]] Level | Benefit
 :-- | :--
-1 | +1 [[Charges]]
-2 | +1 [[Charges]]
-3 | +1 [[Charges]]
+1 | -10 [[Arcane Resonance]]
+2 | +10% [[Potency]]
+3 | +20% [[Potency]]

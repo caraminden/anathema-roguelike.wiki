@@ -1,27 +1,21 @@
-## Description ##
+An [[Elixir]] that causes a character's body to erupt into bright blue magical fire that only harms its enemies.
 
-You drink an [[Elixir]] causes your body to erupt into bright blue fire granting Fire [[Damage]] to your [[Unarmed]] [[Melee Attacks]].
+## Potion Properties ##
 
-## Action Properties ##
-
-Action Type | [[Duration]] | [[Action Speed]] | [[Stimuli]] Generation | [[Charges]]
-:-- | :-- | :-- | :-- | :-- | :-- | :-- | :--
-[Magic Action](Magic Actions), [[Buff Action]] | Long | Standard | 20 [[Motion]], 10 [[Sound]], and 125 [[Arcane Resonance]] for the [[Duration]] | 2
+[[Weight]] | [[Brew]] [[Action Speed]] | [[Duration]] | [[Arcane Resonance]]
+:-- | :-- | :-- | :--
+10 | 20 [[Segments]] | Long | 75
 
 ## Effect ##
 
-Your body becomes a very bright blue [[Light Source]].
+Become a bright blue [[Light Source]].
 
-Your [[Unarmed]] [[Melee Attacks]] deal an additional 20 Fire [[Damage]]
-
-## Brewing Mastery Bonus ##
-
-Each level of [[Brewing Mastery]] grants an additional 1d4 Fire [[Damage]] to your [[Unarmed]] [[Melee Attacks]].
++20 Fire [[Damage]] to [[Unarmed]] [[Weapon Damage]]
 
 ## Benefits of Specialization ##
 
 [[Specialization]] Level | Benefit
 :-- | :--
 1 | -15 [[Arcane Resonance]]
-2 | +1 [[Charge]]
-3 | -15 [[Arcane Resonance]]
+2 | +10 Fire [[Damage]] to [[Unarmed]] [[Weapon Damage]]
+3 | +15 Fire [[Damage]] to [[Unarmed]] [[Weapon Damage]]

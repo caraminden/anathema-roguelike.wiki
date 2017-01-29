@@ -3,4 +3,4 @@ Poisons are a type of [[Potion]] that are applied to [[Weapons]] and their effec
 ## List of Poisons ##
 
 * [[Slowing Poison]]
-* [[Petrifying Poison]]
+* [[Silencing Poison]]
