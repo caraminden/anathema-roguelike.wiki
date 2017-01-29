@@ -1,6 +1,4 @@
-## Description ##
-
-Powerful attunement with nature allows unhindered movement through difficult [[Ground]]
+Confident, skillful steps allow for unhindered movement through difficult [[Ground]].
 
 ## Effect ##
 

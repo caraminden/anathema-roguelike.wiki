@@ -8,8 +8,8 @@ Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Genera
 
 ## Effect ##
 
-Deals [[Unarmed]] [[Weapon Damage]] (regardless of the equipped [[Weapon]])
 Increases [[Weapon Damage Multiplier]] by 100%
+Deals [[Unarmed]] [[Weapon Damage]] (regardless of the equipped [[Weapon]])
 
 Move to the [[Location]] adjacent to the target along the path taken to get to the target.
 
