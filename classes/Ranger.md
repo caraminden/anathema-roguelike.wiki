@@ -2,9 +2,9 @@ Rangers main area of expertise is [[Ranged Weapons]], they learn to use both [[B
 
 Level | Perks
 :-- | :--
-1  | [[Point Blank Expertise]]
-2  | +1 [[Bow Mastery]], [[Track]]
-3  | +1 [[Crossbow Mastery]], [[Hide]]
+1  | +1 [[Bow Mastery]], [[Point Blank Expertise]]
+2  | Learn or Specialize in a [[Level 1 Druid Spell]], +1 [[Crossbow Mastery]]
+3  | +1 [[Bow Mastery]], [[Hide]]
 4  | +1 [[Spell Mastery]], [[Analysis]]
 5  | Learn or Specialize in a [[Level 1 Druid Spell]], +1 [[Bow Mastery]], [[Trapfinding]]
 6  | +1 [[Technique Specialization]], +1 [[Crossbow Mastery]]

@@ -1,11 +1,23 @@
-## Description ##
+Significantly reduces the [[Sound]] of [Walking](Walk) and [Running](Run)
 
-You learn to walk very quietly making as little sound as possible.
+## Action Properties ##
+
+Action Type | [[Conditions]] | [[Stimuli]] Generation |[[Endurance]] Cost
+:-- | :-- | :-- | :-- | :-- | :--
+[Physical Action](Physical Actions), [Triggered Action](Triggered Actions) | None | None | 0
+
+## [[Trigger]] ##
+
+[Triggers](Trigger) when making a [[Walk]] or [[Run]] [[Action]].
 
 ## Effect ##
 
-Grants 20% [[Attenuation]] to [[Movement]].
+Increases [[Attenuation]] by 30%
 
-## Agility Bonus ##
+## Benefits of Specialization ##
 
-Additional 2% [[Attenuation]] to [[Movement]] per [[Agility]].
+[[Specialization]] Level | Benefit
+:-- | :--
+1 | +10% [[Potency]]
+2 | +15% [[Potency]]
+3 | +20% [[Potency]]

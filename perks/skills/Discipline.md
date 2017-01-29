@@ -1,11 +1,7 @@
 ## Description ##
 
-Your extensive self-control and training allow you to suppress your [[Arcane Resonance]] more efficiently.
+extensive self-control and training enables the suppression of [[Arcane Resonance]] more efficiently.
 
 ## Effect ##
 
-You dissipate an additional 5 [[Arcane Resonance]] per [[Segment]].
-
-## Intelligence Bonus ##
-
-You dissipate an additional point of [[Arcane Resonance]] per [[Intelligence]] each [[Segment]].
+An additional point of [[Arcane Resonance]] per [[Intelligence]] is dissipated every [[Segment]].

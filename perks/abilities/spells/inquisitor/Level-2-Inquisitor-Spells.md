@@ -3,4 +3,4 @@
 * [[Slow]]
 * [[Silence]]
 * [[Deafen]]
-* [[Mirror Image]]
+* [[Haste]]

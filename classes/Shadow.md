@@ -1,10 +1,10 @@
-Shadows are masters of light manipulation magic, they wield [[Short Blades]] or [[Spears]].
+Shadows are masters of light manipulation magic, their [Spells](Shadow Spells) tap directly into the power of [[Umbra]] itself. Shadows wield [[Short Blades]] or [[Spears]] to strike down their enemies while hidden in the shadows they control.
 
 Level | Perks
 :-- | :--
-1  | Learn or Specialize in a [[Level 1 Shadow Spell]]
-2  | +1 [[Spell Mastery]], [[Affinity for Darkness]]
-3  | Learn or Specialize in a [[Level 1 Shadow Spell]], +1 [[Short Blade Mastery]]
+1  | +1 [[Spear Mastery]], Learn or Specialize in a [[Level 1 Shadow Spell]]
+2  | +1 [[Spell Mastery]], +1 [[Short Blade Mastery]]
+3  | Learn or Specialize in a [[Level 1 Shadow Spell]], [[Affinity for Darkness]]
 4  | +1 [[Spell Mastery]], [[Hide]]
 5  | Learn or Specialize in a [[Level 1 Shadow Spell]], +1 [[Short Blade Mastery]], +1 [[Spear Mastery]]
 6  | +1 [[Spell Mastery]], [[Shadowdance]]

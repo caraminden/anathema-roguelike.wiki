@@ -1,0 +1,1 @@
+Walls are a type of [[Terrain]], Walls are never [Passable](Passability).

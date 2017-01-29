@@ -1,25 +1,19 @@
-## Description ##
+An [[Elixir]] that improves [[Perception]].
 
-You drink an [[Elixir]] that improves your [[Perception]].
+## Potion Properties ##
 
-## Action Properties ##
-
-Action Type | [[Duration]] | [[Action Speed]] | [[Stimuli]] Generation | [[Charges]]
-:-- | :-- | :-- | :-- | :-- | :-- | :-- | :--
-[Magic Action](Magic Actions), [[Buff Action]] | Very Long | Standard | 20 [[Motion]], 10 [[Sound]], and 50 [[Arcane Resonance]] for the [[Duration]] | 3
+[[Weight]] | [[Brew]] [[Action Speed]] | [[Duration]] | [[Arcane Resonance]]
+:-- | :-- | :-- | :--
+6 | 25 [[Segments]] | Long | 35
 
 ## Effect ##
 
-+5 [[Perception]] for the [[Duration]] of Perceptive Elixir.
-
-## Brewing Mastery Bonus ##
-
-Each level of [[Brewing Mastery]] grants an additional point of [[Perception]] for the [[Duration]] of Perceptive Elixir.
++5 [[Perception]]
 
 ## Benefits of Specialization ##
 
 [[Specialization]] Level | Benefit
 :-- | :--
-1 | -10 [[Arcane Resonance]]
+1 | +20% [[Potency]]
 2 | -10 [[Arcane Resonance]]
-3 | +1 [[Perception]] per [[Brewing Mastery]] for the [[Duration]] of Perceptive Elixir
+3 | +20% [[Potency]]

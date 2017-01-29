@@ -2,7 +2,7 @@
 
 * [[Enhance Attributes]]
 * [[Clairvoyance]]
-* [[Alarm Rune]]
+* [[Mirror Image]]
 * [[Calm]]
 
 [[Level 2 Inquisitor Spells]]
@@ -10,11 +10,12 @@
 * [[Slow]]
 * [[Silence]]
 * [[Deafen]]
-* [[Mirror Image]]
+* [[Haste]]
 
 [[Level 3 Inquisitor Spells]]
 
-* [[Haste]]
+
+* [[Unlock]]
 * [[Magic Mapping]]
 * [[Illusory Wall]]
 * [[Blind]]

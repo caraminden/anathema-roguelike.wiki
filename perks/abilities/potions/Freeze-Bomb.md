@@ -16,6 +16,6 @@ Creates 100 [[Sound]] at the targeted [[Location]].
 
 [[Specialization]] Level | Benefit
 :-- | :--
-1 | +10% Potency
+1 | +10% [[Potency]]
 2 | Increases the [[Area of Effect]] to [[Square]]:1
-3 | +20% Potency
+3 | +20% [[Potency]]

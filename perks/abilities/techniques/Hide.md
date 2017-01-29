@@ -1,19 +1,19 @@
-## Description ##
-
-When you [[Wait]], you also take some time to hide yourself, either by crouching down, or sticking against walls, making yourself harder to see.
+While [Waiting](Wait), the character also takes some time to hide itself, either by crouching down, or sticking against walls, making them significantly harder to see.
 
 ## Action Properties ##
 
-Action Type | [[Action Speed]]
-:-- | :--
-[Physical Action](Physical Actions), [[Wait Action]] | Standard
+Action Type | [[Conditions]] | [[Stimuli]] Generation |[[Endurance]] Cost
+:-- | :-- | :-- | :-- | :-- | :--
+[Physical Action](Physical Actions), [Wait Action](Wait Actions) | None | None | 0
 
-Grants a 20% [[Concealment]] until your next turn
+## Effect ##
 
-Grants an additonal 5% [[Concealment]] bonus for each adjacent opaque [[Wall]].
+Grants 20% increased [[Concealment]] until the next turn
+
+Grants an additonal 5% increased [[Concealment]] for each adjacent fully [Opaque](Opacity) [[Wall]].
 
 [[Specialization]] Level | Benefit
 :-- | :--
-1 | +1% [[Concealment]] bonus for each adjacent opaque [[Wall]].
-2 | +1% [[Concealment]] bonus for each adjacent opaque [[Wall]].
-3 | +1% [[Concealment]] bonus for each adjacent opaque [[Wall]].
+1 | +1% increased [[Concealment]] for each adjacent opaque [[Wall]]
+2 | +1% increased [[Concealment]] for each adjacent opaque [[Wall]]
+3 | +10% increased [[Concealment]]

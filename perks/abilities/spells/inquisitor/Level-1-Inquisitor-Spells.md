@@ -2,5 +2,5 @@
 
 * [[Enhance Attributes]]
 * [[Clairvoyance]]
-* [[Alarm Rune]]
+* [[Mirror Image]]
 * [[Calm]]

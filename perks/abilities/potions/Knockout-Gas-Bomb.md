@@ -16,6 +16,6 @@ Creates 200 [[Sound]] at the targeted [[Location]].
 
 [[Specialization]] Level | Benefit
 :-- | :--
-1 | +10% Potency
-2 | +10% Potency
+1 | +10% [[Potency]]
+2 | +10% [[Potency]]
 3 | Increases the [[Area of Effect]] to [[Burst]]:2

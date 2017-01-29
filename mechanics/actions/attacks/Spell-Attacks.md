@@ -1,0 +1,1 @@
+A Spell Attack is an [Attack](Attacks) granted by a [Spell](Spells).

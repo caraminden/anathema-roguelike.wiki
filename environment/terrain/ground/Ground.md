@@ -1,0 +1,1 @@
+Ground is a type of [[Terrain]], Ground is always [Passable](Passability).

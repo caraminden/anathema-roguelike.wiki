@@ -5,12 +5,12 @@ As you run up to your enemy you leverage your speed to run them through with you
 
 ## Action Properties ##
 
-Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation |[[Endurance]] Cost
-:-- | :-- | :-- | :-- | :-- | :-- | :-- | :--
-[Physical Action](Physical Actions), [Targeted Action](Targeted Actions) | [[Weapon Range]] | [[Line of Sight]] and [[Line of Effect]] | [[Weapon Speed]] | 25 [[Motion]] | 0
+Action Type | [[Conditions]] | [[Stimuli]] Generation |[[Endurance]] Cost
+:-- | :-- | :-- | :-- | :-- | :--
+[Physical Action](Physical Actions), [Triggered Action](Triggered Actions) | [Primary Weapon](Primary Weapon Condition):[Long Blade](Long Blades) | 25 [[Motion]] | 0
 
-## Special Conditions ##
-Only triggers when [Attacking](Weapon Attacks) and if the last action the character took was [[Run]] in the same direction as the [Attack](Weapon Attacks).
+## [[Trigger]] ##
+[Triggers](Trigger) when using a [Weapon Attack](Weapon Attacks) if the last action the attacker took was [[Run]] in the same direction as the [Attack](Weapon Attacks).
 
 ## Effect ##
 

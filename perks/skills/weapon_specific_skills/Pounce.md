@@ -7,7 +7,7 @@ Pounce at your enemy from a distance dealing moderate extra damage.
 
 Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation |[[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :-- | :-- | :--
-[Physical Action](Physical Actions), [Targeted Action](Targeted Actions) | Short | [[Line of Sight]] and [[Line of Effect]] | Standard | 50 [[Sound]] and 150 [[Motion]] | 50
+[Physical Action](Physical Actions), [Targeted Action](Targeted Actions) | Between Short and Medium | [[Line of Sight]] and [[Line of Effect]] | [[Weapon Speed]] | 50 [[Sound]] and 150 [[Motion]] | 50
 
 ## Effect ##
 

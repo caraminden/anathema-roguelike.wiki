@@ -19,6 +19,6 @@ Creates 100 [[Sound]] at the targeted [[Location]].
 
 [[Specialization]] Level | Benefit
 :-- | :--
-1 | +10% Potency
+1 | +10% [[Potency]]
 2 | -20% [[Weight]]
 3 | Increased [[Area of Effect]] to [[Burst]]:2, +25% brighter [[Light Source]], +10 [[Arcane Resonance]]

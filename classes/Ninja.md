@@ -4,8 +4,8 @@ TODO needs lower level technique so specialization makes sense, i would like to 
 
 Level | Perks
 :-- | :--
-1  | [[Katana Expertise]]
-2  | +1 [[Long Blade Mastery]], [[Light Step]]
+1  | +1 [[Long Blade Mastery]], [[Katana Expertise]]
+2  | +1 [[Unarmed Mastery]], [[Light Step]]
 3  | [[Radiant Bomb]], +1 [[Throwing Mastery]]
 4  | +1 [[Brewing Mastery]], [[Hide]]
 5  | +1 [[Technique Specialization]], +1 [[Long Blade Mastery]], +1 [[Unarmed Mastery]]

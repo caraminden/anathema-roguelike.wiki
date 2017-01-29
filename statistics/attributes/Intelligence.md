@@ -5,6 +5,7 @@ Intelligence represents how smart a character is and their strength of will, Int
 Intelligence increases a characters [[Veil]] by 5 per point of Intelligence
 
 ## Sense Magic ##
+
 Each point of Intelligence increases a character's [[Sense Magic]] by 1
 
 ## Reduced Status Effect Duration ##

@@ -6,18 +6,17 @@ You make an extremely powerful [[Attack]] that will probably leave you vulnerabl
 
 Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation | [[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :-- | :-- | :--
-[Physical Action](Physical Actions), [Targeted Action](Targeted Actions) | [[Weapon Range]] | [[Line of Sight]], [[Line of Effect]], and Target: [[Enemy]] | Very Slow | 100 [[Motion]] and 50 [[Sound]] | 175
+[Physical Action](Physical Actions), [Targeted Action](Targeted Actions) | [[Weapon Range]] | [[Line of Sight]], [[Line of Effect]] | Very Slow | 100 [[Motion]] and 50 [[Sound]] | 175
 
 ## Effect ##
 
-Deals [[Weapon Damage]].
-
-+2 [[Sneak Attack Damage Bonus]] with Assassinate.
++10 [[Bonus Weapon Damage]]
+Deals [[Weapon Damage]]
 
 ## Benefits of Specialization ##
 
 [[Specialization]] Level | Benefit
 :-- | :--
-1 | +4 [[Weapon Damage]] with Assassinate.
-2 | +1 [[Sneak Attack Damage Bonus]] with Assassinate.
-3 | +4 [[Weapon Damage]] with Assassinate.
+1 | +20% [[Potency]]
+2 | +20% [[Potency]]
+3 | -25 [[Endurance]] Cost

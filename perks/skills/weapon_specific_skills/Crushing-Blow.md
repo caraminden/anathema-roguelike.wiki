@@ -7,7 +7,7 @@ Crushing Blow brings your [Blunt Weapon](Blunt Weapons) down on your enemies hea
 
 Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation |[[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :-- | :-- | :--
-[Physical Action](Physical Actions), [Targeted Action](Targeted Actions) | [[Weapon Range]] | [[Line of Sight]] and [[Line of Effect]] | [[Weapon Speed]] | 150 [[Sound]] and 50 [[Motion]] | 75
+[Physical Action](Physical Actions), [Targeted Action](Targeted Actions) | [[Weapon Range]] | [Primary Weapon](Primary Weapon Condition):[Blunt Weapon](Blunt Weapons), [[Line of Sight]] and [[Line of Effect]] | [[Weapon Speed]] | 150 [[Sound]] and 50 [[Motion]] | 75
 
 ## Effect ##
 

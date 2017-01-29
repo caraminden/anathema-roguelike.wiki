@@ -7,3 +7,4 @@ Other than the [[Basic Attack]] which all characters have, more complex Attacks 
 * [[Weapon Attacks]]
 * [[Melee Attacks]]
 * [[Ranged Weapon Attacks]]
+* [[Spell Attacks]]

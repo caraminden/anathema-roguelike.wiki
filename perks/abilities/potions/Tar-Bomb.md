@@ -8,7 +8,7 @@ When [Thrown](Throw Bomb), this [[Bomb]] explodes into a large glob of [[Tar]].
 
 ## Effect ##
 
-Creates [[Tar]] in [[Square]]:1.
+Creates [[Tar]] on the [[Ground]] in [[Square]]:1 of the targeted [[Location]].
 
 Creates 150 [[Sound]] at the targeted [[Location]].
 
@@ -16,6 +16,6 @@ Creates 150 [[Sound]] at the targeted [[Location]].
 
 [[Specialization]] Level | Benefit
 :-- | :--
-1 | +10% Potency
+1 | +10% [[Potency]]
 2 | Increases the [[Area of Effect]] to [[Square]]:2
-3 | +15% Potency
+3 | +15% [[Potency]]

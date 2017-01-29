@@ -5,9 +5,9 @@ Mauling your enemy deals some extra damage, but is very loud...and messy.
 
 ## Action Properties ##
 
-Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation |[[Endurance]] Cost
-:-- | :-- | :-- | :-- | :-- | :-- | :-- | :--
-[Physical Action](Physical Actions), [Targeted Action](Targeted Actions) | Short | [[Line of Sight]] and [[Line of Effect]] | Standard | 100 [[Sound]] and 100 [[Motion]] | 0
+Action Type | [[Conditions]] | [[Stimuli]] Generation | [[Endurance]] Cost
+:-- | :-- | :-- | :-- | :-- | :--
+[Physical Action](Physical Actions), [Triggered Action](Triggered Actions) | [Shapeshift: Bear](Shapeshift Bear) Form | 100 [[Sound]] and 100 [[Motion]] | 10
 
 ## Effect ##
 

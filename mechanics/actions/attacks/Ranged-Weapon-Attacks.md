@@ -1,1 +1,1 @@
-A Ranged Attack is a [[Weapon Attack]] that can only be made using a [[Ranged Weapon]].
+A Ranged Weapon Attack is a [[Weapon Attack]] made using a [[Ranged Weapon]].

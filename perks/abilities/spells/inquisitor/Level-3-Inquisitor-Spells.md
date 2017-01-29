@@ -1,6 +1,6 @@
 ## List of Level 3 [[Inquisitor Spells]] ##
 
-* [[Haste]]
+* [[Unlock]]
 * [[Magic Mapping]]
 * [[Illusory Wall]]
 * [[Blind]]

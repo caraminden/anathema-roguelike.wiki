@@ -5,4 +5,5 @@ The main difference between Natural Weapons and normal [[Weapons]] is that the [
 ## Types of Natural Weapons ##
 
 [[Unarmed]]
-[[Shapeshift Natural Weapons]]
+[[Panther Claws]]
+[[Bear Claws]]

@@ -1,4 +1,4 @@
-Inquisitors learn a large number of [[Spells]] with varied uses from a spell list only available to Inquisitors. An Inquisitor supplements their [[Spells]] with [[Short Blades]] and [[Blunt Weapons]].
+Inquisitors learn a large number of [[Spells]] with varied uses, their magic is powered by faith. An Inquisitor supplements their [[Spells]] with [[Short Blades]] and [[Blunt Weapons]].
 
 Level | Perks
 :-- | :--

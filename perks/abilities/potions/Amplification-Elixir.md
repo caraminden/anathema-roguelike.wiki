@@ -14,6 +14,6 @@ An [[Elixir]] that improves [[Hearing]].
 
 [[Specialization]] Level | Benefit
 :-- | :--
-1 | +10% Potency
+1 | +10% [[Potency]]
 2 | -10 [[Arcane Resonance]]
-3 | +20% Potency
+3 | +20% [[Potency]]
