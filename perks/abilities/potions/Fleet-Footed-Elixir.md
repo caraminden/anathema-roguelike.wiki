@@ -8,7 +8,7 @@ An [[Elixir]] that improves a character's [[Movement Speed]].
 
 ## Effect ##
 
-40% increased [[Movement Speed]]  for the [[Duration]] of Fleet-Footed Elixir.
+40% increased [[Movement Speed]]
 
 ## Benefits of Specialization ##
 

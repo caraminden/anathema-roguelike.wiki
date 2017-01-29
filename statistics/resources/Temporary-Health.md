@@ -1,0 +1,1 @@
+Temporary Health is very similar to [[Health]], but with some important differences. Temporary Health is granted by certain [[Buffs]] and is removed when the [Buff](Buffs) expires. When [[Damage]] is taken Temporary Health is lost before [[Health]]. If a character gains Temporary Health when it already has some, the new effect will replace the previous [Buff](Buffs).

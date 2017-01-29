@@ -11,6 +11,6 @@ Medium | 5
 Long | 10
 Very Long | 15
 
-**Example:**
+## Example: ##
 
-If a [Targeted Action](Targeted Actions) has a Range of Very Short, it can be used only on the [[Location]] a character is standing on, or the [Locations](Location) directly adjacent to the character. Instead, if it has a Range of Medium, the [[Action]] can be used on any [[Location]] within a radius of 5 from the character.
+If a [Targeted Action](Targeted Actions) has a Range of Very Short, it can be used only on the [[Location]] a character is standing on, or the [Locations](Location) directly adjacent to the character. Instead, if it has a Range of Medium, the [Action](Actions) can be used on any [[Location]] within a radius of 5 from the character.

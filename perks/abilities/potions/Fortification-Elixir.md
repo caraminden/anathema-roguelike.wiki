@@ -1,25 +1,19 @@
-## Description ##
+An [[Elixir]] that grants [[Temporary Health]].
 
-You drink an [[Elixir]] that grants [[Temporary Health]].
+## Potion Properties ##
 
-## Action Properties ##
-
-Action Type | [[Duration]] | [[Action Speed]] | [[Stimuli]] Generation | [[Charges]]
-:-- | :-- | :-- | :-- | :-- | :-- | :-- | :--
-[Magic Action](Magic Actions), [[Buff Action]] | Long | Standard | 20 [[Motion]], 10 [[Sound]], and 75 [[Arcane Resonance]] for the [[Duration]] | 2
+[[Weight]] | [[Brew]] [[Action Speed]] | [[Duration]] | [[Arcane Resonance]]
+:-- | :-- | :-- | :--
+15 | 40 [[Segments]] | Medium | 60
 
 ## Effect ##
 
-+10 [[Temporary Health]] for the [[Duration]] of Bulwark Elixir.
-
-## Brewing Mastery Bonus ##
-
-Each level of [[Brewing Mastery]] grants an additional +3 [[Temporary Health]] for the [[Duration]] of Bulwark Elixir.
++25 [[Temporary Health]]
 
 ## Benefits of Specialization ##
 
 [[Specialization]] Level | Benefit
 :-- | :--
-1 | -15 [[Arcane Resonance]]
-2 | -15 [[Arcane Resonance]]
-3 | -15 [[Arcane Resonance]]
+1 | +30% [[Potency]]
+2 | +30% [[Potency]]
+3 | +40% [[Potency]]
