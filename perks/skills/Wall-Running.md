@@ -1,12 +1,24 @@
-You learn to take advantage of your surroundings to Hide yourself more easily from sight.
+By running along a [[Wall]] the character can move very quickly while gaining some of the benefits 
 
-Grants a 20% [[Action Speed]] bonus to [[Movement]] if you are adjacent to a [[Wall]].
+## Action Properties ##
 
-If you make a [[Leaping Strike]] while adjacent to a [[Wall]], your [[Leaping Strike]] will gain:
+Action Type | [[Conditions]] | [[Stimuli]] Generation |[[Endurance]] Cost
+:-- | :-- | :-- | :-- | :-- | :--
+[Physical Action](Physical Actions), [Triggered Action](Triggered Actions) | None | None | 0
 
-* +1 [[Sneak Attack Damage Bonus]]
-* +5 [[Weapon Damage]]
+## [[Trigger]] ##
 
-## Agility Bonus ##
+[Triggers](Trigger) when [Running](Run) adjacent to a [[Wall]].
 
-Grants an additional 2% [[Action Speed]] bonus to [[Movement]] per [[Agility]] if you are adjacent to a [[Wall]].
+## Effect ##
+
++20% [[Concealment]]
+
+
+## Benefits of Specialization ##
+
+[[Specialization]] Level | Benefit
+:-- | :--
+1 | +10% [[Potency]]
+2 | +15% [[Potency]]
+3 | +20% [[Potency]]

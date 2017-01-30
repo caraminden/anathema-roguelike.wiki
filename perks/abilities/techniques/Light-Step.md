@@ -12,7 +12,7 @@ Action Type | [[Conditions]] | [[Stimuli]] Generation |[[Endurance]] Cost
 
 ## Effect ##
 
-Increases [[Attenuation]] by 30%
++30% [[Attenuation]]
 
 ## Benefits of Specialization ##
 
