@@ -1,10 +1,10 @@
-By running along a [[Wall]] the character can move very quickly while gaining some of the benefits 
+By running along a [[Wall]] the character can move very quickly while gaining some of the benefits of hiding against that [[Wall]].
 
 ## Action Properties ##
 
 Action Type | [[Conditions]] | [[Stimuli]] Generation |[[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :--
-[Physical Action](Physical Actions), [Triggered Action](Triggered Actions) | None | None | 0
+[Physical Action](Physical Actions), [Triggered Action](Triggered Actions) | None | None | 5
 
 ## [[Trigger]] ##
 
@@ -13,7 +13,7 @@ Action Type | [[Conditions]] | [[Stimuli]] Generation |[[Endurance]] Cost
 ## Effect ##
 
 +20% [[Concealment]]
-
++10% [[Movement Speed]]
 
 ## Benefits of Specialization ##
 
