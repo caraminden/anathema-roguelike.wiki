@@ -1,21 +1,21 @@
-## Description ##
-
-You throw a rock to a point in the distance in order to distract from your true [[Location]].
+Pick up a small rock and throw it to a point in the distance in order to distract enemies.
 
 ## Action Properties ##
 
 Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation | [[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :--
-[Physical Action](Physical Actions), [Targeted Action](Targeted Actions) | Medium | [[Line of Sight]] and [[Line of Effect]] | Standard | 75 [[Motion]] and 10 [[Sound]] | 60
+[Physical Action](Physical Actions), [Targeted Action](Targeted Actions) | [[Throwing Range]] | [[Line of Sight]] and [[Line of Effect]] | Quick | 75 [[Motion]] and 10 [[Sound]] | 60
+
+Note: [[Throwing Range]] is based upon a rock with a [[Weight]] of 2
 
 ## Effect ##
 
-Creates 100 [[Sound]] at the targeted [[Location]].
+Creates 75 [[Sound]] at the targeted [[Location]].
 
 ## Benefits of Specialization ##
 
 [[Specialization]] Level | Benefit
 :-- | :--
-1 | -10 [[Endurance]] Cost
-2 | -15 [[Motion]] generation
-3 | -10 [[Endurance]] Cost
+1 | +10 [[Sound]] at the targeted [[Location]]
+2 | +15 [[Sound]] at the targeted [[Location]]
+3 | +20 [[Sound]] at the targeted [[Location]]

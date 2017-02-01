@@ -1,0 +1,3 @@
+When one of a character's [[Senses]] are [Suppressed](Suppression) the [[Suppression]] is reduced by that character's Suppression Resistance for the specific [Sense](Senses) that is being [Suppressed](Suppression).
+
+[[Suppression]] cannot be brought below 0% by Suppression Resistance, but the [[Suppression]] of a [Sense](Senses) can be over 100% requiring even more Suppression Resistance to regain use of the [Sense](Senses).

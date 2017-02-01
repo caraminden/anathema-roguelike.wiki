@@ -1,5 +1,7 @@
 Traps are a special kind of [[Feature]] that ussually cannot be seen and have a special effect if they are walked over.
 
+Whenever any kind of trap is activated it generates 100 [[Sound]] at the [[Location]] of the Trap.
+
 ## Types of Traps ##
 * [[Alarm Trap]]
 * [[Clamoring Trap]]

@@ -1,4 +1,4 @@
-Pounce is a [[Weapon Specific Skill]] that can only be used with the [[Natural Weapons]] granted by [Shapeshift: Panther](Shapeshift Panther) while between Short and Medium [[Range]].
+Pounce is a [[Weapon Specific Skill]] that can only be used with the [[Natural Weapons]] granted by [Shapeshift: Panther](Shapeshift Panther).
 
 ## Description ##
 Pounce at your enemy from a distance dealing moderate extra damage.
@@ -7,7 +7,7 @@ Pounce at your enemy from a distance dealing moderate extra damage.
 
 Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation |[[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :-- | :-- | :--
-[Physical Action](Physical Actions), [Targeted Action](Targeted Actions) | Between Short and Medium | [[Line of Sight]] and [[Line of Effect]] | [[Weapon Speed]] | 50 [[Sound]] and 150 [[Motion]] | 50
+[Physical Action](Physical Actions), [Targeted Action](Targeted Actions) | 2-5 | [[Line of Sight]] and [[Line of Effect]] | [[Weapon Speed]] | 50 [[Sound]] and 150 [[Motion]] | 50
 
 ## Effect ##
 

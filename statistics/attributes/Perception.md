@@ -15,4 +15,5 @@ Each point of Perception grants +1% chance to [[Identify]] enemy [[Enchantments]
 ## Skills Improved by Perception ##
 
 * [[Attunement]]
-* [[Backstab]]
+* [[Keen Hearing]]
+* [[Eagle Eye]]

@@ -1,9 +1,9 @@
-Rogues focus on utility [[Techniques]] and wield [[Short Blades]], [[Long Blades]], and can even learn a bit about [[Bows]].
+Rogues focus on utility [[Techniques]] and wield [[Short Blades]], [[Long Blades]], and [[Bows]].
 
 Level | Perks
 :-- | :--
 1  | +1 [[Short Blade Mastery]], [[Throw Rock]]
-2  | +1 [[Long Blade Mastery]], [[Crippling Strike]]
+2  | +1 [[Long Blade Mastery]], +1 [[Bow Mastery]]
 3  | +1 [[Short Blade Mastery]], [[Lockpicking]]
 4  | +1 [[Dual Wield Mastery]], [[Hide]]
 5  | +1 [[Technique Specialization]], +1 [[Bow Mastery]], +1 [[Short Blade Mastery]]

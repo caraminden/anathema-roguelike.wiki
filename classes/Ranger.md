@@ -21,4 +21,4 @@ Level | Perks
 17  | +1 [[Technique Specialization]], +1 [[Bow Mastery]]
 18  | Learn or Specialize in a [[Level 2 Druid Spell]], +1 [[Crossbow Mastery]]
 19  | +1 [[Spell Mastery]], +1 [[Bow Mastery]]
-20  | Learn or Specialize in a [[Level 3 Druid Spell]], +1 [[Spell Mastery]], [[Ricochet]]
+20  | Learn or Specialize in a [[Level 3 Druid Spell]], +1 [[Spell Mastery]], [[Autoload]]

@@ -1,20 +1,14 @@
-## Description ##
-
-You gain magical sight of a remote [[Location]].
+Gain magical sight of a remote [[Location]].
 
 ## Action Properties ##
 
 Action Type | [[Range]] | [[Action Speed]] | [[Stimuli]] Generation
 :-- | :-- | :-- | :-- | :-- | :-- | :-- | :--
-[Magic Action](Magic Actions), [Targeted Action](Targeted Actions) | Long | Standard | 50 [[Sound]] and 80 [[Arcane Resonance]]
+[Magic Action](Magic Actions), [Targeted Action](Targeted Actions), [Buff Action](Buff Actions) | Long | Standard | 50 [[Sound]] and 80 [[Arcane Resonance]]
 
 ## Effect ##
 
-You can see in a [[Circle]]:2 around the targeted [[Location]].
-
-## Spell Mastery Bonus ##
-
-Every 5 [[Spell Mastery]] levels, increase the size of the [[Circle]] by 1.
+Gain sight in a [[Circle]]:2 around the targeted [[Location]].
 
 ## Benefits of Specialization ##
 

@@ -1,1 +1,5 @@
-When a character is Deafened they are unable to use their [[Hearing]], they cannot hear anything around them.
+Deafened character's lose thier ability to use [[Hearing]].
+
+## Effect ##
+
+100% [[Suppression]]: [[Hearing]]

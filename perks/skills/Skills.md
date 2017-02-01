@@ -1,10 +1,11 @@
 Skills are a kind of [[Perk]] that cannot be specialized in. A character either has a Skill, or they do not, gaining a Skill from multiple sources has no effect.
 
+Skills either grant passive bonuses, or [[Triggered Actions]], never [[Actions]] that must be use actively.
+
 ## List of Skills ##
 
 * [[Rogue]]
     * [[Light Step]]
-    * [[Evasion]]
     * [[Keen Hearing]]
 * [[Inquisitor]]
     * [[Discipline]]
@@ -15,7 +16,6 @@ Skills are a kind of [[Perk]] that cannot be specialized in. A character either 
     * [[Discipline]]
     * [[Attunement]]
 * [[Assassin]]
-     * [[Light Step]]
      * [[Quiet Assassination]]
 * [[Druid]]
     * [[Discipline]]
@@ -27,10 +27,7 @@ Skills are a kind of [[Perk]] that cannot be specialized in. A character either 
     * [[Sure Footing]]
     * [[Attunement]]
     * [[Swiftness]]
-    * [[Point Blank Expertise]]
 * [[Monk]]
-    * [[Light Step]]
-    * [[Empowered Fists]]
     * [[Sure Footing]]
     * [[Swiftness]]
     * [[Iron Body]]

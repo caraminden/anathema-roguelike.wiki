@@ -1,0 +1,12 @@
+Automatically reload [[Crossbows]] as part of any [[Ranged Weapon Attack]] with a [[Crossbow]] in the [[Primary Weapon]] slot.
+
+## Action Properties ##
+
+Action Type | [[Conditions]] | [[Stimuli]] Generation |[[Endurance]] Cost
+:-- | :-- | :-- | :-- | :-- | :--
+[Physical Action](Physical Actions), [Triggered Action](Triggered Actions) | [Primary Weapon](Primary Weapon Condition):[Crossbow](Crossbow) | 50 [[Motion]] and 50 [[Sound]] | 15
+
+## Effect ##
+
+Reload the [Crossbow](Crossbows) in the [[Primary Weapon]] slot.
+50% reduced [[Weapon Speed]]

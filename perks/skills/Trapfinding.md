@@ -1,0 +1,5 @@
+Expert training and [[Perception]] allows the subtle signs of [[Traps]] to be noticed from a distance
+
+## Effect ##
+
+Every [[Segment]] there is a 1% chance per [[Perception]] to reveal a [[Trap]] within Short [[Range]]

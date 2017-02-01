@@ -1,1 +1,5 @@
-When a character is Disrupted they are unable to use their [[Sense Magic]], they cannot sense any magical auras around them.
+Disrupted character's lose thier ability to use [[Sense Magic]].
+
+## Effect ##
+
+100% [[Suppression]]: [[Sense Magic]]

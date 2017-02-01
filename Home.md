@@ -34,12 +34,14 @@ Once you have reclaimed all of Nyx’s lost strength and released her people fro
             * [[Concealment]]
             * [[Attenuation]]
             * [[Veil]]
-        * Senses
+        * [[Senses]]
             * [[Vision]]
             * [[Hearing]]
             * [[Sense Magic]]
         * [[Weapon Damage]]
         * [[Weapon Speed]]
+        * [[Weight]]
+        * [[Movement Speed]]
 * Players
     * [[Classes]]
         * [[Rogue]]
