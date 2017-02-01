@@ -4,3 +4,4 @@ While most Buffs simply increase one or more of a character's [[Statistics]], th
 
 * [[Flying]]
 * [[Suppression Resistance]]
+* [[Invisibility]]

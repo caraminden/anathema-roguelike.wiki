@@ -2,9 +2,9 @@ Gain magical sight of a remote [[Location]].
 
 ## Action Properties ##
 
-Action Type | [[Range]] | [[Action Speed]] | [[Stimuli]] Generation
-:-- | :-- | :-- | :-- | :-- | :-- | :-- | :--
-[Magic Action](Magic Actions), [Targeted Action](Targeted Actions), [Buff Action](Buff Actions) | Long | Standard | 50 [[Sound]] and 80 [[Arcane Resonance]]
+Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Duration]] | [[Stimuli]] Generation | [[Endurance]] Cost
+:-- | :-- | :-- | :-- | :-- | :-- | :--
+[Magic Action](Magic Actions), [Targeted Action](Targeted Actions), [Buff Action](Buff Actions) | Very Long | None | Standard | Long | 50 [[Sound]], 25 [[Motion]], and 80 [[Arcane Resonance]] | 10
 
 ## Effect ##
 
@@ -14,6 +14,6 @@ Gain sight in a [[Circle]]:2 around the targeted [[Location]].
 
 [[Specialization]] Level | Benefit
 :-- | :--
-1 | -10 [[Arcane Resonance]]
-2 | -10 [[Arcane Resonance]]
-3 | -10 [[Arcane Resonance]]
+1 | Increased [[Area of Effect]] to [[Circle]]:3, +40 [[Arcane Resonance]]
+2 | +30% [[Duration]], +20 [[Arcane Resonance]]
+3 | Increased [[Area of Effect]] to [[Circle]]:4, +40 [[Arcane Resonance]]

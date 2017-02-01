@@ -2,6 +2,23 @@ Applies a [[Poison]] to a [[Weapon]] in either the [[Primary Weapon]], or [[Seco
 
 ## Action Properties ##
 
-Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation | [[Endurance]] Cost
+Action Type | [[Duration]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation | [[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :-- | :--
-[Physical Action](Physical Actions) | None | None | Standard | 50 [[Motion]] | 20
+[Physical Action](Physical Actions), [Debuff Action](Debuff Actions) | [[Potion]] dependant | None | Standard | 50 [[Motion]] | 20
+
+Once the potion has been applied, the character gains the following [Triggered Action](Triggered Actions)
+
+## Action Properties ##
+
+Action Type | [[Conditions]] | [[Stimuli]] Generation |[[Endurance]] Cost
+:-- | :-- | :-- | :-- | :-- | :--
+[Physical Action](Physical Actions), [Triggered Action](Triggered Actions) | None | None | 0
+
+## [[Trigger]] ##
+
+[Triggers](Trigger) when making a [Weapon Attack](Weapon Attacks) with the poisoned [[Weapon]]
+
+## Effect ##
+
+[[Potion]] dependant effect
+Poison is removed from the [[Weapon]]

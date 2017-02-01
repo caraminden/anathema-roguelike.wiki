@@ -14,10 +14,4 @@ A character's [[Accuracy]] is increased by 2 per point of Agility.
 
 ## Skills Improved By Agility ##
 
-* [[Light Step]]
-* [[Lockpicking]]
-* [[Dual Wield Training]]
-* [[Deflect Arrows]]
-* [[Evasion]]
 * [[Swiftness]]
-* [[Wall Running]]

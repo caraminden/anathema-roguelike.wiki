@@ -5,8 +5,8 @@ While the Duration of the [[Buffs]] and [[Status Effects]] can be changed, usual
 Duration | Time
 :-- | :-- 
 Instant | 0 [[Segments]]
-Very Quick | 3 [[Segments]]
-Quick | 5 [[Segments]]
+Very Short | 3 [[Segments]]
+Short | 5 [[Segments]]
 Medium | 10 [[Segments]]
 Long | 25 [[Segments]]
 Very Long | 50 [[Segments]]

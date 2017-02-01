@@ -8,7 +8,7 @@ A [[Bomb]] that explodes, [[Freezing]] everything in its path.
 
 ## Effect ##
 
-Applies [[Frozen]] for a Quick [[Duration]] to everything in [[Burst]]:1.
+Applies [[Frozen]] for a Short [[Duration]] to everything in [[Burst]]:1.
 
 Creates 100 [[Sound]] at the targeted [[Location]].
 

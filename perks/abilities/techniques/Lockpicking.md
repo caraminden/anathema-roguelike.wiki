@@ -6,7 +6,7 @@ You can unlock [[Doors]] with tools instead of [[Kicking]] them down.
 
 Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation
 :-- | :-- | :-- | :-- | :-- | :--
-[Physical Action](Physical Actions), [Targeted Action](Targeted Actions), [Interuptible Action](Interuptible Actions) | Very Short | [[Line of Sight]], [[Line of Effect]], and Target: Locked | 20 [[Segments]] | None
+[Physical Action](Physical Actions), [Targeted Action](Targeted Actions), [Interuptible Action](Interuptible Actions) | Very Short | [[Line of Sight]], [[Line of Effect]], and [[Target Condition]]: Locked | 20 [[Segments]] | None
 
 ## Effect ##
 
@@ -16,6 +16,6 @@ Unlocks the targeted Locked [[Door]]
 
 [[Specialization]] Level | Benefit
 :-- | :--
-1 | +10% [[Action Speed]]
-2 | +15% [[Action Speed]]
-3 | +20% [[Action Speed]]
+1 | +15% [[Action Speed]]
+2 | +20% [[Action Speed]]
+3 | +25% [[Action Speed]]

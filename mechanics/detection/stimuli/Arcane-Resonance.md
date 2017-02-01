@@ -4,6 +4,8 @@ Any kind of ongoing magical effect on a character, such as those caused by some 
 
 If a [Spell](Spells) caster gets themselves into a bad situation, and casts many powerful [[Spells]] in an effort to solve their immediate problems, they may succeed in the short term, but at the risk of alerting many more enemies to their presence, and potentially needing to wait a very long time until they are no longer emanating such an obvious aura of magic.
 
+If the [Player's](Player) Arcane Resonance gets too high, it may attract the attention of [[Sol]] himself, if this occurs [[Sol]] will summon reinforcements directly to the [Player's](Player) [[Location]].
+
 ## Detecting Arcane Resonance ##
 
 A character is usually tries to keep its Arcane Resonance below the value of its [[Veil]]. Once a character's Arcane Resonance has overcome its [[Veil]], the difference between the two values(Arcane Resonance - [[Veil]]) can be [[Detected]] by its enemies [[Sense Magic]].
