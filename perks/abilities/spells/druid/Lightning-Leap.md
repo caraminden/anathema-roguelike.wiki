@@ -2,13 +2,15 @@ Travel in a bolt of lightning to somewhat inaccurately teleport a Long distance.
 
 ## Action Properties ##
 
-Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation | [[Endurance]] Cost
+Action Type | [[Conditions]] | [[Range]] | [[Action Speed]] | [[Stimuli]] Generation | [[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :--
-[Magic Action](Magic Actions), [Targeted Action](Targeted Actions) | Long | [[Line of Sight]] | Standard | 50 [[Sound]], 25 [[Motion]], and 100 [[Arcane Resonance]] | 10
+[Magic Action](Magic Actions), [Targeted Action](Targeted Actions) | [[Line of Sight]] | Long | Standard | 50 [[Sound]], 25 [[Motion]], and 100 [[Arcane Resonance]] | 10
 
 ## Effect ##
 
 Teleport to a random [[Location]] within [[Circle]]:3 of the targeted [[Location]].
+
+If the random [[Location]] is occupied by an enemy, that enemy takes 200 Lightning [[Damage]].
 
 Creates a very bright [[Light Source]] that lasts 1 [Segment](Segments) at the targeted [[Location]].
 

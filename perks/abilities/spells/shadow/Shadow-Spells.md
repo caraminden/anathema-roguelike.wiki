@@ -1,14 +1,14 @@
 [[Level 1 Shadow Spells]]
 
-* [[Shadow Clones]]
+* [[Muffling Gloom]]
 * [[Ensnaring Shades]]
-* [[Dark Vision]]
+* [[Shadowflame]]
 
 [[Level 2 Shadow Spells]]
 
-* [[Shadowflame]]
-* [[Vague Apparitions]]
-* [[Indistinct Visage]]
+* [[Darkvision]]
+* [[Hallucinatory Apparitions]]
+* [[Consume Light]]
 
 [[Level 3 Shadow Spells]]
 

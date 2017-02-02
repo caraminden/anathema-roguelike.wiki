@@ -1,4 +1,4 @@
-Magically improves a character's [[Intelligence]].
+Improves a character's [[Intelligence]].
 
 ## Action Properties ##
 

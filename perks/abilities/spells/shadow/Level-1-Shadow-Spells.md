@@ -1,5 +1,5 @@
 ## List of Level 1 [[Shadow Spells]] ##
 
-* [[Shadow Clones]]
+* [[Muffling Gloom]]
 * [[Ensnaring Shades]]
-* [[Dark Vision]]
+* [[Shadowflame]]

@@ -1,7 +1,7 @@
 Stunning Strike is a [[Weapon Specific Skill]] that triggers automatically when [Attacking](Weapon Attack) with [[Unarmed]] on an [Unaware](Awareness) enemy.
 
 ## Description ##
-Strike your enemy at just the exact right pressure point leaving it [[Stunned]].
+Strike your enemy at just the exact right pressure point leaving it [[Incapacitated]].
 
 ## Action Properties ##
 
@@ -14,4 +14,4 @@ Action Type | [[Conditions]] | [[Stimuli]] Generation |[[Endurance]] Cost
 
 ## Effect ##
 
-[Stuns](Stunned) the target for a Quick [[Duration]], each point of [[Unarmed Mastery]] increases the [[Duration]] of the [Stun](Stunned) by 10%.
+[Incapacitates](Incapacitated) the target for a Quick [[Duration]], each point of [[Unarmed Mastery]] increases the [[Duration]] of the [Incapacitate](Incapacitated) by 10%.

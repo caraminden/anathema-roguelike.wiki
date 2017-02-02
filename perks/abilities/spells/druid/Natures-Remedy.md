@@ -8,6 +8,7 @@ Action Type | [[Conditions]] | [[Action Speed]] | [[Duration]] | [[Stimuli]] Gen
 
 ## Effect ##
 
+Removes any existing [[Status Effects]]
 [[Immunity]] to [[Status Effects]]
 
 ## Benefits of Specialization ##

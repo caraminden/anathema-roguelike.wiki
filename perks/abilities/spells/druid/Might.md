@@ -1,4 +1,4 @@
-Magically improves a character's [[Strength]].
+Improves a character's [[Strength]].
 
 ## Action Properties ##
 

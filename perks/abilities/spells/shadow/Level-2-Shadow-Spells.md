@@ -1,5 +1,5 @@
 ## List of Level 2 [[Shadow Spells]] ##
 
-* [[Shadowflame]]
-* [[Vague Apparitions]]
-* [[Indistinct Visage]]
+* [[Darkvision]]
+* [[Hallucinatory Apparitions]]
+* [[Consume Light]]

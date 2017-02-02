@@ -2,9 +2,9 @@ Quickly teleport a Medium distance.
 
 ## Action Properties ##
 
-Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation | [[Endurance]] Cost
+Action Type | [[Conditions]] | [[Range]] | [[Action Speed]] | [[Stimuli]] Generation | [[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :--
-[Magic Action](Magic Actions), [Targeted Action](Targeted Actions) | Short | [[Line of Sight]] | Quick | 50 [[Sound]], 25 [[Motion]], and 100 [[Arcane Resonance]] | 10
+[Magic Action](Magic Actions), [Targeted Action](Targeted Actions) | [[Line of Sight]] | Short | Quick | 50 [[Sound]], 25 [[Motion]], and 100 [[Arcane Resonance]] | 10
 
 ## Effect ##
 

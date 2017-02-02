@@ -2,7 +2,7 @@ A spell that makes enemies forget what they were chasing.
 
 ## Action Properties ##
 
-Action Type | [[Range]] | [[Conditions]]  | [[Action Speed]] | [[Stimuli]] Generation | [[Endurance]] Cost
+Action Type | [[Conditions]] | [[Range]] | [[Action Speed]] | [[Stimuli]] Generation | [[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :--
 [Magic Action](Magic Actions), [Targeted Action](Targeted Actions) | [[Line of Sight]], and Target: [[Enemy]] | Medium | Standard | 50 [[Sound]], 25 [[Motion]], and 50 [[Arcane Resonance]] | 10
 

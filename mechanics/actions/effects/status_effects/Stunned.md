@@ -1,1 +1,0 @@
-When a character is Stunned it cannot take any [[Actions]].

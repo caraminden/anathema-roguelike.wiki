@@ -1,4 +1,4 @@
-Magically improves all of a character's [[Attributes]].
+Improves all of a character's [[Attributes]].
 
 ## Action Properties ##
 

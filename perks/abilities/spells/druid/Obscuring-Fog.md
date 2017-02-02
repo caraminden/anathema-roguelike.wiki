@@ -2,9 +2,9 @@ Creates a large area of [[Fog]] around the caster
 
 ## Action Properties ##
 
-Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Duration]] | [[Stimuli]] Generation | [[Endurance]] Cost
+Action Type | [[Conditions]] | [[Range]] | [[Action Speed]] | [[Duration]] | [[Stimuli]] Generation | [[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :-- | :--
-[Magic Action](Magic Actions), [Targeted Action](Targeted Actions), [Buff Action](Buff Actions) | Point Blank | None | Standard | Long | 50 [[Sound]], 25 [[Motion]], and 90 [[Arcane Resonance]] | 10
+[Magic Action](Magic Actions), [Targeted Action](Targeted Actions), [Buff Action](Buff Actions) | None | Point Blank | Standard | Long | 50 [[Sound]], 25 [[Motion]], and 90 [[Arcane Resonance]] | 10
 
 ## Effect ##
 

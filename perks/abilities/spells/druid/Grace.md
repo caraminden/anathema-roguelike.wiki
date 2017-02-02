@@ -1,4 +1,4 @@
-Magically improves a character's [[Agility]].
+Improves a character's [[Agility]].
 
 ## Action Properties ##
 

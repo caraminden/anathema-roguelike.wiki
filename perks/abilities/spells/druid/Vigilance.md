@@ -1,4 +1,4 @@
-Magically improves a character's [[Perception]].
+Improves a character's [[Perception]].
 
 ## Action Properties ##
 

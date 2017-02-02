@@ -2,7 +2,7 @@ A spell that can [Blind](Blinded) enemies.
 
 ## Action Properties ##
 
-Action Type | [[Range]] | [[Conditions]]  | [[Action Speed]] | [[Duration]] | [[Stimuli]] Generation | [[Endurance]] Cost
+Action Type | [[Conditions]] | [[Range]] | [[Action Speed]] | [[Duration]] | [[Stimuli]] Generation | [[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :-- | :--
 [Magic Action](Magic Actions), [Debuff Action](Debuff Actions) | [[Line of Sight]], and Target: [[Enemy]] | Long | Standard | Medium | 50 [[Sound]], 25 [[Motion]], and 90 [[Arcane Resonance]] | 10
 

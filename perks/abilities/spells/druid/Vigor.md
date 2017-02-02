@@ -1,4 +1,4 @@
-Magically improves a character's [[Constitution]].
+Improves a character's [[Constitution]].
 
 ## Action Properties ##
 

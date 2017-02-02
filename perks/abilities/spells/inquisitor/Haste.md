@@ -1,4 +1,4 @@
-Magically speed up all of a character's [[Actions]].
+Speed up all of a character's [[Actions]].
 
 ## Action Properties ##
 
