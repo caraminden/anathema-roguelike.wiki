@@ -10,6 +10,6 @@ Action Type | [[Action Speed]] | [[Stimuli]] Generation
 
 ## Effect ##
 
-The [Weapon](Weapons) currently in the Primary Weapon slot is equipeed to the Secondary Weapon slot
+The [Weapon](Weapons) currently in the Primary Weapon slot is equiped to the Secondary Weapon slot
 
-The [Weapon](Weapons) currently in the Secondary Weapon slot is equipeed to the Primary Weapon slot
+The [Weapon](Weapons) currently in the Secondary Weapon slot is equiped to the Primary Weapon slot

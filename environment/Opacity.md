@@ -2,4 +2,4 @@ Opacity is a value from 0 to 1 that represents how well [[Light]] can pass throu
 
  also have an Opacity value that affects the Opacity of [Locations](Location) the [[Gas]] is in.
 
-[Gases](Gas) increase the [[Opacity]] of the [[Location]] they are in by their [[Density]] multiplied by thier own [[Opacity]] value.
+[Gases](Gas) increase the [[Opacity]] of the [[Location]] they are in by their [[Density]] multiplied by their own [[Opacity]] value.

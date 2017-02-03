@@ -4,12 +4,12 @@ An extremely powerful but costly [Attack](Weapon Attacks) that attempts to kill 
 
 Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation | [[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :-- | :-- | :--
-[Physical Action](Physical Actions), [Targeted Action](Targeted Actions) | [[Weapon Range]] | [[Line of Sight]], [[Line of Effect]], and Target: [[Enemy]] | Very Slow | 100 [[Motion]] and 50 [[Sound]] | 175
+[Physical Action](Physical Actions), [Weapon Attack](Weapon Attacks) | [[Weapon Range]] | [[Line of Sight]], [[Line of Effect]], and Target: [[Enemy]] | Very Slow | 100 [[Motion]] and 50 [[Sound]] | 175
 
 ## Effect ##
 
 +10 [[Bonus Weapon Damage]]
-Deals [[Weapon Damage]]
+Deal [[Weapon Damage]] to the target
 
 ## Benefits of Specialization ##
 

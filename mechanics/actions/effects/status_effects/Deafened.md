@@ -1,4 +1,4 @@
-Deafened character's lose thier ability to use [[Hearing]].
+Deafened character's lose their ability to use [[Hearing]].
 
 ## Effect ##
 

@@ -3,12 +3,11 @@ Bombs are a type of [[Potion]] that are thrown by a character and have their eff
 ## List of Bombs ##
 
 * Ninja Bombs
-    * [[Flash Bomb]]
+    * [[Radiant Bomb]]
     * [[Smoke Bomb]]
 * Alchemist Bombs
     * [[Fire Bomb]]
-    * [[Caustic Gas Bomb]]
+    * [[Knockout Gas Bomb]]
     * [[Radiant Bomb]]
-    * [[Shockwave Bomb]]
     * [[Tar Bomb]]
     * [[Freeze Bomb]]

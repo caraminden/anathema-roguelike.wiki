@@ -1,4 +1,4 @@
-Blinded character's lose thier ability to use [[Vision]].
+Blinded character's lose their ability to use [[Vision]].
 
 ## Effect ##
 

@@ -8,7 +8,7 @@ An [[Elixir]] that causes a character's body to erupt into bright blue magical f
 
 ## Effect ##
 
-Become a bright blue [[Light Source]].
+Become a Bright blue [Light Source](Light Sources).
 
 +20 Fire [[Damage]] to [[Unarmed]] [[Weapon Damage]]
 

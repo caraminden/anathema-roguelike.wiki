@@ -1,17 +1,12 @@
-Each application of [[Damage]] has a type, this is used in many ways.
+Each application of [[Damage]] has a type, the most common type of [[Damage]] is Physical, but [[Foes]] with some [[Traits]] and [Players](Player) with an [Enchanted Weapon](Weapon Enchantments) can change the Type of [[Damage]] they deal to their enemies.
 
-**Examples:**
-
-* A [[Perk]] might increase the amount of [[Damage]] dealt by [[Attacks]] that deal Fire [[Damage]].
-* A [[Magic Item]] could decrease the amount of Slashing [[Damage]] taken by a character.
+Most of the time Damage Type doesn't matter, it works just like any other type of [[Damage]], but if a character deals [[Damage]] to an enemy that is [Immune](Immunity), [Resistant](Damage Resistance), or [Vulnerable](Vulnerability) to the Type of [[Damage]] that was dealt, the amount that actually affects the enemy will be altered.
 
 ## List of Damage Types ##
 
 * Physical Damage
-    * Slashing
-    * Piercing
-    * Blunt
-* Elemental Damage
-    * Cold
-    * Fire
-    * Lightning
+* Cold
+* Fire
+* Lightning
+* Shadow
+* Light

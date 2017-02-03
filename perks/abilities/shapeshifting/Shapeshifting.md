@@ -6,7 +6,7 @@ While in a Shapeshift form:
 
 * [[Concealment]] and [[Attenuation]] from [[Items]] has no effect, but any other benefits of those [[Items]] will still apply
 * [[Weapon Attacks]] are based on a form specific [Natural Weapon](Natural Weapons) such as claws or a bite
-* Only [[Basic Actions]] and [[Actions]] explicity granted to the specific Shapeshift form can be used
+* Only [[Basic Actions]] and [[Actions]] explicitly granted to the specific Shapeshift form can be used
 * [[Strength]], [[Agility]], and [[Constitution]] are based on [[Shapeshifting Mastery]] and the character's level of [Specialization](Ability Specialization) into the specific form instead of the character's normal amounts of those [[Attributes]].
 
 # Shapeshift Forms #

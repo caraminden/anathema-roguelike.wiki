@@ -12,7 +12,7 @@ Teleport to a random [[Location]] within [[Circle]]:3 of the targeted [[Location
 
 If the random [[Location]] is occupied by an enemy, that enemy takes 200 Lightning [[Damage]].
 
-Creates a very bright [[Light Source]] that lasts 1 [Segment](Segments) at the targeted [[Location]].
+Creates a Very Bright [Light Source](Light Sources) that lasts an Extremely Short [[Duration]] at the targeted [[Location]].
 
 ## Benefits of Specialization ##
 

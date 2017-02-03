@@ -81,7 +81,7 @@ Once you have reclaimed all of Nyx’s lost strength and released her people fro
     * [[Thralls]]
     * [[Zealots]]
     * [[Champions]]
-    * [[Enchantments]]
+    * [[Corruptions]]
         * [[Identification]]
 * [[Environment]]
     * [[Location]]

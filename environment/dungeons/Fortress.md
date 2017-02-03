@@ -1,1 +1,1 @@
-A Fortress is a type of [[Dungeon]] that is well maintained and in good repair. In a Fortress most rooms will have locked [Doors](Door), and farily well coordinted groups of enemies.
+A Fortress is a type of [[Dungeon]] that is well maintained and in good repair. In a Fortress most rooms will have locked [Doors](Door), and fairly well coordinated groups of enemies.

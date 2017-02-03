@@ -11,6 +11,6 @@ Whenever any kind of trap is activated it generates 100 [[Sound]] at the [[Locat
 * [[Teleportation Trap]]
 * [[Deafening Trap]]
 * [[Blinding Trap]]
-* [[Disruptin Trap]]
+* [[Disrupting Trap]]
 * [[Freezing Trap]]
 * [[Petrifying Trap]]

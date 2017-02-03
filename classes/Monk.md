@@ -1,4 +1,4 @@
-Monks focus almost entirely on honing thier body into a formidable weapon, and augmenting that strength with powerful [[Elixirs]].
+Monks focus almost entirely on honing their body into a formidable weapon, and augmenting that strength with powerful [[Elixirs]].
 
 Level | Perks
 :-- | :--

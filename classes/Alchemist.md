@@ -1,4 +1,4 @@
-Alchemists are the most versatile [[Potion]] user, with a large repitoire of both [[Bombs]] and [[Elixirs]]. Alchemists use [[Spears]] to finish of their opponents.
+Alchemists are the most versatile [[Potion]] user, with a large repertoire of both [[Bombs]] and [[Elixirs]]. Alchemists use [[Spears]] to finish of their opponents.
 
 Level | Perks
 :-- | :--

@@ -1,4 +1,4 @@
-Disrupted character's lose thier ability to use [[Sense Magic]].
+Disrupted character's lose their ability to use [[Sense Magic]].
 
 ## Effect ##
 

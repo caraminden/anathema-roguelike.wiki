@@ -10,7 +10,7 @@ Action Type | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation | [[End
 
 Gain Panther form
 
-Being in Panther form grants [[Panther Claws]] as a [Natural Weapon](Natural Weapons), [[Pounce]], and replaces the following [[Statisticts]]
+Being in Panther form grants [[Panther Claws]] as a [Natural Weapon](Natural Weapons), [[Pounce]], and replaces the following [[Statistics]]
 
 [[Agility]] | [[Strength]] | [[Constitution]] | [[Concealment]] | [[Attenuation]]
 :-- | :-- | :-- | :-- | :--

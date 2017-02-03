@@ -14,3 +14,5 @@ Status Effects are negative [[Effects]] that can be applied to a character's ene
 * [[Deafened]]
 * [[Silenced]]
 * [[Petrified]]
+* [[Suppression]]
+* [[Vulnerability]]

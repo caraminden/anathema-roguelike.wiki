@@ -1,1 +1,1 @@
-Damping is a value from 0 to 1 that represents how well [[Sound]] can propogate through a [[Location]].
+Damping is a value from 0 to 1 that represents how well [[Sound]] can propagate through a [[Location]].

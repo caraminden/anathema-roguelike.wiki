@@ -8,7 +8,7 @@ Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Genera
 
 ## Effect ##
 
-Deals [[Weapon Damage]]
+Deals [[Weapon Damage]] to the target based on the [[Weapon Damage]] of the [Crossbow](Crossbows) in the [[Secondary Weapon]] slot.
 
 ## Benefits of Specialization ##
 

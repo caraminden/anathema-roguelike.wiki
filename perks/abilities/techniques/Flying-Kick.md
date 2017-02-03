@@ -4,7 +4,7 @@ A flying kick towards an enemy
 
 Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation | [[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :-- | :--
-[Physical Action](Physical Actions), [Targeted Action](Targeted Actions) | Short | [[Line of Sight]], [[Line of Effect]], and Target: [[Enemy]] | Standard | 150 [[Motion]] and 50 [[Sound]] | 100
+[Physical Action](Physical Actions), [Weapon Attack](Weapon Attacks) | Short | [[Line of Sight]], [[Line of Effect]], and Target: [[Enemy]] | Standard | 150 [[Motion]] and 50 [[Sound]] | 100
 
 ## Effect ##
 

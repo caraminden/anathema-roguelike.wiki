@@ -1,4 +1,4 @@
-Sometimes [[Weapons]] or [[Armor]] are particularly poorly made, these Shoddy [[Items]] have a penalty to one of thier properties.
+Sometimes [[Weapons]] or [[Armor]] are particularly poorly made, these Shoddy [[Items]] have a penalty to one of their properties.
 
 ## Shoddy [[Weapons]] ##
 * Dull [[Weapons]] have penalties to [[Bonus Weapon Damage]]

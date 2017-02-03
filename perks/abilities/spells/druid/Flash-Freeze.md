@@ -4,7 +4,7 @@ A spell that can [Freeze](Frozen) its target.
 
 Action Type | [[Conditions]] | [[Range]] | [[Action Speed]] | [[Duration]] | [[Stimuli]] Generation | [[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :-- | :--
-[Magic Action](Magic Actions), [Debuff Action](Debuff Actions) | [[Line of Sight]] | Long | Standard | Medium | 50 [[Sound]], 25 [[Motion]], and 90 [[Arcane Resonance]] | 10
+[Magic Action](Magic Actions), [Spell Attack](Spell Attacks), and [Debuff Action](Debuff Actions) | [[Line of Sight]] | Long | Standard | Medium | 50 [[Sound]], 25 [[Motion]], and 90 [[Arcane Resonance]] | 10
 
 ## Effect ##
 

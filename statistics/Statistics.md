@@ -15,7 +15,7 @@ Armor Statistics
     * [[Concealment]]
     * [[Attenuation]]
     * [[Veil]]
-* Senses
+* [[Senses]]
     * [[Vision]]
     * [[Hearing]]
     * [[Sense Magic]]

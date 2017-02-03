@@ -12,4 +12,4 @@ Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Genera
 ## Effect ##
 
 Increases [[Bonus Weapon Damage]] by 50 + 10 per [[Blunt Weapon Mastery]]
-Attacks the targeted enemy, dealing [[Weapon Damage]]
+Deal [[Weapon Damage]] to the target

@@ -4,7 +4,7 @@ Each [Potion](Potions) a character learns also grants them the ability to Brew t
 
 Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation |[[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :-- | :-- | :--
-[Interruptible Action](Interruptible Actions) | None | None | [[Potion]] dependant | 50 [[Motion]] | 0
+[Interruptible Action](Interruptible Actions) | None | None | [[Potion]] dependent | 50 [[Motion]] | 0
 
 ## Effect ##
 

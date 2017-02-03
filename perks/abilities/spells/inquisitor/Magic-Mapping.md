@@ -1,4 +1,4 @@
-Gain knowlege of the [[Terrain]] of a large area.
+Gain knowledge of the [[Terrain]] of a large area.
 
 ## Action Properties ##
 

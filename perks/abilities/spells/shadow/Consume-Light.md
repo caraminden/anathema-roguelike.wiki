@@ -4,11 +4,11 @@ Completely destroys a light source.
 
 Action Type | [[Conditions]] | [[Range]] | [[Action Speed]] | [[Stimuli]] Generation | [[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :--
-[Magic Action](Magic Actions), [Targeted Action](Targeted Actions), [Debuff Action](Debuff Actions) | [[Line of Sight]], and Target: [[Enemy]] | Medium | Standard | 50 [[Sound]], 25 [[Motion]] | 10
+[Magic Action](Magic Actions), [Spell Attack](Spell Attacks), [Debuff Action](Debuff Actions) | [[Line of Sight]], and Target: [[Enemy]] | Medium | Standard | 50 [[Sound]], 25 [[Motion]] | 10
 
 ## Effect ##
 
-Any [[Light Sources]] at the targeted [[Location]] are reduced to 0 [[Light]]
+Any [[Light Sources]] at the targeted [[Location]] are reduced to 0 [[Brightness]]
 
 Generates [[Arcane Resonance]] proportional to the strength of the [[Light Sources]] destroyed
 

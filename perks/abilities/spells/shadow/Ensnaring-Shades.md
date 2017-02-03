@@ -4,7 +4,7 @@ Will the shadows in an area to coalesce and grasp at enemies, slowing their move
 
 Action Type | [[Conditions]] | [[Range]] | [[Action Speed]] | [[Duration]] | [[Stimuli]] Generation | [[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :-- | :--
-[Magic Action](Magic Actions), [Debuff Action](Debuff Actions) | [[Line of Sight]] | Medium | Standard | Medium | 50 [[Sound]], 25 [[Motion]], and 80 [[Arcane Resonance]] | 10
+[Magic Action](Magic Actions), [Spell Attack](Spell Attacks), [Debuff Action](Debuff Actions) | [[Line of Sight]] | Medium | Standard | Medium | 50 [[Sound]], 25 [[Motion]], and 80 [[Arcane Resonance]] | 10
 
 ## Effect ##
 

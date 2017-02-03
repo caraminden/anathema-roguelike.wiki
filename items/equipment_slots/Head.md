@@ -1,1 +1,1 @@
-The Head slot is the [Equipment Slot](Equipment Slots) where [[Helms]] are equiped.
+The Head slot is the [Equipment Slot](Equipment Slots) where [[Helms]] are equipped.

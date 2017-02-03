@@ -1,1 +1,1 @@
-The Player is the character controlled by someone playing Anathema, most rules work identically for Players and non-Players, but occassionally the distinction is important.
+The Player is the character controlled by someone playing Anathema, most rules work identically for Players and non-Players, but occasionally the distinction is important.

@@ -1,4 +1,4 @@
-Sometimes [[Weapons]] or [[Armor]] are particularly well made, these Mastercrafted [[Items]] have a penalty to one of thier properties.
+Sometimes [[Weapons]] or [[Armor]] are particularly well made, these Mastercrafted [[Items]] have a penalty to one of their properties.
 
 ## Mastercrafted [[Weapons]] ##
 * Sharp [[Weapons]] have bonuses to [[Bonus Weapon Damage]]

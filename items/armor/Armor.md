@@ -15,7 +15,3 @@ Unfortunately due to the supernatural power of the enemies you will face in your
 
 A Cloth Helm of Stealth is a Helm made from [[Cloth]] that has been [[Mastercrafted]] to increase its [[Concealment]]
 Cold Iron Pants of Cacophony are Pants made from [Cold Iron](Cold Iron Armors), but they are [[Shoddy]] in a way that exacerbates the [[Attenuation]] penalty of [[Cold Iron]] Armors
-
-## Magic Armor ##
-
-It is much harder to imbue a piece of Armor with additional magical properties than [[Amulets]] which are always magical, but on some rare occassions it is possible to find pieces of Armor that have additional properties like those found on [[Amulets]]. These properties do not come without a cost, just like [[Amulets]] each magic property will also generate some [[Arcane Resonance]] while the Armor is worn.

@@ -1,1 +1,1 @@
-The Feet slot is the [Equipment Slot](Equipment Slots) where [[Boots]] are equiped.
+The Feet slot is the [Equipment Slot](Equipment Slots) where [[Boots]] are equipped.

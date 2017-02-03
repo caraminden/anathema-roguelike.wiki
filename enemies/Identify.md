@@ -1,1 +1,0 @@
-Upon killing a [Zealot](Zealots) or [Champion](Champions), Perception increases the chance the [[Player]] will notice the unique resonance of that enemy's [[Enchantments]] and therefore recognize them when [Sensing](Magic Sense) future enemies.

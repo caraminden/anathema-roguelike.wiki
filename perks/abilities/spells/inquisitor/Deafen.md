@@ -4,7 +4,7 @@ A spell that can [Deafen](Deafened) enemies.
 
 Action Type | [[Conditions]] | [[Range]] | [[Action Speed]] | [[Duration]] | [[Stimuli]] Generation | [[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :-- | :--
-[Magic Action](Magic Actions), [Debuff Action](Debuff Actions) | [[Line of Sight]], and Target: [[Enemy]] | Long | Standard | Medium | 50 [[Sound]], 25 [[Motion]], and 75 [[Arcane Resonance]] | 10
+[Magic Action](Magic Actions), [Spell Attack](Spell Attacks), [Debuff Action](Debuff Actions) | [[Line of Sight]], and Target: [[Enemy]] | Long | Standard | Medium | 50 [[Sound]], 25 [[Motion]], and 75 [[Arcane Resonance]] | 10
 
 ## Effect ##
 

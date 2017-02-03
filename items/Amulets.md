@@ -2,19 +2,4 @@ Unlike most games, there are no arbitrary limits to how many Amulets a character
 
 ## Magical Properties ##
 
-Amulets all come with one or more magical properties, each magical property an amulet has will cause it to generate an amount of [[Arcane Resonance]] while worn. The amount of [[Arcane Resonance]] depends on the type and value of the property. Amulets can be found with any of the following bonuses.
-
-* Increases or Reductions to certain [Statistic](Statistics)
-* Grant [[Abilities]] or [[Skills]]
-* Increases or Reductions to specific [[Masteries]]
-* Increases or Reductions to specific [[Ability Specializations]]
-* [[Immunity]] or [[Vulnerability]] to a [[Damage Type]] or [[Status Effect]]
-
-## Example ##
-
-Amulet:
-* +3 [[Vision]], +25 [[Arcane Resonance]]
-* -2 [[Spellf Mastery]], +15 [[Arcane Resonance]]
-* Grants [[Swiftness]], +40 [[Arcane Resonance]]
-
-This is a fairly powerful Amulet, but certainly not for everyone, +3 [[Vision]] is generally useful, but -2 [[Spell Mastery]] would be very bad for a character that focuses on casting [[Spells]]. Getting [[Swiftness]] from an item is extremely powerful, but only useful if the character does not already have that skill. This Amulet also generates 80 [[Arcane Resonance]] for as long as it is worn which may or may not be worth the various benefits this Amulet provides.
+Amulets are always [Enchanted](Enchantments) with [[Armor Enchantments]], but they are much better than [[Armor]] at containing the [[Arcane Resonance]] of those [Enchantments](Armor Enchantments). Any [Enchantment](Armor Enchantments) on an Amulet generates only 25% of the [[Arcane Resonance]] it would on a piece of [[Armor]].

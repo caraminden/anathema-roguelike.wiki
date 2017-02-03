@@ -9,13 +9,13 @@ Perceived [[Sound]] | [[Awareness]]
 50-75 | Can locate the origin of the [[Sound]] within [[Circle]]:2
 100+ | Can determine the exact [[Location]] the [[Sound]] originated from
 
-If a character percieves a [[Sound]], but cannot determine anything about its [[Location]], it may decide to [[Wait]] and attempt to listen more closely incase the [[Sound]] occurs again.
+If a character perceives a [[Sound]], but cannot determine anything about its [[Location]], it may decide to [[Wait]] and attempt to listen more closely in case the [[Sound]] occurs again.
 
-If a character percieves a [[Sound]] that originates from an enemy they are [Aware](Awareness) of via their [[Vision]], they can easily determine the source of that [[Sound]].
+If a character perceives a [[Sound]] that originates from an enemy they are [Aware](Awareness) of via their [[Vision]], they can easily determine the source of that [[Sound]].
 
 ## Properties of Hearing ##
 
 * The distance a character can hear a [[Sound]] from is based on the amount of [[Sound]] generated, and the obstructions between the source and the listener, but is increased by 1 per point of Hearing
 * Hearing works in all directions, but is hindered by obstructions
 * While Hearing has the potential to [Detect](Detection) [[Stimuli]] from much farther away than [[Vision]] or [[Sense Magic]], it is only able to determine an approximate [[Location]] of the [[Sound]]
-* The louder a [[Sound]] is compared to the minumum value required for a character to percieve it, the more likely that character is to accurately determine the exact [[Location]] of the sound
+* The louder a [[Sound]] is compared to the minimum value required for a character to perceive it, the more likely that character is to accurately determine the exact [[Location]] of the sound

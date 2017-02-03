@@ -1,4 +1,4 @@
-Bows are mostly used by [Rangers](Ranger), They are the only [[Ranged Weapons]] that can be used effectivly as a primary [[Weapon]].
+Bows are mostly used by [Rangers](Ranger), They are the only [[Ranged Weapons]] that can be used effectively as a primary [[Weapon]].
 
 A character's ability to use Bows is improved by their [[Bow Mastery]].
 
