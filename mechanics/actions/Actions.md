@@ -13,7 +13,7 @@ Each Action has several properties that describe what they do and how their Effe
     * How much [[Motion]], [[Sound]], and/or [[Arcane Resonance]] is generated when using the Action
 * Cost
     * What price the character must pay to use the Action, this is most often an [[Endurance]] cost, but may sometimes be more complicated, or nothing.
-* Effect
+* [Effect](Effects)
     * What the Action actually does.
 
 ## Types of Actions ##
