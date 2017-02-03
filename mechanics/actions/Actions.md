@@ -11,8 +11,8 @@ Each Action has several properties that describe what they do and how their Effe
     * Represents how much time performing that Action will consume by default, this is relevant to the [[Turn System]].
 * [[Stimuli]] Generation
     * How much [[Motion]], [[Sound]], and/or [[Arcane Resonance]] is generated when using the Action
-* [[Cost]]
-    * What price the character must pay to use the [[Action]], this is most often an [[Endurance]] cost, but may sometimes be more complicated, or nothing.
+* Cost
+    * What price the character must pay to use the Action, this is most often an [[Endurance]] cost, but may sometimes be more complicated, or nothing.
 * Effect
     * What the Action actually does.
 
