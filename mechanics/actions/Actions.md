@@ -20,7 +20,7 @@ Each Action has several properties that describe what they do and how their Effe
 
 * [[Basic Actions]]
 * [[Physical Actions]]
-* [[Magical Actions]]
+* [[Magic Actions]]
 * [[Attacks]]
 * [[Targeted Actions]]
 * [[Buff Actions]]
