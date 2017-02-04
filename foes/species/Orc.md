@@ -1,3 +1,7 @@
-## Species Traits ##
+## [[Traits]] ##
 
-[[Supernatural]]: [[Strength]]
+* [[Supernatural]]: [[Strength]]
+* [[Extraordinary]]: [[Hearing]]
+
+## Restricted [[Roles]] and [[Corruptions]] ##
+None
