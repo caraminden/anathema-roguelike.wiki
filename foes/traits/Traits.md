@@ -2,4 +2,6 @@ Traits are various special properties that a [Foe](Foes) can have. Some Traits a
 
 Additional Traits are granted to [[Zealots]] and [[Champions]] via [[Corruptions]] granted to them from [[Sol]], these Traits must be [[Identified]] by the [[Player]] before they can be accurately detected and distinguished from others via [[Sense Magic]].
 
+Some Traits are mutually exclusive with other Traits or [[Roles]], once a character is granted one, they cannot be granted the mutually exclusive Traits or [[Roles]].
+
 ## Types of Traits ##

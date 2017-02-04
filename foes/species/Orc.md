@@ -1,7 +1,10 @@
+Orcs are represented by the letter "o"
+
 ## [[Traits]] ##
 
 * [[Supernatural]]: [[Strength]]
 * [[Extraordinary]]: [[Hearing]]
+* [[Deficient]]: [[Intelligence]]
 
-## Restricted [[Roles]] and [[Corruptions]] ##
+## Restrictions ##
 None

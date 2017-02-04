@@ -1,0 +1,1 @@
+Undead [[Foes]] are found mostly in [[Dungeons]] and rarely in [[Caves]].

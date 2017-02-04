@@ -1,0 +1,1 @@
+Natural [[Foes]] are found only in [[Wilderness]].

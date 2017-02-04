@@ -8,3 +8,4 @@ Zealots are represented by a lowercase letter, this letter will always be colore
 [[Vulnerable]]: Shadow
 One random [[Imbued Traits]]
 +100 [[Arcane Resonance]]
+Act as a Standard [[Light Source]]

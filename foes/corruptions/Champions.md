@@ -8,3 +8,4 @@ Champions are represented by uppercase letters and are always colored yellow.n
 [[Vulnerable]]: Shadow
 Up to 5 [[Imbued Traits]]
 +200 [[Arcane Resonance]]
+Act as a Bright [[Light Source]]
