@@ -1,0 +1,1 @@
+[[Foes]] with the Empowered [Trait](Traits) are granted a permanent [[Buff]].

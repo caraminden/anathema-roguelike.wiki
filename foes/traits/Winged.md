@@ -1,0 +1,1 @@
+[[Foes]] with the Winged [Trait](Traits) have [[Flying]].
