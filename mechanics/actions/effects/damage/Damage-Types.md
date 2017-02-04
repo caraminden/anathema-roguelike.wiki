@@ -8,5 +8,6 @@ Most of the time Damage Type doesn't matter, it works just like any other type o
 * Cold
 * Fire
 * Lightning
+* Poison
 * Shadow
 * Light

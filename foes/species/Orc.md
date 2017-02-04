@@ -1,0 +1,3 @@
+## Species Traits ##
+
+[[Supernatural]]: [[Strength]]

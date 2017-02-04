@@ -1,1 +1,0 @@
-When a character is Burning they take 2 [[Damage]] every [[Segment]].
