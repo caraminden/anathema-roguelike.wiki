@@ -2,9 +2,9 @@ Action Speed represents how long it takes for a character to perform an [[Action
 
 Action Speed | Time to perform [[Action]]
 :-- | :-- 
-Very Quick | 1/4 [[Segment]]
-Quick | 1/2 [[Segment]]
-Standard | 1 [[Segment]]
+Very Quick | 1/4 [Segment](Segments)
+Quick | 1/2 [Segment](Segments)
+Standard | 1 [Segment](Segments)
 Slow | 1 1/2 [[Segments]]
 Very Slow | 2 [[Segments]]
 Extremely Slow | 4 [[Segments]
