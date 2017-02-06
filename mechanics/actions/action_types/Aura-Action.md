@@ -1,4 +1,0 @@
-An Aura Action is a type of [Buff Action](Buff Actions) that applies its [Effect](Effects) to everything inside its [[Area of Effect]] every [[Segment]] for its [[Duration]].
-
-## Additional Properties of Aura Actions ##
-* [[Area of Effect]]
