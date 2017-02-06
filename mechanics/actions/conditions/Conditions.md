@@ -1,4 +1,4 @@
-Conditions must be fulfilled in order for an [[Action]] to be usable.
+Conditions must be fulfilled in order for an [Action](Actions) to be usable.
 
 ## List of Common Conditions ##
 

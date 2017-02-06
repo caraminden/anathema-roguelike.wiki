@@ -8,7 +8,7 @@ Action Type | [[Conditions]] | [[Stimuli]] Generation |[[Endurance]] Cost
 
 ## [[Trigger]] ##
 
-[Triggers](Trigger) when making a [[Walk]] or [[Run]] [[Action]].
+[Triggers](Trigger) when making a [[Walk]] or [[Run]] [Action](Actions).
 
 ## Effect ##
 

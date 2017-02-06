@@ -1,6 +1,6 @@
-Action Speed represents how long it takes for a character to perform an [[Action]]. Action Speed can be modified, often by [[Buffs]] or [[Status Effects]], but by default most [[Actions]] will have one of the following speeds:
+Action Speed represents how long it takes for a character to perform an [Action](Actions). Action Speed can be modified, often by [[Buffs]] or [[Status Effects]], but by default most [[Actions]] will have one of the following speeds:
 
-Action Speed | Time to perform [[Action]]
+Action Speed | Time to perform [Action](Actions)
 :-- | :-- 
 Very Quick | 1/4 [Segment](Segments)
 Quick | 1/2 [Segment](Segments)

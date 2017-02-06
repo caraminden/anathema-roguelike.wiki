@@ -1,4 +1,4 @@
-Every [[Action]] has one or more Action Type that describe its general usage and/or properties.
+Every [Action](Actions) has one or more Action Type that describe its general usage and/or properties.
 
 ## List of Action Types ##
 

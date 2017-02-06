@@ -1,4 +1,4 @@
-When a character performs an [[Action]], that [[Actions]] Effect is what happens.
+When a character performs an [Action](Actions), that [[Actions]] Effect is what happens.
 
 **Example:**
 
