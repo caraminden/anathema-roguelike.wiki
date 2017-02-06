@@ -4,7 +4,7 @@ A spell that directly causes a large amount of [[Arcane Resonance]] on a targete
 
 Action Type | [[Conditions]] | [[Range]] | [[Action Speed]] | [[Stimuli]] Generation | [[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :--
-[Magic Action](Magic Actions), [Targeted Action](Targeted Actions) | [[Line of Sight]], and Target: [[Enemy]] | Medium | Standard | 50 [[Sound]], 25 [[Motion]], and 70 [[Arcane Resonance]] | 10
+[Magic Action](Magic Actions), [Targeted Action](Targeted Actions) | [[Line of Sight]], and [Target](Target Condition): Enemy | Medium | Standard | 50 [[Sound]], 25 [[Motion]], and 70 [[Arcane Resonance]] | 10
 
 ## Effect ##
 

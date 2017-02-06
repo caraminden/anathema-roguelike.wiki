@@ -4,7 +4,7 @@ A spell that makes an enemy hallucinate shadows darting out of the corner of the
 
 Action Type | [[Conditions]] | [[Range]] | [[Action Speed]] | [[Duration]] | [[Stimuli]] Generation | [[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :-- | :--
-[Magic Action](Magic Actions), [Spell Attack](Spell Attacks), [Debuff Action](Debuff Actions) | [[Line of Sight]], and Target: [[Enemy]] | Medium | Standard | Long | 50 [[Sound]], 25 [[Motion]], and 70 [[Arcane Resonance]] | 10
+[Magic Action](Magic Actions), [Spell Attack](Spell Attacks), [Debuff Action](Debuff Actions) | [[Line of Sight]], and [Target](Target Condition): Enemy | Medium | Standard | Long | 50 [[Sound]], 25 [[Motion]], and 70 [[Arcane Resonance]] | 10
 
 ## Effect ##
 
