@@ -1,0 +1,1 @@
+Marksmen gain +10 [[Agility]] and wield [[Crossbows]].

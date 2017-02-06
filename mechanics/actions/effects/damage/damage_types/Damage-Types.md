@@ -4,10 +4,13 @@ Most of the time Damage Type doesn't matter, it works just like any other type o
 
 ## List of Damage Types ##
 
-* Physical Damage
-* Cold
-* Fire
-* Lightning
-* Poison
-* Shadow
-* Light
+* [[Mundane Damage]]
+    * Physical
+    * Caustic
+* [[Elemental Damage]]
+    * Cold
+    * Fire
+    * Lightning
+* [[Divine Damage]]
+    * Shadow
+    * Light

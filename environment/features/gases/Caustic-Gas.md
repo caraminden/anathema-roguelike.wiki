@@ -1,4 +1,4 @@
-Caustic Gas is a [[Gas]] deals 5 Poison [[Damage]] every [Segment](Segments) 
+Caustic Gas is a [[Gas]] deals 5 Caustic [[Damage]] every [Segment](Segments) 
 
 ## Gas Properties ##
 

@@ -1,0 +1,1 @@
+Brawlers gain +10 [[Constitution]] and wield their [Species'](Species) [[Natural Weapon]].

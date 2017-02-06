@@ -1,4 +1,4 @@
-[[Foes]] with the Extraordinary [Trait](Traits) have a 50% bonus to a specified [Sense](Senses).
+[[Foes]] with the Extraordinary [Trait](Traits) have a +10 bonus to a specified [Sense](Senses).
 
 ## Restrictions ##
 

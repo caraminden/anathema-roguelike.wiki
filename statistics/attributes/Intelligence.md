@@ -15,6 +15,4 @@ The [[Duration]] of [[Status Effects]] caused by [[Magical Actions]] is reduced 
 ## Skills Improved By Intelligence ##
 
 * [[Discipline]]
-* [[Elemental Focus]]
-* [[Empowered Fists]]
 * [[Analysis]]

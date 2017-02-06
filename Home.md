@@ -30,7 +30,7 @@ Once you have reclaimed all of [Nyx’s](Nyx) lost strength and released her peo
             * [[Health]]
             * [[Endurance]]
                 * [[Fatigued]]
-        * Armor Statistics
+        * [[Defenses]]
             * [[Concealment]]
             * [[Attenuation]]
             * [[Veil]]

@@ -4,8 +4,8 @@ Zealots are represented by a lowercase letter, this letter will always be colore
 
 ## Traits of a Zealot ##
 
+[[Radiant]]
 [[Resistant]]: Light
 [[Vulnerable]]: Shadow
 One random [[Imbued Traits]]
 +100 [[Arcane Resonance]]
-Act as a Standard [[Light Source]]

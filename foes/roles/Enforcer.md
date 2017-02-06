@@ -1,0 +1,1 @@
+Enforcers gain +10 [[Strength]] and wield [[Blunt Weapons]].

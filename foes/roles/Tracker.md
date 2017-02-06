@@ -1,0 +1,1 @@
+Trackers gain +10 [[Perception]] and wield [[Bows]].

@@ -4,8 +4,8 @@ Champions are represented by uppercase letters and are always colored yellow.n
 
 ## Traits of a Champion ##
 
+[[Radiant]]
 [[Immune]]: Light
 [[Vulnerable]]: Shadow
 Up to 5 [[Imbued Traits]]
-+200 [[Arcane Resonance]]
-Act as a Bright [[Light Source]]
++75 [[Arcane Resonance]] per [[Imbued Trait]]

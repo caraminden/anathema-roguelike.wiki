@@ -4,13 +4,13 @@ An [[Elixir]] that causes a character's body to erupt into bright blue magical f
 
 [[Weight]] | [[Brew]] [[Action Speed]] | [[Duration]] | [[Arcane Resonance]]
 :-- | :-- | :-- | :--
-10 | 20 [[Segments]] | Long | 75
+10 | 20 [[Segments]] | Long | 50
 
 ## Effect ##
 
 Become a Bright blue [Light Source](Light Sources).
 
-+20 Fire [[Damage]] to [[Unarmed]] [[Weapon Damage]]
+[[Unarmed]] gains the [[Effects]] of [[Fire Enchanted]]
 
 ## Benefits of Specialization ##
 

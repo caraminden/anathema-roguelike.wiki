@@ -1,4 +1,4 @@
-[[Foes]] with the Elemental [Trait](Traits) convert their [[Weapon Damage]] to a specific element, and gain 25% [[Damage Resistance]] to that element. Each element also gains a special property
+[[Foes]] with the Elemental [Trait](Traits) convert their [[Weapon Damage]] to a specific [Element](Elemental Damage), and gain 25% [[Damage Resistance]] to that [Element](Elemental Damage). Each [Element](Elemental Damage) also gains a special property
 
 Element | Effect
 :-- | :--
@@ -10,9 +10,9 @@ Lightning  | 10% chance on [Weapon Attack](Weapon Attacks) to [Incapacitate](Inc
 
 Trait | Mututally Exclusive With
 :-- | :--
-Elemental: Fire | [[Elementalist]]: Cold
-Elemental: Fire | [[Elementalist]]: Lightning
-Elemental: Cold | [[Elementalist]]: Fire
-Elemental: Cold | [[Elementalist]]: Lightning
-Elemental: Lightning | [[Elementalist]]: Cold
-Elemental: Lightning | [[Elementalist]]: Fire 
+Elemental: Fire |  Cold [[Elementalist]]
+Elemental: Fire |  Lightning [[Elementalist]]
+Elemental: Cold |  Fire [[Elementalist]]
+Elemental: Cold |  Lightning [[Elementalist]]
+Elemental: Lightning |  Cold [[Elementalist]]
+Elemental: Lightning |  Fire [[Elementalist]]
