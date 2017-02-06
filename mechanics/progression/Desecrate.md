@@ -1,0 +1,3 @@
+A [[Temple]] is considered Desecrated if all of the [Altars](Altar) in that [[Temple]] have been disrupted.
+
+Once a [[Temple]] has been Desecrated [[Nyx]] grants an amount of [[Favor]] to the [[Player]] depending on the [Player's](Player) performance in the [[Environment]] in which the [[Temple]] was located, [[Nyx]] then allows the [[Player]] to spend their [[Favor]] on various [[Blessings]], and finally [[Nyx]] uses the power restored to her by the removal of the stain upon [[Umbra]] to grant the [[Player]] a [[Level]].

@@ -1,0 +1,3 @@
+An Altar is a religious structure found in [Temples](Temple) that is used to channel the magic of [[Sol]] both to power the [[Sunstone]], and to [Corrupt](Corruptions) loyal worshippers of [[Nyx]] enslaving them as [[Thralls]]. Every Altar in a [[Temple]] must be disrupted in order to [[Desecrate]] the [[Temple]] and stop the spread of the light.
+
+Simply using a [[Basic Attack]] against an Altar should disrupt the carefully calibrated magics amplifying [Sol's](Sol) power.

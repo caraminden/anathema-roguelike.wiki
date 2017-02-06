@@ -1,0 +1,1 @@
+Each [[Environment]] the [[Player]] is sent to by [[Nyx]] contains one Temple to [[Sol]], the [Player's](Player) goal is to [[Desecrate]] the Temple.

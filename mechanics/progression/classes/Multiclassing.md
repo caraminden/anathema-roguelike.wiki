@@ -1,0 +1,3 @@
+Unlike in some games, when the [[Player]] picks a [Class](Classes) at [[Character Creation]], they are not locked into that decision for all subsequent [[Levels]]. If a [[Player]] is granted the [[Versatility]] [[Blessing]], they are allowed to add an additional [Class](Classes) to the list of [[Classes]] they may invest thier [[Levels]] into.
+
+While there are no hard limits on how many [[Classes]] the [[Player]] many learn, it usually makes sense to try to focus on one or two additional [[Classes]] that complement the initial [Class](Classes).

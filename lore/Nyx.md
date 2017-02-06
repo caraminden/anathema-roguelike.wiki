@@ -1,0 +1,1 @@
+Nyx is the Goddess of Night, the one true diety to all who live in [[Umbra]].

@@ -1,0 +1,1 @@
+Umbra, the plane of shadow exists in a perpetual state of night, and that is just the way those who live there prefer it.

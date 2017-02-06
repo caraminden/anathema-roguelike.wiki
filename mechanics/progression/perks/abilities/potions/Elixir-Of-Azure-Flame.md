@@ -16,6 +16,6 @@ Become a Bright blue [Light Source](Light Sources).
 
 [[Specialization]] Level | Benefit
 :-- | :--
-1 | -15 [[Arcane Resonance]]
-2 | +10 Fire [[Damage]] to [[Unarmed]] [[Weapon Damage]]
-3 | +15 Fire [[Damage]] to [[Unarmed]] [[Weapon Damage]]
+1 | +10% [[Potency]]
+2 | +15% [[Potency]]
+3 | +20% [[Potency]]
