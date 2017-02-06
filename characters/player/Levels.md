@@ -1,4 +1,4 @@
-When a [[Player]] gains a level by [Desecrating](Desecrate) a [[Temple]] they may choose to gain that level in any of their [[Classes]], characters also gain the listed leveling bonuses in addition to any [[Perks]] they gain from their chosen [Class](Classes) for that level.
+When a [[Player]] gains a level by [Desecrating](Desecrate) a [[Temple]] they may choose to gain that level in any of their [[Classes]], and gain the listed leveling bonuses in addition to any [[Perks]] they gain from their chosen [Class](Classes) for that level.
 
 Level | Leveling Bonus
 :-- | :--
