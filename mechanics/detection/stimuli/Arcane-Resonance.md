@@ -8,7 +8,7 @@ If the [Player's](Player) Arcane Resonance gets too high, it may attract the att
 
 ## Detecting Arcane Resonance ##
 
-A character is usually tries to keep its Arcane Resonance below the value of its [[Veil]]. Once a character's Arcane Resonance has overcome its [[Veil]], the difference between the two values(Arcane Resonance - [[Veil]]) can be [[Detected]] by its enemies [[Sense Magic]].
+A character is usually tries to keep its Arcane Resonance below the value of its [[Veil]]. Once a character's Arcane Resonance has overcome its [[Veil]], the difference between the two values(Arcane Resonance - [[Veil]]) can be [Detected](Detection) by its enemies [[Sense Magic]].
 
 ### Examples ###
 
