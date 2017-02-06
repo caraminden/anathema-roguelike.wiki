@@ -1,4 +1,4 @@
-Armor Enchantments are found on [Armor](Armors) and [[Amulets]], these [[Enchantments]] grant the wearer increased [[Statistics]], [[Perks]], or other [[Buffs]].
+Armor Enchantments are found on [Armor](Armors) and [[Amulets]], these [[Enchantments]] usually grant the wearer increased [[Statistics]], [[Perks]], or other [[Buffs]].
 
 ## Negative Enchantments ##
 
