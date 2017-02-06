@@ -7,5 +7,6 @@ Every [Action](Actions) has one or more Action Type that describe its general us
 * [[Targeted Actions]]
 * [[Movement Actions]]
 * [[Buff Actions]]
+* [[Debuff Actions]]
 * [[Wait Actions]]
-* [[Interuptible Actions]]
+* [[Interruptible Actions]]
