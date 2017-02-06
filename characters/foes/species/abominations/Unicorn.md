@@ -8,5 +8,5 @@ Unicorns are represented by the letter "U"
 
 ## Restricted [[Corruptions]] ##
 
-* [[Thrall]]
-* [[Zealot]]
+* [Thrall](Thralls)
+* [Zealot](Zealots)

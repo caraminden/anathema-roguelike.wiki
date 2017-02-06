@@ -8,5 +8,5 @@ Quasars are represented by the letter "Q"
 
 ## Restricted [[Corruptions]] ##
 
-* [[Thrall]]
-* [[Zealot]]
+* [Thrall](Thralls)
+* [Zealot](Zealots)

@@ -7,5 +7,5 @@ Titans are represented by the letter "T"
 
 ## Restricted [[Corruptions]] ##
 
-* [[Thrall]]
-* [[Zealot]]
+* [Thrall](Thralls)
+* [Zealot](Zealots)

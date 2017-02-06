@@ -7,5 +7,5 @@ Ifriti are represented by the letter "I"
 
 ## Restricted [[Corruptions]] ##
 
-* [[Thrall]]
-* [[Zealot]]
+* [Thrall](Thralls)
+* [Zealot](Zealots)

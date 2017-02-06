@@ -8,5 +8,5 @@ Angels are represented by the letter "A"
 
 ## Restricted [[Corruptions]] ##
 
-* [[Thrall]]
-* [[Zealot]]
+* [Thrall](Thralls)
+* [Zealot](Zealots)
