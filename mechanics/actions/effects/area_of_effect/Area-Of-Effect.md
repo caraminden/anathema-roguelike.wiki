@@ -2,7 +2,6 @@ Area of Effect represents the [Locations](Location) around a targeted [[Location
 
 ## List of Areas of Effect ##
 
-* [[Line]]
 * [[Square]]
 * [[Burst]]
 * [[Cone]]
