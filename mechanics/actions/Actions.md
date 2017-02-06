@@ -4,19 +4,19 @@ Each Action has several properties that describe what they do and how their Effe
 
 ## Properties of Actions ##
 
-### [Action Type](Action Types) ###
+### Action Type ###
 
-There are many types of Actions. The types of an Action describes how it can be used, what its Effects will be applied to, and what can modify that Action.
+There are many [[Action Types]]. The types of an Action describes how it can be used, what its [[Effects]] will be applied to, and what can modify that Action.
 
-### [[Conditions]] ###
+### Conditions ###
 
 [[Conditions]] must be met for the Action to be usable, for example, [[Line of Sight]]
 
-### [[Action Speed]] ###
+### Action Speed ###
 
-Represents how much time performing that Action will consume by default, this is relevant to the [[Turn System]].
+[[Action Speed]] Represents how much time performing that Action will consume by default, this is relevant to the [[Turn System]].
 
-### [[Stimuli]] Generation ###
+### Stimuli Generation ###
 
 How much [[Motion]], [[Sound]], and/or [[Arcane Resonance]] is generated when using the Action
 
@@ -24,6 +24,6 @@ How much [[Motion]], [[Sound]], and/or [[Arcane Resonance]] is generated when us
 
 What price the character must pay to use the Action, this is most often an [[Endurance]] cost, but may sometimes be more complicated, or nothing.
 
-### [Effect](Effects) ###
+### Effect ###
 
-What the Action actually does.
+[Effect](Effects) are what happen when an Action is taken.
