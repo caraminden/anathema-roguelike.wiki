@@ -21,4 +21,5 @@ Action Type | [[Conditions]] | [[Stimuli]] Generation |[[Endurance]] Cost
 ## Effect ##
 
 [Potion](Potions) dependent effect
+
 Poison is removed from the [Weapon](Weapons)
