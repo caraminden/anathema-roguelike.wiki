@@ -1,4 +1,4 @@
-Abilities are granted to a character by their [[Class]] levels
+Abilities are granted to a character by their [Class](Classes) levels
 
 There are 4 categories of abilities
 
