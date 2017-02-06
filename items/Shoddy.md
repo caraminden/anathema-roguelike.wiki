@@ -8,7 +8,7 @@ Sometimes [[Weapons]] or [Armor](Armors) are particularly poorly made, these Sho
 
 
 ## Shoddy Armor ##
-Conspicuous [[Armors]] have penalties to [[Concealment]]
-Burdensome [[Armors]] have penalties to [[Weight]]
-Cacophonous [[Armors]] have penalties to [[Attenuation]]
-Resonant [[Armors]] have penalties to [[Veil]]
+* Conspicuous [[Armors]] have penalties to [[Concealment]]
+* Burdensome [[Armors]] have penalties to [[Weight]]
+* Cacophonous [[Armors]] have penalties to [[Attenuation]]
+* Resonant [[Armors]] have penalties to [[Veil]]
