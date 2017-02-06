@@ -7,4 +7,4 @@ Quick | 1/2 [Segment](Segments)
 Standard | 1 [Segment](Segments)
 Slow | 1 1/2 [[Segments]]
 Very Slow | 2 [[Segments]]
-Extremely Slow | 4 [[Segments]
+Extremely Slow | 4 [[Segments]]
