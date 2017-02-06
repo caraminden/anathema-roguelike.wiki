@@ -4,7 +4,7 @@ Applies a [Poison](Poisons) to a [Weapon](Weapons) in either the [[Primary Weapo
 
 Action Type | [[Duration]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation | [[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :-- | :--
-[Physical Action](Physical Actions), [Debuff Action](Debuff Actions) | [Potion](Potions) dependent | None | Standard | 50 [[Motion]] | 20
+[Physical Action](Physical Actions), [Buff Action](Buff Actions) | Permanent | None | Standard | 50 [[Motion]] | 20
 
 Once the potion has been applied, the character gains the following [Triggered Action](Triggered Actions)
 
