@@ -8,4 +8,4 @@ Shadow Power represents a character's knowledge of [[Shadow]] magic, it is equal
 
 ## Effect ##
 
-The character's [[Encumbrance]] is multiplied by 1 - (Shadow Power * (2 - 4 * [[Light]]) / 100)
+The character's [[Encumbrance]] is multiplied by 1 - (Shadow Power * (1 - 2 * [[Light]]) / 50)
