@@ -13,8 +13,8 @@ There are 4 categories of abilities
      * [[Poisons]]
      * [[Bombs]]
 
-Abilities often have one or more costs associated with it, some will be [[Loud]], others will require [[Motion]] to perform, while others, like [[Spells]] and [[Elixirs]], will increase your characters [[Arcane Resonance]]. All Abilities will also take some amount of time to perform.
+Abilities often have one or more costs associated with it, some will be [Loud](Sound), others will require [[Motion]] to perform, while others, like [[Spells]] and [[Elixirs]], will increase a character's [[Arcane Resonance]]. All Abilities will also take some amount of [Time](Turn System) to perform.
 
 ## Specialization ##
 
-You can improve the power of [[Techniques]], [[Spells]], [[Potions]], and [[Shapeshifting]] via [[Ability Specialization]], each individual Ability's description will include the benefits of [[Specializing]] into that Ability. If a character learns an [Ability](Abilities) they already know, they instead receive an additional level of [Specialization](Ability Specialization) in that ability.
+[Players](Player) can improve the power of [[Techniques]], [[Spells]], [[Potions]], and [[Shapeshifting]] via [Ability Specialization](Ability Specializations), each individual Ability's description will include the benefits of [Specializing](Ability Specializations) into that Ability. If a character learns an Ability they already know, they instead receive an additional level of [Specialization](Ability Specialization) in that Ability.
