@@ -1,4 +1,4 @@
-Abilities are granted to a character by their [[Class]] levels
+Abilities are granted to a character by their [Class](Classes) levels
 
 There are 4 categories of abilities
 
@@ -17,4 +17,4 @@ Abilities often have one or more costs associated with it, some will be [[Loud]]
 
 ## Specialization ##
 
-You can improve the power of [[Techniques]], [[Spells]], [[Potions]], and [[Shapeshifting]] via [[Ability Specialization]], each individual Ability's description will include the benefits of [[Specializing]] into that Ability. If a character learns an [[Ability]] they already know, they instead receive an additional level of [Specialization](Ability Specialization) in that ability.
+You can improve the power of [[Techniques]], [[Spells]], [[Potions]], and [[Shapeshifting]] via [[Ability Specialization]], each individual Ability's description will include the benefits of [[Specializing]] into that Ability. If a character learns an [Ability](Abilities) they already know, they instead receive an additional level of [Specialization](Ability Specialization) in that ability.

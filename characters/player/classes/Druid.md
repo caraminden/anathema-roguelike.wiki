@@ -1,4 +1,4 @@
-Druids are strongly attuned with nature teaching them [[Spells]] that harness the awesome power of the natural world. Druids also learn the unique [[Ability]] to transform their bodies into various powerful animal forms via [[Shapeshifting]]. When not in a [[Shapeshifting]] form Druids fall back on [[Blunt Weapons]] to kill their foes.
+Druids are strongly attuned with nature teaching them [[Spells]] that harness the awesome power of the natural world. Druids also learn the unique [Ability](Abilities) to transform their bodies into various powerful animal forms via [[Shapeshifting]]. When not in a [[Shapeshifting]] form Druids fall back on [[Blunt Weapons]] to kill their foes.
 
 Level | Perks
 :-- | :--

@@ -1,4 +1,4 @@
-Spells are a type of [[Ability]], casting Spells will increase a characters [[Arcane Resonance]].
+Spells are a type of [Ability](Abilities), casting Spells will increase a characters [[Arcane Resonance]].
 
 ## Spell Lists ##
 Each spell in the game can be found on one of the following Spell Lists

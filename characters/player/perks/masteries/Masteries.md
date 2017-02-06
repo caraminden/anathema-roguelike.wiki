@@ -1,4 +1,4 @@
-When you gain a level in a [[Class]], one of the things you may gain is +1 to one of the following Masteries
+When you gain a level in a [Class](Classes), one of the things you may gain is +1 to one of the following Masteries
 
 * [[Spell Mastery]]
 * [[Brewing Mastery]]
