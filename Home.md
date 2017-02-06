@@ -14,17 +14,10 @@ After [[Character Creation]], [[Nyx]] teleports you to to a region of [[Umbra]] 
 
 ## Winning the Game ##
 
-After you [[Desecrate]] 25 of [Sol's](Sol) [Temple](Temples) [[Nyx]] will grant you the title Avatar of Shadow and trust you with the most critical task of the whole war. [[Nyx]] will gather all her followers to make a final stand against [Sol's](Sol) army of light. While you will have restored much of [Nyx's](Nyx) lost power at this point, there is still no hope in a frontal assault. This desperate attack is only a distraction, an attempt to buy you enough time to stop [[Sol]] forever. While the enemy is focused elsewhere, you must sneak into the final [[Temple]], find the [[Sunstone]], and destroy it.
+After you [[Desecrate]] 25 of [Sol's](Sol) [Temples](Temples) [[Nyx]] will grant you the title Avatar of Shadow and trust you with the most critical task of the whole war. [[Nyx]] will gather all her followers to make a final stand against [Sol's](Sol) army of light. While you will have restored much of [Nyx's](Nyx) lost power at this point, there is still no hope in a frontal assault. This desperate attack is only a distraction, an attempt to buy you enough time to stop [[Sol]] forever. While the enemy is focused elsewhere, you must sneak into the final [[Temple]], find the [[Sunstone]], and destroy it.
 
 ## Table Of Contents ##
 * Characters
-    * [[Foes]]
-        * [[Traits]]
-        * [[Species]]
-        * [[Roles]]
-        * [[Corruptions]]
-            * [[Imbued Traits]]
-            * [[Identify]]
     * [[Player]]
         * [[Character Creation]]
         * [[Levels]]
@@ -47,6 +40,13 @@ After you [[Desecrate]] 25 of [Sol's](Sol) [Temple](Temples) [[Nyx]] will grant 
         * [[Temple]]
         * [[Desecrate]]
         * [[Altar]]
+    * [[Foes]]
+        * [[Traits]]
+        * [[Species]]
+        * [[Roles]]
+        * [[Corruptions]]
+            * [[Imbued Traits]]
+            * [[Identify]]
 * Game Mechanics
     * [[Statistics]]
         * [[Attributes]]
