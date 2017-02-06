@@ -1,5 +1,5 @@
 Unlike most games, there are no arbitrary limits to how many Amulets a character can wear, but if they wear more than 1 Amulet the Amulets will start to jangle against each other causing [[Actions]] the character takes to generate 50% more [[Sound]] for each additional amulet. This extra [[Sound]] generation can be mitigated with additional [[Attenuation]], but since the penalty is multiplicative it will be much harder to overcome for [[Actions]] that generate substantial amounts of [[Sound]].
 
-## Magical Properties ##
+## Enchantments ##
 
 Amulets are always [Enchanted](Enchantments) with [[Armor Enchantments]], but they are much better than [[Armor]] at containing the [[Arcane Resonance]] of those [Enchantments](Armor Enchantments). Any [Enchantment](Armor Enchantments) on an Amulet generates only 25% of the [[Arcane Resonance]] it would on a piece of [[Armor]].
