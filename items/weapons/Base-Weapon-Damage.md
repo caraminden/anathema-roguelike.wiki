@@ -1,1 +1,1 @@
-Base Weapon Damage is one of the properties of a [[Weapon]], it is part of the [[Weapon Damage]] calculation.
+Base Weapon Damage is one of the properties of a [Weapon](Weapons), it is part of the [[Weapon Damage]] calculation.

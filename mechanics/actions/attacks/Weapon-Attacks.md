@@ -1,1 +1,1 @@
-A Weapon Attack is a type of [[Attack]] made using a [[Weapon]], unless otherwise stated it can be assumed that a Weapon Attack's [[Weapon Damage]] is based on the [[Weapon]] equipped in the [[Primary Weapon]] slot.
+A Weapon Attack is a type of [[Attack]] made using a [Weapon](Weapons), unless otherwise stated it can be assumed that a Weapon Attack's [[Weapon Damage]] is based on the [Weapon](Weapons) equipped in the [[Primary Weapon]] slot.

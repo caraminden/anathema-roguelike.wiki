@@ -9,7 +9,7 @@ Action Type | [[Conditions]] | [[Action Speed]] | [[Duration]] | [[Stimuli]] Gen
 ## Effect ##
 
 +30% [[Concealment]] to [[Weapon Attacks]]
-Converts the [Damage Type](Damage Types) of the affected [[Weapon]] to Fire [[Damage]]
+Converts the [Damage Type](Damage Types) of the affected [Weapon](Weapons) to Fire [[Damage]]
 
 ## Benefits of Specialization ##
 

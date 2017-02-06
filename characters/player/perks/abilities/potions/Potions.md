@@ -1,7 +1,7 @@
 Potions are a type of [Ability](Abilities) granted to [[Alchemists]], [[Ninjas]], and [[Monks]], there are three kinds of Potions:
 
 * [[Elixirs]] are consumed by a character to grant a [[Buff]] to that character
-* [[Poisons]] are applied to [[Weapons]] and their effect is applied to enemies damaged by the [[Weapon]]
+* [[Poisons]] are applied to [[Weapons]] and their effect is applied to enemies damaged by the [Weapon](Weapons)
 * [[Bombs]] are thrown by a character and have their effect applied in an area around a targeted point
 
 Before a Potion can be used it must be [Brewed](Brew), once [Brewed](Brew), Potions are kept in flasks strapped to a character's body to they are ready to be used at a moments notice. Once a character [Brews](Brew) a Potion, its [[Weight]] and [[Arcane Resonance]] will count against the character until the Potion is used and the flask is thrown or discarded. [[Brewing Mastery]] allows a character to [[Brew]] Potions more efficiently lowering their [[Weight]], allowing more Potions to be readied at once.

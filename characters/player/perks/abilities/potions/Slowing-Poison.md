@@ -1,4 +1,4 @@
-A [[Poison]] that applies [[Slowed]].
+A [Poison](Poisons) that applies [[Slowed]].
 
 ## Potion Properties ##
 

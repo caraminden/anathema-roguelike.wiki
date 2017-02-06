@@ -1,1 +1,1 @@
-Base Weapon Speed is one of the properties of a [[Weapon]], it describes how long a [[Weapon]] will take to make a [[Weapon Attack]] before it is modified by [[Encumbrance]] or certain [[Effects]].
+Base Weapon Speed is one of the properties of a [Weapon](Weapons), it describes how long a [Weapon](Weapons) will take to make a [[Weapon Attack]] before it is modified by [[Encumbrance]] or certain [[Effects]].

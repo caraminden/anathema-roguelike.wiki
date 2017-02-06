@@ -1,1 +1,1 @@
-Weapon Damage Multiplier is one of the [[Statistics]] used to compute a character's [[Weapon Damage]]. The most common way to change a character's Weapon Damage Multiplier is with certain [[Weapon Specific Skills]] or with a [[Weapon]] that is [[Mastercrafted]] or [[Shoddy]].
+Weapon Damage Multiplier is one of the [[Statistics]] used to compute a character's [[Weapon Damage]]. The most common way to change a character's Weapon Damage Multiplier is with certain [[Weapon Specific Skills]] or with a [Weapon](Weapons) that is [[Mastercrafted]] or [[Shoddy]].

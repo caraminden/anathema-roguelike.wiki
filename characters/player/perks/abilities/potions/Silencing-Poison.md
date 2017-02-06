@@ -1,4 +1,4 @@
-A [[Poison]] that applies [[Silenced]].
+A [Poison](Poisons) that applies [[Silenced]].
 
 ## Potion Properties ##
 

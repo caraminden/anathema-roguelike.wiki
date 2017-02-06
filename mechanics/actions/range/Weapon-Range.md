@@ -1,1 +1,1 @@
-Weapon Range is a [[Range]] that is based on the [[Range]] property of the [[Weapon]] a character is wielding.
+Weapon Range is a [[Range]] that is based on the [[Range]] property of the [Weapon](Weapons) a character is wielding.

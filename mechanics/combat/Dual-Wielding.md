@@ -1,10 +1,10 @@
 It is possible to wield two [[Short Blades]] at once, this has some benefits and some drawbacks. If a character has a [Short Blade](Short Blades) equipped to both its [[Primary Weapon]] slot and [[Secondary Weapon]] slot, that character is considered Dual Wielding and will use both [[Weapons]] when making [[Weapon Attacks]].
 
 ## Benefits ##
-[[Weapon Attacks]] made while Dual Wielding deal substantially more [[Damage]] than attacking with a single [[Weapon]]. The main hand [[Weapon]] will deal normal [[Weapon Damage]] and the off hand [[Weapon]] will deal half [[Weapon Damage]]
+[[Weapon Attacks]] made while Dual Wielding deal substantially more [[Damage]] than attacking with a single [Weapon](Weapons). The main hand [Weapon](Weapons) will deal normal [[Weapon Damage]] and the off hand [Weapon](Weapons) will deal half [[Weapon Damage]]
 
 ## Drawbacks ##
-Because Dual Wielding uses the [[Secondary Weapon]] slot for the second [[Short Blade]], that slot cannot be used for an alternate [[Weapon]].
+Because Dual Wielding uses the [[Secondary Weapon]] slot for the second [[Short Blade]], that slot cannot be used for an alternate [Weapon](Weapons).
 
 [[Weapon Speed]] while Dual Wielding is equal to the [[Weapon Speed]] of the [[Primary Weapon]] plus the [[Weapon Speed]] of the [[Secondary Weapon]]
 

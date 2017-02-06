@@ -9,7 +9,7 @@ Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Genera
 ## Effect ##
 
 Increases [[Weapon Damage Multiplier]] by 100%
-Deals [[Unarmed]] [[Weapon Damage]] (regardless of the equipped [[Weapon]])
+Deals [[Unarmed]] [[Weapon Damage]] (regardless of the equipped [Weapon](Weapons))
 
 Move to the [[Location]] adjacent to the target along the path taken to get to the target.
 
