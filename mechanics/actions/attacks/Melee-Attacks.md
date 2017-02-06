@@ -1,1 +1,1 @@
-A Melee Attack is a [Weapon Attack](Weapon Attacks) that can only be made using a [Melee Weapon](Melee Weapons).
+A Melee Attack is a [Weapon Attack](Weapon Attacks) made using a [Melee Weapon](Melee Weapons).

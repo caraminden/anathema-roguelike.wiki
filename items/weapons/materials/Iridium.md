@@ -1,4 +1,4 @@
-Iridium is the heaviest [[Metal]] known to exist, far to heavy to use to craft [[Armor]], but when forged into a [Weapon](Weapons) the results can be quite impressive assuming the wielder has the strength to take advantage of the extreme heft of an Iridium Weapon.
+Iridium is the heaviest [[Metal]] known to exist, far to heavy to use to craft [Armor](Armors), but when forged into a [Weapon](Weapons) the results can be quite impressive assuming the wielder has the strength to take advantage of the extreme heft of an Iridium Weapon.
 
 ## List of Iridium Weapons ##
 

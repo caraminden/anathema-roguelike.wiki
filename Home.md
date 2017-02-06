@@ -89,7 +89,7 @@ After you [[Desecrate]] 25 of [Sol's](Sol) [Temples](Temples) [[Nyx]] will grant
     * [[Turn System]]
         * [[Segments]]
 * [[Items]]
-    * [[Armor]]
+    * [Armor](Armors)
     * [[Weapons]]
         * [[Melee Weapons]]
         * [[Ranged Weapons]]

@@ -1,4 +1,4 @@
-Sometimes [[Weapons]] or [[Armor]] are particularly well made, these Mastercrafted [[Items]] have a penalty to one of their properties.
+Sometimes [[Weapons]] or [Armor](Armors) are particularly well made, these Mastercrafted [[Items]] have a penalty to one of their properties.
 
 ## Mastercrafted [[Weapons]] ##
 * Sharp [[Weapons]] have bonuses to [[Bonus Weapon Damage]]
@@ -7,7 +7,7 @@ Sometimes [[Weapons]] or [[Armor]] are particularly well made, these Mastercraft
 * Balanced [[Weapons]] have reductions to the [[Endurance]] cost of [[Weapon Attacks]]
 
 
-## Mastercrafted [[Armor]] ##
+## Mastercrafted [Armor](Armors) ##
 Covert [[Armors]] have bonuses to [[Concealment]]
 Lithe [[Armors]] have less [[Weight]]
 Muffled [[Armors]] have bonuses to [[Attenuation]]

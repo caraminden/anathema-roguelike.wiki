@@ -1,4 +1,4 @@
-The Blessing of Reshaping changes the type of an [[Item]], randomizing either the [[Armor]] type or the [Weapon](Weapons) type, but [Armors](Armor) will stay [[Armor]], and [[Weapons]] will stay [[Weapons]].
+The Blessing of Reshaping changes the type of an [[Item]], randomizing either the [Armor](Armors) type or the [Weapon](Weapons) type, but [Armors](Armor) will stay [Armor](Armors), and [[Weapons]] will stay [[Weapons]].
 
 Blessing of Reshaping costs 500 [[Favor]]
 
