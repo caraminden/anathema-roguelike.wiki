@@ -12,7 +12,7 @@ Sets the [[Light]] level in [[Circle]]:2 to 0 for the [[Duration]]
 
 ## Benefits of Specialization ##
 
-[[Specialization]] Level | Benefit
+[Specialization](Abilitiy Specializations) Level | Benefit
 :-- | :--
 1 | +20% [[Duration]], +15 [[Arcane Resonance]]
 2 | +25% [[Duration]], +30 [[Arcane Resonance]]

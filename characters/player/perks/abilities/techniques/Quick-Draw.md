@@ -12,7 +12,7 @@ Deals [[Weapon Damage]] to the target based on the [[Weapon Damage]] of the [Cro
 
 ## Benefits of Specialization ##
 
-[[Specialization]] Level | Benefit
+[Specialization](Abilitiy Specializations) Level | Benefit
 :-- | :--
 1 | +5% [[Weapon Damage Multiplier]]
 2 | +10% [[Weapon Damage Multiplier]]

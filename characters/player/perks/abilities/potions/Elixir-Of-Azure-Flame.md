@@ -1,4 +1,4 @@
-An [[Elixir]] that causes a character's body to erupt into bright blue magical fire that only harms its enemies.
+An [Elixir](Elixirs) that causes a character's body to erupt into bright blue magical fire that only harms its enemies.
 
 ## Potion Properties ##
 
@@ -14,7 +14,7 @@ Become a Bright blue [Light Source](Light Sources).
 
 ## Benefits of Specialization ##
 
-[[Specialization]] Level | Benefit
+[Specialization](Abilitiy Specializations) Level | Benefit
 :-- | :--
 1 | +10% [[Potency]]
 2 | +15% [[Potency]]

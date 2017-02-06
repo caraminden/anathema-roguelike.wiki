@@ -14,7 +14,7 @@ Creates 200 [[Sound]] at the targeted [[Location]].
 
 ## Benefits of Specialization ##
 
-[[Specialization]] Level | Benefit
+[Specialization](Abilitiy Specializations) Level | Benefit
 :-- | :--
 1 | -50 [[Sound]] at the targeted [[Location]]
 2 | -5 [[Weight]]

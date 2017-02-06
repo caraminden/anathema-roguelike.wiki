@@ -12,7 +12,7 @@ Creates [[Fog]] in [[Burst]]:2
 
 ## Benefits of Specialization ##
 
-[[Specialization]] Level | Benefit
+[Specialization](Abilitiy Specializations) Level | Benefit
 :-- | :--
 1 | Increased [[Area of Effect]] to [[Circle]]:2, +20 [[Arcane Resonance]]
 2 | Increased [[Area of Effect]] to [[Burst]]:3, +20 [[Arcane Resonance]]

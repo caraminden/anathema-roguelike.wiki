@@ -14,7 +14,7 @@ Generates [[Arcane Resonance]] proportional to the strength of the [[Light Sourc
 
 ## Benefits of Specialization ##
 
-[[Specialization]] Level | Benefit
+[Specialization](Abilitiy Specializations) Level | Benefit
 :-- | :--
 1 | -10% [[Arcane Resonance]]
 2 | -10% [[Arcane Resonance]]

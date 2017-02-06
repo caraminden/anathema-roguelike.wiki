@@ -18,7 +18,7 @@ Action Type | [[Conditions]] | [[Stimuli]] Generation |[[Endurance]] Cost
 
 ## Benefits of Specialization ##
 
-[[Specialization]] Level | Benefit
+[Specialization](Abilitiy Specializations) Level | Benefit
 :-- | :--
 1 | +10% [[Potency]]
 2 | +15% [[Potency]]

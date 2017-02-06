@@ -15,7 +15,7 @@ Move to the [[Location]] adjacent to the target along the path taken to get to t
 
 ## Benefits of Specialization ##
 
-[[Specialization]] Level | Benefit
+[Specialization](Abilitiy Specializations) Level | Benefit
 :-- | :--
 1 | -10 [[Endurance]] Cost
 2 | -15 [[Endurance]] Cost

@@ -13,7 +13,7 @@ Move to the targeted [[Location]].
 
 ## Benefits of Specialization ##
 
-[[Specialization]] Level | Benefit
+[Specialization](Abilitiy Specializations) Level | Benefit
 :-- | :--
 1 | +1 [[Range]]
 2 | +10% [[Concealment]]

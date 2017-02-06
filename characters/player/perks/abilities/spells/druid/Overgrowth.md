@@ -12,7 +12,7 @@ For each [[Location]] in [[Cone]]:2 there is a 40% chance to generate a [[Bush]]
 
 ## Benefits of Specialization ##
 
-[[Specialization]] Level | Benefit
+[Specialization](Abilitiy Specializations) Level | Benefit
 :-- | :--
 1 | +15% [[Potency]], +20 [[Arcane Resonance]]
 2 | Increased [[Area of Effect]] to [[Cone]]:3, +40 [[Arcane Resonance]]

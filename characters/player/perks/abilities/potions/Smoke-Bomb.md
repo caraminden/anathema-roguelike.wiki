@@ -14,7 +14,7 @@ Creates 100 [[Sound]] at the targeted [[Location]].
 
 ## Benefits of Specialization ##
 
-[[Specialization]] Level | Benefit
+[Specialization](Abilitiy Specializations) Level | Benefit
 :-- | :--
 1 | Increases the [[Area of Effect]] to [[Circle]]:1
 2 | Increases the [[Area of Effect]] to [[Burst]]:2

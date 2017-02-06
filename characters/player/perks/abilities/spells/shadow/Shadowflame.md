@@ -13,7 +13,7 @@ Converts the [Damage Type](Damage Types) of the affected [[Weapon]] to Fire [[Da
 
 ## Benefits of Specialization ##
 
-[[Specialization]] Level | Benefit
+[Specialization](Abilitiy Specializations) Level | Benefit
 :-- | :--
 1 | +10% [[Potency]], +20 [[Arcane Resonance]]
 2 | +15% [[Potency]], +30 [[Arcane Resonance]]

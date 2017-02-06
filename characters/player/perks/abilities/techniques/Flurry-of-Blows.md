@@ -14,7 +14,7 @@ Deal [[Weapon Damage]] to the target
 
 ## Benefits of Specialization ##
 
-[[Specialization]] Level | Benefit
+[Specialization](Abilitiy Specializations) Level | Benefit
 :-- | :--
 1 | +10% [[Weapon Speed]]
 2 | +10% [[Weapon Speed]]

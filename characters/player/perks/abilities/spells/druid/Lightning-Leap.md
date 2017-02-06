@@ -16,7 +16,7 @@ Creates a Very Bright [Light Source](Light Sources) that lasts an Extremely Shor
 
 ## Benefits of Specialization ##
 
-[[Specialization]] Level | Benefit
+[Specialization](Abilitiy Specializations) Level | Benefit
 :-- | :--
 1 | Reduces the [[Area of Effect]] to [[Burst]]:3, +30 [[Arcane Resonance]]
 2 | Reduces the [[Area of Effect]] to [[Circle]]:2, +40 [[Arcane Resonance]]

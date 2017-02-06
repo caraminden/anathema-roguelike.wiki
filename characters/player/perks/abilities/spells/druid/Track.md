@@ -12,7 +12,7 @@ Action Type | [[Conditions]] | [[Range]] | [[Action Speed]] | [[Stimuli]] Genera
 
 ## Benefits of Specialization ##
 
-[[Specialization]] Level | Benefit
+[Specialization](Abilitiy Specializations) Level | Benefit
 :-- | :--
 1 | +50 [[Arcane Resonance]] to the target, +20 [[Arcane Resonance]]
 2 | +75 [[Arcane Resonance]] to the target, +30 [[Arcane Resonance]]

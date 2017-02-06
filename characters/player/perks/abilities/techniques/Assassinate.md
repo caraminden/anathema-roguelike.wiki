@@ -13,7 +13,7 @@ Deal [[Weapon Damage]] to the target
 
 ## Benefits of Specialization ##
 
-[[Specialization]] Level | Benefit
+[Specialization](Abilitiy Specializations) Level | Benefit
 :-- | :--
 1 | +20% [[Potency]]
 2 | +20% [[Potency]]

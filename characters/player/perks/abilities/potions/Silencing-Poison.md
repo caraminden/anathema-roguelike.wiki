@@ -12,7 +12,7 @@ A [[Poison]] that applies [[Silenced]].
 
 ## Benefits of Specialization ##
 
-[[Specialization]] Level | Benefit
+[Specialization](Abilitiy Specializations) Level | Benefit
 :-- | :--
 1 | -10 [[Arcane Resonance]]
 2 | +10% [[Duration]]

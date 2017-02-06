@@ -20,7 +20,7 @@ Characters in Bat form have no attack, but are so small they can move into [Loca
 
 ## Benefits of Specialization ##
 
-Each level of [[Specialization]] in Shapeshift: Bat grants the following bonuses:
+Each level of [Specialization](Abilitiy Specializations) in Shapeshift: Bat grants the following bonuses:
 * +3 [[Agility]]
 * +1 [[Strength]]
 * +25 [[Concealment]]

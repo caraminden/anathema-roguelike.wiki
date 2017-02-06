@@ -1,4 +1,4 @@
-An [[Elixir]] that improves a character's [[Movement Speed]].
+An [Elixir](Elixirs) that improves a character's [[Movement Speed]].
 
 ## Potion Properties ##
 
@@ -12,7 +12,7 @@ An [[Elixir]] that improves a character's [[Movement Speed]].
 
 ## Benefits of Specialization ##
 
-[[Specialization]] Level | Benefit
+[Specialization](Abilitiy Specializations) Level | Benefit
 :-- | :--
 1 | +10% [[Potency]]
 2 | -10 [[Arcane Resonance]]

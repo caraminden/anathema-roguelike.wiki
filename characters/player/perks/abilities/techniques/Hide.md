@@ -12,7 +12,7 @@ Grants 20% increased [[Concealment]] until the next turn
 
 Grants an additional 5% increased [[Concealment]] for each adjacent fully [Opaque](Opacity) [[Wall]].
 
-[[Specialization]] Level | Benefit
+[Specialization](Abilitiy Specializations) Level | Benefit
 :-- | :--
 1 | +1% increased [[Concealment]] for each adjacent opaque [[Wall]]
 2 | +1% increased [[Concealment]] for each adjacent opaque [[Wall]]

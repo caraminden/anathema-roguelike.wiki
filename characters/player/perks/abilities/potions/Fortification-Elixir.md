@@ -1,4 +1,4 @@
-An [[Elixir]] that grants [[Temporary Health]].
+An [Elixir](Elixirs) that grants [[Temporary Health]].
 
 ## Potion Properties ##
 
@@ -12,7 +12,7 @@ An [[Elixir]] that grants [[Temporary Health]].
 
 ## Benefits of Specialization ##
 
-[[Specialization]] Level | Benefit
+[Specialization](Abilitiy Specializations) Level | Benefit
 :-- | :--
 1 | +30% [[Potency]]
 2 | +30% [[Potency]]

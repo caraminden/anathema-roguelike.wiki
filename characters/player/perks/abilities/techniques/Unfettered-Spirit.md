@@ -6,7 +6,7 @@ As long as [[Weight]] is kept low a meditative state can be maintained granting 
 
 +50 [[Veil]] - (5 * [[Weight]]) [[Veil]]
 
-[[Specialization]] Level | Benefit
+[Specialization](Abilitiy Specializations) Level | Benefit
 :-- | :--
 1 | +50 [[Veil]] - (2 * [[Weight]]) [[Veil]]
 2 | +50 [[Veil]] - (3 * [[Weight]]) [[Veil]]

@@ -1,4 +1,4 @@
-An [[Elixir]] that improves [[Perception]].
+An [Elixir](Elixirs) that improves [[Perception]].
 
 ## Potion Properties ##
 
@@ -12,7 +12,7 @@ An [[Elixir]] that improves [[Perception]].
 
 ## Benefits of Specialization ##
 
-[[Specialization]] Level | Benefit
+[Specialization](Abilitiy Specializations) Level | Benefit
 :-- | :--
 1 | +20% [[Potency]]
 2 | -10 [[Arcane Resonance]]

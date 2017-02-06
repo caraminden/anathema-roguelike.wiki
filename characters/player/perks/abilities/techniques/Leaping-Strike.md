@@ -14,7 +14,7 @@ Deal [[Weapon Damage]] to the target
 
 ## Benefits of Specialization ##
 
-[[Specialization]] Level | Benefit
+[Specialization](Abilitiy Specializations) Level | Benefit
 :-- | :--
 1 | -15 [[Endurance]] Cost
 2 | +1 maximum [[Range]]

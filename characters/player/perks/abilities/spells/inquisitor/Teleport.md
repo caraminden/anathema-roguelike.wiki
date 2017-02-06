@@ -12,7 +12,7 @@ Teleport to the targeted [[Location]].
 
 ## Benefits of Specialization ##
 
-[[Specialization]] Level | Benefit
+[Specialization](Abilitiy Specializations) Level | Benefit
 :-- | :--
 1 | +1 [[Range]], +30 [[Arcane Resonance]]
 2 | +1 [[Range]], +40 [[Arcane Resonance]]

@@ -12,7 +12,7 @@ Characters affected by Calm forget any stimuli they had sensed recently. The aff
 
 ## Benefits of Specialization ##
 
-[[Specialization]] Level | Benefit
+[Specialization](Abilitiy Specializations) Level | Benefit
 :-- | :--
 1 | Loses Target: [[Enemy]] [[Condition]] and gains [[Area of Effect]] of [[Circle]]:1, +25 [[Arcane Resonance]]
 2 | Increases [[Area of Effect]] to [[Burst]]:2, +35 [[Arcane Resonance]]
