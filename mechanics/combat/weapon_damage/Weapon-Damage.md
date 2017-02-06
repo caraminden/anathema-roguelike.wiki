@@ -8,4 +8,4 @@ BD = [[Bonus Weapon Damge]]
 WDM = [[Weapon Damage Multiplier]]
 W = [[Weapon]] [[Weight]]
 
-(WD + BD) * A * (WDM + (W * 5%))
+((WD * A) + BD) * (WDM + (W * 5%))
