@@ -8,5 +8,5 @@ Bears are represented by the letter "b"
 
 ## Restricted [[Corruptions]] ##
 
-* [[Zealot]]
-* [[Champion]]
+* [[Zealots]]
+* [[Champions]]
