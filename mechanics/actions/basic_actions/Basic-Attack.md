@@ -1,4 +1,4 @@
-Basic Attack is a [Weapon Attack](Weapon Attacks) with no additional [[Effect]].
+Basic Attack is a [Weapon Attack](Weapon Attacks) with no additional [Effect](Effects).
 
 ## Action Properties ##
 

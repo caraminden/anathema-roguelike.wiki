@@ -1,4 +1,4 @@
-Fog is a [[Gas]] with medium [[Opacity]], and no [[Effect]]
+Fog is a [[Gas]] with medium [[Opacity]], and no [Effect](Effects)
 
 ## Gas Properties ##
 

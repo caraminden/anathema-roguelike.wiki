@@ -1,4 +1,4 @@
-Smoke is a [[Gas]] with relatively high [[Opacity]], but no [[Effect]]
+Smoke is a [[Gas]] with relatively high [[Opacity]], but no [Effect](Effects)
 
 ## Gas Properties ##
 
