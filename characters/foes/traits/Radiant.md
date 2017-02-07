@@ -1,1 +1,1 @@
-[[Foes]] with the Radiant [Trait](Traits) have become so thouroughly infested by the [Corruption](Corruptions) of [[Sol]], their bodies become a [[Light Source]] with [[Brightness]] proportional to their [Unveiled](Veil) [[Arcane Resonance]].
+[[Foes]] with the Radiant [Trait](Traits) have become so thouroughly infested by the [Corruption](Corruptions) of [[Sol]], their bodies become a [Light Source](Light Sources) with [[Brightness]] proportional to their [Unveiled](Veil) [[Arcane Resonance]].

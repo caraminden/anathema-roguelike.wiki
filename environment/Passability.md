@@ -1,1 +1,1 @@
-Passable [[Locations]] do not block [[Line of Effect]].
+Passable [Locations](Location) do not block [[Line of Effect]].
