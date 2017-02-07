@@ -8,5 +8,5 @@ Action Type | [[Conditions]] | [[Stimuli]] Generation |[[Endurance]] Cost
 
 ## Effect ##
 
-Reload the [Crossbow](Crossbows) in the [[Primary Weapon]] slot.
-50% reduced [[Weapon Speed]]
+* Reload the [Crossbow](Crossbows) in the [[Primary Weapon]] slot.
+* 50% reduced [[Weapon Speed]]
