@@ -1,1 +1,1 @@
-Concealment is a [[Statistic]] found mostly on [Armor](Armors) that is used to calculate a characters [[Stealth]].
+Concealment is a [Statistic](Statistics) found mostly on [Armor](Armors) that is used to calculate a characters [[Stealth]].
