@@ -8,4 +8,4 @@ Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Genera
 
 ## Effect ##
 
-Makes one copy of the specified [Potion](Potions) ready to be used.
+* Makes one copy of the specified [Potion](Potions) ready to be used.
