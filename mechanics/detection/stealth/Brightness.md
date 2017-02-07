@@ -1,4 +1,4 @@
-Brightness determines how far away a [Light Source](Light Sources) can affect the [[Light]] of [Locations](Location). Brighter [[Light Sources]] will reach farther, penetrate [Opaque](Opacity) more effectively, and have a larger affect on the [[Light]] level of the [Locations](Location) they influence.
+Brightness determines how far away a [Light Source](Light Sources) can affect the [[Light]] of [Locations](Location). Brighter [[Light Sources]] will reach farther, penetrate [[Opacity]] more effectively, and have a larger affect on the [[Light]] level of the [Locations](Location) they influence.
 
 ## Brightness Levels ##
 
