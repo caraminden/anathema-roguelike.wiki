@@ -3,5 +3,5 @@ Defenses are [[Statistics]], mostly found on [Armor](Armors) that make it more d
 ## List of Defenses ##
 
 * [[Concealment]]
-* [[Attentuation]]
+* [[Attenuation]]
 * [[Veil]]
