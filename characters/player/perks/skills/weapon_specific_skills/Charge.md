@@ -14,4 +14,4 @@ Action Type | [[Conditions]] | [[Stimuli]] Generation |[[Endurance]] Cost
 
 ## Effect ##
 
-Increases [[Weapon Damage Multiplier]] by 250% + 15% per [[Long Blade Mastery]]
+* Increases [[Weapon Damage Multiplier]] by 250% + 15% per [[Long Blade Mastery]]
