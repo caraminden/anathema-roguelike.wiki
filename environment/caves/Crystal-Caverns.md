@@ -1,4 +1,4 @@
-Crystal Caverns are a type of [[Cave]] where the walls are made of magical glowing crystals. Crystal Caverns can have different types of crystals which will have different effects.
+Crystal Caverns are a type of [Cave](Caves) where the walls are made of magical glowing crystals. Crystal Caverns can have different types of crystals which will have different effects.
 
 ## Amaranth ##
 
