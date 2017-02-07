@@ -8,7 +8,7 @@ Action Type | [[Conditions]] | [[Action Speed]] | [[Duration]] | [[Stimuli]] Gen
 
 ## Effect ##
 
-+20% [[Low Light Vision]]
+* +20% [[Low Light Vision]]
 
 ## Benefits of Specialization ##
 
