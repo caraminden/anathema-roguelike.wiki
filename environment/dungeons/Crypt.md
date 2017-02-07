@@ -1,1 +1,1 @@
-A Crypt is a type of [[Dungeon]] filled with [[Undead]], most of whom are lying in coffins or sarcophagi, but may be woken from their slumber at the slightest noise.
+A Crypt is a type of [Dungeon](Dungeons) filled with [[Undead]], most of whom are lying in coffins or sarcophagi, but may be woken from their slumber at the slightest noise.
