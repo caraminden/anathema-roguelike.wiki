@@ -2,7 +2,7 @@
 
 ## Restrictions ##
 
-Trait | Mututally Exclusive With
+Trait | Mutually Exclusive With
 :-- | :--
 [[Extraordinary]]: [[Vision]] | [[Defective]]: [[Vision]]
 [[Extraordinary]]: [[Hearing]] | [[Defective]]: [[Hearing]]

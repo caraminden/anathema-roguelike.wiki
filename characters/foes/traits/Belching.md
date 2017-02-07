@@ -7,7 +7,7 @@
 
 ## Restrictions ##
 
-Trait | Mututally Exclusive With
+Trait | Mutually Exclusive With
 :-- | :--
 [[Belching]]: Fire | [[Elementalist]]: Cold
 [[Belching]]: Fire | [[Elemental]]: Cold

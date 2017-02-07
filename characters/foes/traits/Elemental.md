@@ -8,7 +8,7 @@ Lightning  | 10% chance on [Weapon Attack](Weapon Attacks) to [Incapacitate](Inc
 
 ## Restrictions ##
 
-Trait | Mututally Exclusive With
+Trait | Mutually Exclusive With
 :-- | :--
 Elemental: Fire |  Cold [[Elementalist]]
 Elemental: Fire |  Lightning [[Elementalist]]

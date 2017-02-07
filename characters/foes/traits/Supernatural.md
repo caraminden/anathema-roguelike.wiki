@@ -2,7 +2,7 @@
 
 ## Restrictions ##
 
-Trait | Mututally Exclusive With
+Trait | Mutually Exclusive With
 :-- | :--
 [[Supernatural]]: [[Intelligence]] | [[Deficient]]: [[Intelligence]]
 [[Supernatural]]: [[Strength]] | [[Deficient]]: [[Strength]]
