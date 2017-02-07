@@ -1,4 +1,4 @@
-Spear Mastery improves a character's ability to use [[Spears]], along with the bonuses listed below Spear Mastery also increases the power of [[Lunge]], the [[Weapon Specific Skill]] granted by Spear Mastery.
+Spear Mastery improves a character's ability to use [[Spears]], along with the bonuses listed below Spear Mastery also increases the power of [[Lunge]], the [Weapon Specific Skill](Weapon Specific Skills) granted by Spear Mastery.
 
 Mastery Level | Benefits
 :-- | :--

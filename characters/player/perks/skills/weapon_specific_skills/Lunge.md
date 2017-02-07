@@ -1,4 +1,4 @@
-Lunge is a [[Weapon Specific Skill]] that triggers automatically when wielding a [Spear](Spear) and moving into [[Melee Range]] from a distance.
+Lunge is a [Weapon Specific Skill](Weapon Specific Skills) that triggers automatically when wielding a [Spear](Spear) and moving into [[Melee Range]] from a distance.
 
 ## Description ##
 If you would move into [[Melee Range]] with an enemy, you instead make a lunging attack at them, dealing substantial extra [[Damage]].

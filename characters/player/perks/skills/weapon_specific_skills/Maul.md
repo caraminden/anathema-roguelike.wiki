@@ -1,4 +1,4 @@
-Maul is a [[Weapon Specific Skill]] that triggers automatically when [Attacking](Weapon Attack) with the [[Natural Weapons]] granted by [Shapeshift: Bear](Shapeshift Bear).
+Maul is a [Weapon Specific Skill](Weapon Specific Skills) that triggers automatically when [Attacking](Weapon Attack) with the [[Natural Weapons]] granted by [Shapeshift: Bear](Shapeshift Bear).
 
 ## Description ##
 Mauling your enemy deals some extra damage, but is very loud...and messy.
