@@ -1,4 +1,4 @@
-[[Foes]] with the Defecive [Trait](Traits) for a specific [Sense](Senses) get a 50% penalty to that [Sense](Senses).
+[[Foes]] with the Defective [Trait](Traits) for a specific [Sense](Senses) get 50% [[Suppression]] of that [Sense](Senses).
 
 ## Restrictions ##
 
