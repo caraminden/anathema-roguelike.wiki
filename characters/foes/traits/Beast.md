@@ -1,1 +1,1 @@
-[[Foes]] with the Beast [Trait](Traits) will use a [Natural Weapon](Natural Weapons) regardless of their [[Role]].
+[[Foes]] with the Beast [Trait](Traits) will use a [Natural Weapon](Natural Weapons) regardless of their [Role](Roles).
