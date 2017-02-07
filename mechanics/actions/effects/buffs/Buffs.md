@@ -6,4 +6,4 @@ While most Buffs simply increase one or more of a character's [[Statistics]], th
 * [[Suppression Resistance]]
 * [[Invisibility]]
 * [[Damage Resistance]]
-* [[Low Light Vision]]`
+* [[Low Light Vision]]
