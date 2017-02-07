@@ -1,1 +1,1 @@
-If a character is Concealed it cannot be [[Detected]] with [[Vision]]
+If a character is Concealed it cannot be [Detected](Detection) with [[Vision]]
