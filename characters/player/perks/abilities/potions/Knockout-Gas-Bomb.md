@@ -1,4 +1,4 @@
-When [Thrown](Throw Bomb), this [[Bomb]] explodes creating [[Knockout Gas]]. 
+When [Thrown](Throw Bomb), this [Bomb](Bombs) explodes creating [[Knockout Gas]]. 
 
 ## Potion Properties ##
 

@@ -1,4 +1,4 @@
-A [[Bomb]] that explodes into a torrent of fire.
+A [Bomb](Bombs) that explodes into a torrent of fire.
 
 ## Potion Properties ##
 

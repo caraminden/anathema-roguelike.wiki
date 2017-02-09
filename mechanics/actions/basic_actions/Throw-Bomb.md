@@ -1,4 +1,4 @@
-Throw a [[Bomb]] causing its [Effect](Effects) to occur at the targeted [[Location]]
+Throw a [Bomb](Bombs) causing its [Effect](Effects) to occur at the targeted [[Location]]
 
 ## Action Properties ##
 

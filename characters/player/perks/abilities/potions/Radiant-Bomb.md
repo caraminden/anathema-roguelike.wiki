@@ -1,4 +1,4 @@
-A [[Bomb]] that explodes in a flash of extremely bright [[Light]], [Blinding](Blinded) anything close to the explosion.
+A [Bomb](Bombs) that explodes in a flash of extremely bright [[Light]], [Blinding](Blinded) anything close to the explosion.
 
 ## Potion Properties ##
 
