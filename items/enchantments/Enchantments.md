@@ -1,3 +1,3 @@
-Enchantments are special magical properties than an [Item](Items) can have that grant the wearer benefits or drawbacks and generate [[Arcane Resonance]] as long as the Enchanted [Item](Items) is worn. While finding an Enchanted [Armor](Armors) or [Weapon](Weapons) is somewhat uncommon, [[Amulets]] are always Enchanted, and are more likely to have multiple [[Enchantments]].
+Enchantments are special magical properties that an [Item](Items) can have which grant the wearer benefits or drawbacks and may generate [[Arcane Resonance]] for as long as the Enchanted [Item](Items) is worn. While finding an Enchanted [Armor](Armors) or [Weapon](Weapons) is somewhat uncommon, [[Amulets]] are always Enchanted, and are more likely to have multiple [[Enchantments]].
 
 There are two kinds of Enchantments, [[Armor Enchantments]] and [[Weapon Enchantments]].
