@@ -4,9 +4,9 @@ Jackals are represented by the letter "j"
 
 * [[Beast]]
 * [[Extraordinary]]: [[Hearing]]
-* [[Empowered]]: +0.05 [[Low Light Vision]]
+* [[Empowered]]: +10% [[Low Light Vision]]
 
 ## Restricted [[Corruptions]] ##
 
-* [Zealot]]
-* [Champion]]
+* [Zealot](Zealots)
+* [Champion](Champions)
