@@ -1,4 +1,4 @@
 
-A characters maximum Endurance is equal to 100 + (5 * [[Constitution]]), and they regain 10% of their Endurance per [[Segment]].
+A characters maximum Endurance is equal to 100 + (5 * [[Constitution]]), and they regain 10% of their Endurance per [Segment](Segments).
 
 When a character reaches negative Endurance they become [[Fatigued]] until they regenerate enough Endurance to go above 0 again.

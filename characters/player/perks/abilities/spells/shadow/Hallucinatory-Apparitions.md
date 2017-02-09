@@ -8,7 +8,7 @@ Action Type | [[Conditions]] | [[Range]] | [[Action Speed]] | [[Duration]] | [[S
 
 ## Effect ##
 
-For the [[Duration]], every [[Segment]] there is a 30% chance the affected character will believe they perceive a [[Partially Concealed]] enemy at a random [[Location]] in their [[Field of View]].
+For the [[Duration]], every [Segment](Segments) there is a 30% chance the affected character will believe they perceive a [[Partially Concealed]] enemy at a random [[Location]] in their [[Field of View]].
 
 ## Benefits of Specialization ##
 

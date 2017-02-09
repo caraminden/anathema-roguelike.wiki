@@ -8,4 +8,4 @@ Knockout Gas is a [[Gas]] that has a chance to apply the [[Sleeping]] [Status Ef
 
 ## Effect ##
 
-Has a 50% * [[Density]] chance each [[Segment]] to apply [[Sleeping]] for a Medium [[Duration]].
+Has a 50% * [[Density]] chance each [Segment](Segments) to apply [[Sleeping]] for a Medium [[Duration]].
