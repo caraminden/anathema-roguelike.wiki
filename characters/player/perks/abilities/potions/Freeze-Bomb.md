@@ -8,9 +8,8 @@ A [Bomb](Bombs) that explodes, [Freezing](Frozen) everything in its path.
 
 ## Effect ##
 
-[[Frozen]] to everything in [[Burst]]:1.
-
-Creates 100 [[Sound]] at the targeted [[Location]].
+* [[Frozen]] to everything in [[Burst]]:1.
+* Creates 100 [[Sound]] at the targeted [[Location]].
 
 ## Benefits of Specialization ##
 
