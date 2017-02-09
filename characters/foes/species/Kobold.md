@@ -1,6 +1,6 @@
 Kobolds are represented by the letter "k"
 
-## [[Traits]] ##
+## Traits ##
 
 * [[Extraordinary]]: [[Hearing]]
 * [[Elusive]]: [[Concealment]]
