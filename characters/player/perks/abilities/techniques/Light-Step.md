@@ -6,13 +6,12 @@ Action Type | [[Conditions]] | [[Stimuli]] Generation |[[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :--
 [Physical Action](Physical Actions), [Triggered Action](Triggered Actions) | None | None | 0
 
-## [[Trigger]] ##
+## Trigger ##
 
 [Triggers](Trigger) when making a [[Walk]] or [[Run]] [Action](Actions).
 
 ## Effect ##
-
-+30% [[Attenuation]]
+* +30% [[Attenuation]]
 
 ## Benefits of Specialization ##
 
