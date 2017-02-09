@@ -1,0 +1,1 @@
+Invisible Characters cannot be [Detected](Detection) with [[Vision]] under any circumstances.
