@@ -1,4 +1,4 @@
-An [Elixir](Elixirs) that cures you of all [[Status Effects]] caused by [[Magical Actions]] and gives [[Immunity]] to [[Status Effects]] caused by [[Magical Actions]].
+An [Elixir](Elixirs) that cures you of all [[Status Effects]] caused by [Magic Actions](Magic Actions) and gives [[Immunity]] to [[Status Effects]] caused by [Magic Actions](Magic Actions).
 
 ## Potion Properties ##
 
@@ -8,7 +8,7 @@ An [Elixir](Elixirs) that cures you of all [[Status Effects]] caused by [[Magica
 
 ## Effect ##
 
-Removes all [[Status Effects]] caused by [[Magical Actions]] and grants [[Immunity]] to [[Status Effects]] caused by [[Magical Actions]] for the [[Duration]] of Elixir of Purity.
+Removes all [[Status Effects]] caused by [Magic Actions](Magic Actions) and grants [[Immunity]] to [[Status Effects]] caused by [Magic Actions](Magic Actions) for the [[Duration]] of Elixir of Purity.
 
 ## Benefits of Specialization ##
 
