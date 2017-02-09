@@ -1,4 +1,4 @@
-Duration indicates how long a [[Buff]] or [[Status Effect]] will last on a character.
+Duration indicates how long a [Buff](Buffs) or [[Status Effect]] will last on a character.
 
 While the Duration of the [[Buffs]] and [[Status Effects]] can be changed, usually with [[Ability Specializations]], the default Durations of [[Buffs]] and [[Status Effects]] are as follows:
 
