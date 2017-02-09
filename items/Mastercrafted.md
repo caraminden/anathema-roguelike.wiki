@@ -8,7 +8,7 @@ Sometimes [[Weapons]] or [Armor](Armors) are particularly well made, these Maste
 
 
 ## Mastercrafted Armor ##
-Covert [[Armors]] have bonuses to [[Concealment]]
-Lithe [[Armors]] have less [[Weight]]
-Muffled [[Armors]] have bonuses to [[Attenuation]]
-Shrouded [[Armors]] have bonuses to [[Veil]]
+* Covert [[Armors]] have bonuses to [[Concealment]]
+* Lithe [[Armors]] have less [[Weight]]
+* Muffled [[Armors]] have bonuses to [[Attenuation]]
+* Shrouded [[Armors]] have bonuses to [[Veil]]
