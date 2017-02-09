@@ -8,9 +8,8 @@ When [Thrown](Throw Bomb), this [Bomb](Bombs) explodes creating [[Knockout Gas]]
 
 ## Effect ##
 
-Creates [[Knockout Gas]] in [[Burst]]:1.
-
-Creates 200 [[Sound]] at the targeted [[Location]].
+* Creates [[Knockout Gas]] in [[Burst]]:1.
+* Creates 200 [[Sound]] at the targeted [[Location]].
 
 ## Benefits of Specialization ##
 
