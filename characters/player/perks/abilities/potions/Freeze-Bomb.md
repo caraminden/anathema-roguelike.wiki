@@ -1,4 +1,4 @@
-A [Bomb](Bombs) that explodes, [[Freezing]] everything in its path.
+A [Bomb](Bombs) that explodes, [Freezing](Frozen) everything in its path.
 
 ## Potion Properties ##
 
