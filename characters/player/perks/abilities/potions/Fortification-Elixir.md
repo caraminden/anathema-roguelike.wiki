@@ -1,4 +1,4 @@
-An [Elixir](Elixirs) that grants [[Temporary Health]].
+An [Elixir](Elixirs) that grants Physical [[Damage Resistance]].
 
 ## Potion Properties ##
 
@@ -8,7 +8,7 @@ An [Elixir](Elixirs) that grants [[Temporary Health]].
 
 ## Effect ##
 
-+25 [[Temporary Health]]
++30% [[Damage Resistance]]: Physical
 
 ## Benefits of Specialization ##
 

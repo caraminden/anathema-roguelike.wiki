@@ -8,7 +8,7 @@ An [Elixir](Elixirs) that improves a character's [[Movement Speed]].
 
 ## Effect ##
 
-40% increased [[Movement Speed]]
+* 40% increased [[Movement Speed]]
 
 ## Benefits of Specialization ##
 
