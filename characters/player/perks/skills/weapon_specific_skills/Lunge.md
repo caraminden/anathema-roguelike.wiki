@@ -9,7 +9,7 @@ Action Type | [[Conditions]] | [[Stimuli]] Generation |[[Endurance]] Cost
 [Physical Action](Physical Actions), [Triggered Action](Triggered Actions) | [Primary Weapon](Primary Weapon Condition):[Spear](Spears) | 50 [[Motion]] | 0
 
 ## [[Trigger]] ##
-[Triggers](Trigger) when using a [Physical](Physical Actions) [[Movement Action]] to move into [[Melee Range]] of an enemy from further than [[Melee Range]].
+[Triggers](Trigger) when using a [Physical](Physical Actions) [Movement Action](Movement Actions) to move into [[Melee Range]] of an enemy from further than [[Melee Range]].
 
 ## Effect ##
 
