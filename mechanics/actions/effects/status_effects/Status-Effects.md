@@ -6,6 +6,7 @@ Status Effects are negative [[Effects]] that can be applied to a character's ene
 * [[Slowed]]
 * [[Incapacitated]]
 * [[Frozen]]
+* [[Burning]]
 * [[Sleeping]]
 * [[Blinded]]
 * [[Deafened]]
