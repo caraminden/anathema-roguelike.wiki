@@ -7,9 +7,8 @@ Action Type | [[Conditions]] | [[Action Speed]] | [[Duration]] | [[Stimuli]] Gen
 [Magic Action](Magic Actions), [Buff Action](Buff Actions) | None | Standard | Long | 50 [[Sound]], 25 [[Motion]], and 100 [[Arcane Resonance]] | 10
 
 ## Effect ##
-
-Removes any existing [Magical](Magic Actions) [[Status Effects]] that reduce [[Movement Speed]] or cause [[Incapacitated]]
-[[Immunity]] to [Magical](Magic Actions) [[Status Effects]] that reduce [[Movement Speed]] or cause [[Incapacitated]]
+* Removes any existing [Magical](Magic Actions) [[Status Effects]] that reduce [[Movement Speed]] or cause [[Incapacitated]]
+* [[Immunity]] to [Magical](Magic Actions) [[Status Effects]] that reduce [[Movement Speed]] or cause [[Incapacitated]]
 
 ## Benefits of Specialization ##
 
