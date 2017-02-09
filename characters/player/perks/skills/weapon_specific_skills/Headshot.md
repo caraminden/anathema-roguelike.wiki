@@ -11,7 +11,6 @@ Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Genera
 
 ## Effect ##
 
-Increases [[Weapon Damage Multiplier]] by 200% + 10% per [[Bow Mastery]]
-Deal [[Weapon Damage]] to the target
-
-+10% [[Weapon Speed]] per [[Bow Mastery]]
+* Increases [[Weapon Damage Multiplier]] by 200% + 10% per [[Bow Mastery]]
+* Deal [[Weapon Damage]] to the target
+* +10% [[Weapon Speed]] per [[Bow Mastery]]
