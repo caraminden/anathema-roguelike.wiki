@@ -4,7 +4,7 @@ Training exclusively with the [Katana](Katanas) grants extra bonuses to [Attacks
 
 Action Type | [[Conditions]] | [[Stimuli]] Generation |[[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :--
-[Physical Action](Physical Actions), [Triggered Action](Triggered Actions) | [Primary Weapon](Primary Weapon Condition):[Katana](Katanas) | None | 0
+[Physical Action](Physical Actions), [Triggered Action](Triggered Actions) | [Primary Weapon](Primary Weapon Condition): [Katana](Katanas) | None | 0
 
 ## Trigger ##
 [Triggers](Trigger) when using a [Weapon Attack](Weapon Attacks) with a [Katana](Katanas).
