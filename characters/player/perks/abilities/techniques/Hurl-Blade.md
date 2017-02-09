@@ -4,7 +4,7 @@ Throw a [[Long Blade]] at the target.
 
 Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation | [[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :-- | :-- | :--
-[Physical Action](Physical Actions), [Weapon Attack](Weapon Attacks) | [[Throwing Range]] | [[Line of Sight]], [[Line of Effect]], [Target](Target Condition): Enemy, and [[Weapon Type]]: [Long Blade](Long Blades) | Standard | 80 [[Motion]] and 30 [[Sound]] | 75
+[Physical Action](Physical Actions), [Weapon Attack](Weapon Attacks) | [[Throwing Range]] | [[Line of Sight]], [[Line of Effect]], [Target](Target Condition): Enemy, [Primary Weapon](Primary Weapon Condition):[Long Blade](Long Blades) | Standard | 80 [[Motion]] and 30 [[Sound]] | 75
 
 ## Effect ##
 
