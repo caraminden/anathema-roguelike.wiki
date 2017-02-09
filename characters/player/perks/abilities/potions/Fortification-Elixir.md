@@ -1,4 +1,4 @@
-An [Elixir](Elixirs) that grants [[Damage Resistance]] to Physical [[Damage]].
+An [Elixir](Elixirs) that grants [[Damage Resistance]] to [Physical Damage](Damage Types).
 
 ## Potion Properties ##
 
