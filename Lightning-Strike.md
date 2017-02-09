@@ -9,4 +9,4 @@ Action Type | [[Conditions]] | [[Range]] | [[Action Speed]] | [[Stimuli]] Genera
 ## Effect ##
 
 * 4 Lightning [[Damage]] per [[Intelligence]]
-* 3 secondary bolts of lightning hit random locations within [[Circle]]:2 dealing the same amount of [[Damage]]
+* 3 secondary bolts of lightning hit random locations within [[Circle]]: 2 dealing the same amount of [[Damage]]
