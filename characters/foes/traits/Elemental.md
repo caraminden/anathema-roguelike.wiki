@@ -2,7 +2,7 @@
 
 Element | Effect
 :-- | :--
-Fire | 20% chance on [Weapon Attack](Weapon Attacks) to create a [[Cicle]]:1 of [[Fire]]
+Fire | 20% chance on [Weapon Attack](Weapon Attacks) to create a [[Circle]]:1 of [[Fire]]
 Cold | 10% chance on [Weapon Attack](Weapon Attacks) to [Freeze](Frozen) the target for a Short [[Duration]]
 Lightning  | 10% chance on [Weapon Attack](Weapon Attacks) to [Incapacitate](Incapacitated) the target for a Very Short [[Duration]]
 
