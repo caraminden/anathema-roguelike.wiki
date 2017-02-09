@@ -1,14 +1,14 @@
-An [Elixir](Elixirs) that grants [[Temporary Health]].
+An [Elixir](Elixirs) that grants [[Damage Resistance]] to Physical [[Damage]].
 
 ## Potion Properties ##
 
 [[Weight]] | [[Brew]] [[Action Speed]] | [[Duration]] | [[Arcane Resonance]]
 :-- | :-- | :-- | :--
-15 | 40 [[Segments]] | Short | 60
+15 | 40 [[Segments]] | Medium | 60
 
 ## Effect ##
 
-+25 [[Temporary Health]]
++30% [[Damage Resistance]]: Physical
 
 ## Benefits of Specialization ##
 
