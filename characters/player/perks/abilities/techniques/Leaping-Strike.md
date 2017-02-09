@@ -4,7 +4,7 @@ Jump to a target and perform a [Melee Attack](Melee Attacks) against it.
 
 Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation | [[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :-- | :--
-[Physical Action](Physical Actions), [Melee Attack](Melee Attacks) | 2-3 | [[Line of Sight]], [[Line of Effect]], and [Target](Target Condition): Enemy | Standard | 100 [[Motion]] and 50 [[Sound]] | 90
+[Physical Action](Physical Actions), [Melee Attack](Melee Attacks) | 2-3 | [[Line of Sight]], [[Line of Effect]], [Primary Weapon](Primary Weapon Condition): [Melee Weapon](Melee Weapons), [Target](Target Condition): Enemy | Standard | 100 [[Motion]] and 50 [[Sound]] | 90
 
 ## Effect ##
 
