@@ -8,11 +8,9 @@ Action Type | [[Conditions]] | [[Range]] | [[Action Speed]] | [[Stimuli]] Genera
 
 ## Effect ##
 
-Teleport to a random [[Location]] within [[Circle]]:3 of the targeted [[Location]].
-
-If the random [[Location]] is occupied by an enemy, that enemy takes 200 Lightning [[Damage]].
-
-Creates a Very Bright [Light Source](Light Sources) that lasts an Extremely Short [[Duration]] at the targeted [[Location]].
+* Teleport to a random [[Location]] within [[Circle]]:3 of the targeted [[Location]].
+* If the random [[Location]] is occupied by an enemy, that enemy takes 200 Lightning [[Damage]].
+* Creates a Very Bright [Light Source](Light Sources) that lasts an Extremely Short [[Duration]] at the targeted [[Location]].
 
 ## Benefits of Specialization ##
 
