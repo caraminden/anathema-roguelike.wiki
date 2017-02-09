@@ -4,26 +4,26 @@ Level | Leveling Bonus
 :-- | :--
 1 | 
 2 | +10 [[Veil]]
-3 | +1 to any [[Mastery]]
-4 | +1 to any [[Attribute]]
-5 | +1 [[Ability Specialization]]
+3 | +1 to any [Mastery](Masteries)
+4 | +1 to any [Attribute](Attributes)
+5 | +1 [Ability Specialization](Ability Specializations)
 6 | +10 [[Veil]]
-7 | +1 to any [[Mastery]]
-8 | +1 to any [[Attribute]]
-9 | +1 [[Ability Specialization]]
+7 | +1 to any [Mastery](Masteries)
+8 | +1 to any [Attribute](Attributes)
+9 | +1 [Ability Specialization](Ability Specializations)
 10 | +10 [[Veil]]
-11 | +1 to any [[Mastery]]
-12 | +1 to any [[Attribute]]
-13 | +1 [[Ability Specialization]]
+11 | +1 to any [Mastery](Masteries)
+12 | +1 to any [Attribute](Attributes)
+13 | +1 [Ability Specialization](Ability Specializations)
 14 | +10 [[Veil]]
-15 | +1 to any [[Mastery]]
-16 | +1 to any [[Attribute]]
-17 | +1 [[Ability Specialization]]
+15 | +1 to any [Mastery](Masteries)
+16 | +1 to any [Attribute](Attributes)
+17 | +1 [Ability Specialization](Ability Specializations)
 18 | +10 [[Veil]]
-19 | +1 to any [[Mastery]]
-20 | +1 to any [[Attribute]]
-21 | +1 [[Ability Specialization]]
+19 | +1 to any [Mastery](Masteries)
+20 | +1 to any [Attribute](Attributes)
+21 | +1 [Ability Specialization](Ability Specializations)
 22 | +10 [[Veil]]
-23 | +1 to any [[Mastery]]
-24 | +1 to any [[Attribute]]
-25 | +1 to any [[Attribute]], +1 to any [[Mastery]], and +1 [[Ability Specialization]]
+23 | +1 to any [Mastery](Masteries)
+24 | +1 to any [Attribute](Attributes)
+25 | +1 to any [Attribute](Attributes), +1 to any [Mastery](Masteries), and +1 [Ability Specialization](Ability Specializations)
