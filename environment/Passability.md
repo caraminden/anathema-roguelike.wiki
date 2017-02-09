@@ -1,1 +1,1 @@
-Passable [Locations](Location) do not block [[Line of Effect]].
+Characters can move to Passable [Locations](Location), and those [Locations](Location) do not block [[Line of Effect]].
