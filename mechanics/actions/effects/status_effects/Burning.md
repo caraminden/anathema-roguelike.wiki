@@ -1,0 +1,1 @@
+Burning deals 5 Fire [[Damage]] every [Segment](Segments) 
