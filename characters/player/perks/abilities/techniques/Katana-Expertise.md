@@ -6,14 +6,14 @@ Action Type | [[Conditions]] | [[Stimuli]] Generation |[[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :--
 [Physical Action](Physical Actions), [Triggered Action](Triggered Actions) | [Primary Weapon](Primary Weapon Condition):[Katana](Katanas) | None | 0
 
-## [[Trigger]] ##
+## Trigger ##
 [Triggers](Trigger) when using a [Weapon Attack](Weapon Attacks) with a [Katana](Katanas).
 
 ## Effect ##
 
-+50% [[Weapon Damage Multiplier]] 
-+10% [[Attenuation]]
-+10% [[Concealment]]
+* +50% [[Weapon Damage Multiplier]] 
+* +10% [[Attenuation]]
+* +10% [[Concealment]]
 
 ## Benefits of Specialization ##
 
