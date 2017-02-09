@@ -2,7 +2,7 @@ Imbued Traits are [[Traits]] granted to [[Zealots]] and [[Champions]] by their [
 
 These magical [[Traits]] are not known to the [[Player]] until [Identified](Identify).
 
-## List of Imbued Traits ##
+## List of Potential Imbued Traits ##
 
 * [[Resistant]]
 * [[Extraordinary]]
