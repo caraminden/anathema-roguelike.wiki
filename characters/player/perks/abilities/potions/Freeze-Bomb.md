@@ -4,11 +4,11 @@ A [Bomb](Bombs) that explodes, [Freezing](Frozen) everything in its path.
 
 [[Weight]] | [[Brew]] [[Action Speed]] | [[Duration]] | [[Arcane Resonance]]
 :-- | :-- | :-- | :--
-10 | 30 [[Segments]] | Instant | 50
+10 | 30 [[Segments]] | Short| 50
 
 ## Effect ##
 
-Applies [[Frozen]] for a Short [[Duration]] to everything in [[Burst]]:1.
+[[Frozen]] to everything in [[Burst]]:1.
 
 Creates 100 [[Sound]] at the targeted [[Location]].
 
