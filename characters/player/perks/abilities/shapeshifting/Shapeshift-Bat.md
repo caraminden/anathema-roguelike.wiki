@@ -8,15 +8,14 @@ Action Type | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation | [[End
 
 ## Effect ##
 
-Gain Bat form
-
-Being in Bat form grants [[Flying]], and replaces the following [[Statisticts]]
+* Gain Bat form
+* +10 [[Hearing]]
+* Characters in Bat form have no attack, but are so small they can move into [Locations](Location) that are already occupied by their enemies.
+* Being in Bat form grants [[Flying]], and replaces the following [[Statisticts]]
 
 [[Agility]] | [[Strength]] | [[Constitution]] | [[Concealment]] | [[Attenuation]]
 :-- | :-- | :-- | :-- | :--
 10 | 3 | 3 | 75 | 75
-
-Characters in Bat form have no attack, but are so small they can move into [Locations](Location) that are already occupied by their enemies.
 
 ## Benefits of Specialization ##
 
