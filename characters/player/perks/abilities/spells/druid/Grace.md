@@ -14,6 +14,6 @@ Action Type | [[Conditions]] | [[Action Speed]] | [[Duration]] | [[Stimuli]] Gen
 
 [Specialization](Abilitiy Specializations) Level | Benefit
 :-- | :--
-1 | +2 [Agility], +20 [[Arcane Resonance]]
-2 | +3 [Agility], +30 [[Arcane Resonance]]
-3 | +4 [Agility], +40 [[Arcane Resonance]]
+1 | +2 [[Agility]], +20 [[Arcane Resonance]]
+2 | +3 [[Agility]], +30 [[Arcane Resonance]]
+3 | +4 [[Agility]], +40 [[Arcane Resonance]]
