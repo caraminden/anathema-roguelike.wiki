@@ -1,4 +1,4 @@
-Knockout Gas is a [[Gas]] that has a chance to apply the [[Sleeping]] [Status Effect](Status Effects).
+Knockout Gas is a [Gas](Gases) that has a chance to apply the [[Sleeping]] [Status Effect](Status Effects).
 
 ## Gas Properties ##
 

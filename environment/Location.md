@@ -2,7 +2,7 @@ A Location is a specific point in an [[Environment]], every character's position
 
 Locations all have a [[Terrain]] and may also contain one or more [[Features]].
 
-A Location's [[Terrain]] and [[Features]] determine its [[Opacity]], [[Damping]], and if the Location is [[Passable]].
+A Location's [[Terrain]] and [[Features]] determine its [[Opacity]], [[Damping]], and if the Location is [Passable](Passability).
 
 ## List of Terrains ##
 * [Wall](Walls)
@@ -10,12 +10,12 @@ A Location's [[Terrain]] and [[Features]] determine its [[Opacity]], [[Damping]]
 
 ## List of Features ##
 * [[Door]]
-* [[Container]]
-* [[Trap]]
-* [[Water]]
-* [[Smoke]]
-* [[Gas]]
-* [[Fire]]
-* [[Tar]]
 * [[Mud]]
+* [[Ice]]
 * [[Bush]]
+* [[Tar]]
+* [[Gases]]
+* [[Water]]
+* [[Foxfire]]
+* [[Treasure Chest]]
+* [[Traps]]
