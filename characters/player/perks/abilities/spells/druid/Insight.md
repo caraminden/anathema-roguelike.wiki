@@ -8,12 +8,12 @@ Action Type | [[Conditions]] | [[Action Speed]] | [[Duration]] | [[Stimuli]] Gen
 
 ## Effect ##
 
-+5 [Intelligence]
++5 [[Intelligence]]
 
 ## Benefits of Specialization ##
 
 [Specialization](Abilitiy Specializations) Level | Benefit
 :-- | :--
-1 | +2 [Intelligence], +20 [[Arcane Resonance]]
-2 | +3 [Intelligence], +30 [[Arcane Resonance]]
-3 | +4 [Intelligence], +40 [[Arcane Resonance]]
+1 | +2 [[Intelligence]], +20 [[Arcane Resonance]]
+2 | +3 [[Intelligence]], +30 [[Arcane Resonance]]
+3 | +4 [[Intelligence]], +40 [[Arcane Resonance]]
