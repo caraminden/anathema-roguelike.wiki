@@ -8,5 +8,5 @@ Action Type | [[Conditions]] | [[Range]] | [[Action Speed]] | [[Stimuli]] Genera
 
 ## Effect ##
 
-3 Fire [[Damage]] per [[Intelligence]] in [[Circle]]:1
-Creates [[Fire]] in [[Circle]]:1
+* 3 Fire [[Damage]] per [[Intelligence]] in [[Circle]]:1
+* Creates [[Fire]] in [[Circle]]:1
