@@ -1,4 +1,4 @@
-Jump to a target and perform a [[Melee Attack]] against it.
+Jump to a target and perform a [Melee Attack](Melee Attacks) against it.
 
 ## Action Properties ##
 
