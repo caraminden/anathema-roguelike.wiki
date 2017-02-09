@@ -1,6 +1,6 @@
 Ifriti are represented by the letter "I"
 
-## [[Traits]] ##
+## Traits ##
 
 * [[Supernatural]]: [[Intelligence]]
 * [[Elemental]]: Fire
