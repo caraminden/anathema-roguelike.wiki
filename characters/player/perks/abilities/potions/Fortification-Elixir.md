@@ -4,7 +4,7 @@ An [Elixir](Elixirs) that grants [[Temporary Health]].
 
 [[Weight]] | [[Brew]] [[Action Speed]] | [[Duration]] | [[Arcane Resonance]]
 :-- | :-- | :-- | :--
-15 | 40 [[Segments]] | Medium | 60
+15 | 40 [[Segments]] | Short | 60
 
 ## Effect ##
 
