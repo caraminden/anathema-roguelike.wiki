@@ -8,7 +8,7 @@ Action Type | [[Conditions]] | [[Action Speed]] | [[Duration]] | [[Stimuli]] Gen
 
 ## Effect ##
 
-+5 [Agility]
++5 [[Agility]]
 
 ## Benefits of Specialization ##
 
