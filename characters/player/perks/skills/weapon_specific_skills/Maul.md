@@ -10,5 +10,4 @@ Action Type | [[Conditions]] | [[Stimuli]] Generation | [[Endurance]] Cost
 [Physical Action](Physical Actions), [Triggered Action](Triggered Actions) | [Shapeshift: Bear](Shapeshift Bear) Form | 100 [[Sound]] and 100 [[Motion]] | 10
 
 ## Effect ##
-
-Increases [[Bonus Weapon Damage]] by 20 + 5 per [[Shapeshifting Mastery]]
+* Increases [[Bonus Weapon Damage]] by 20 + 5 per [[Shapeshifting Mastery]]
