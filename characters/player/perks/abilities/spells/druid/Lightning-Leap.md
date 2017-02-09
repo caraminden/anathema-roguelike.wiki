@@ -8,7 +8,7 @@ Action Type | [[Conditions]] | [[Range]] | [[Action Speed]] | [[Stimuli]] Genera
 
 ## Effect ##
 
-* Teleport to a random [[Location]] within [[Circle]]:3 of the targeted [[Location]].
+* Teleport to a random [[Location]] within [[Circle]]: 3 of the targeted [[Location]].
 * If the random [[Location]] is occupied by an enemy, that enemy takes 200 Lightning [[Damage]].
 * Creates a Very Bright [Light Source](Light Sources) that lasts an Extremely Short [[Duration]] at the targeted [[Location]].
 
@@ -16,6 +16,6 @@ Action Type | [[Conditions]] | [[Range]] | [[Action Speed]] | [[Stimuli]] Genera
 
 [Specialization](Abilitiy Specializations) Level | Benefit
 :-- | :--
-1 | Reduces the [[Area of Effect]] to [[Burst]]:3, +30 [[Arcane Resonance]]
-2 | Reduces the [[Area of Effect]] to [[Circle]]:2, +40 [[Arcane Resonance]]
-3 | Reduces the [[Area of Effect]] to [[Circle]]:1, +50 [[Arcane Resonance]]
+1 | Reduces the [[Area of Effect]] to [[Burst]]: 3, +30 [[Arcane Resonance]]
+2 | Reduces the [[Area of Effect]] to [[Circle]]: 2, +40 [[Arcane Resonance]]
+3 | Reduces the [[Area of Effect]] to [[Circle]]: 1, +50 [[Arcane Resonance]]
