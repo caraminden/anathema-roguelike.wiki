@@ -7,7 +7,6 @@ A Location's [[Terrain]] and [[Features]] determine its [[Opacity]], [[Damping]]
 ## List of Terrains ##
 * [Wall](Walls)
 * [[Ground]]
-* [[Tree]]
 
 ## List of Features ##
 * [[Door]]
