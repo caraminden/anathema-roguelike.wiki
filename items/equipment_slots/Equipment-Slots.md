@@ -1,4 +1,4 @@
-Equipment Slots are the places a character can [Equip Items](Equip Item) to. Each slot has a specific type of [[Item]] that can be [Equipped](Equip Item) to it.
+Equipment Slots are the places a character can [Equip Items](Equip Item) to. Each slot has a specific type of [Item](Items) that can be [Equipped](Equip Item) to it.
 
 ## List of Equipment Slots ##
 
