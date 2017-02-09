@@ -8,7 +8,7 @@ Action Type | [[Conditions]] | [[Range]] | [[Action Speed]] | [[Duration]] | [[S
 
 ## Effect ##
 
-[[Frozen]]
+* [[Frozen]]
 
 ## Benefits of Specialization ##
 
