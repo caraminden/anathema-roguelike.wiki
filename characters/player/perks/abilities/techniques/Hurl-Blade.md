@@ -1,4 +1,4 @@
-Throw a [[Long Blade]] at the target.
+Throw a [Long Blade](Long Blades) at the target.
 
 ## Action Properties ##
 
