@@ -1,6 +1,6 @@
 ## Description ##
 
-You can unlock [[Doors]] with tools instead of [[Kicking]] them down.
+You can unlock [Doors](Door) with tools instead of [Kicking](Kick) them down.
 
 ## Action Properties ##
 
