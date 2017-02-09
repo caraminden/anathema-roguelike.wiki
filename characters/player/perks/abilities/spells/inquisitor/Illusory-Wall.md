@@ -1,4 +1,4 @@
-Creates an illusion of a [[Wall]] at a remote [[Location]].
+Creates an illusion of a [Wall](Walls) at a remote [[Location]].
 
 ## Action Properties ##
 
