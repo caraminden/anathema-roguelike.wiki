@@ -1,4 +1,4 @@
-Affinity with Nature grants supernaturally improved [[Vision]]
+Affinity with nature grants supernaturally improved [[Vision]]
 
 ## Effect ##
 
