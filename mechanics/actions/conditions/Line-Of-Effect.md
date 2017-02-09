@@ -1,1 +1,1 @@
-A [Targeted Action](Targeted Actions) with the Line of Effect [[Condition]] can only be used by a character if it has a completely unobstructed straight line path to the target.
+A [Targeted Action](Targeted Actions) with the Line of Effect [Condition](Conditions) can only be used by a character if it has a completely unobstructed straight line path to the target.
