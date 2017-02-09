@@ -7,5 +7,4 @@ Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Genera
 [Physical Action](Physical Actions), [Targeted Action](Targeted Actions) | Very Short | [[Line of Sight]], [[Line of Effect]], and Target: Locked [[Door]] | Very Slow | 35 [[Sound]]
 
 ## Effect ##
-
-Has a 25% + 5% per point of [[Strength]] to shatter the targeted [[Door]] removing the [[Door]] while generating 150 [[Sound]] at the [[Location]] where the [[Door]] used to be.
+* Has a 25% + 5% per point of [[Strength]] to shatter the targeted [[Door]] removing the [[Door]] while generating 150 [[Sound]] at the [[Location]] where the [[Door]] used to be.
