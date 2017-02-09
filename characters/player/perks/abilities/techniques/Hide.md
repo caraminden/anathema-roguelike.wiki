@@ -14,6 +14,6 @@ Grants an additional 5% increased [[Concealment]] for each adjacent fully [Opaqu
 
 [Specialization](Abilitiy Specializations) Level | Benefit
 :-- | :--
-1 | +1% increased [[Concealment]] for each adjacent opaque [Wall](Walls)
-2 | +1% increased [[Concealment]] for each adjacent opaque [Wall](Walls)
+1 | +1% increased [[Concealment]] for each adjacent [Opaque](Opacity) [Wall](Walls)
+2 | +1% increased [[Concealment]] for each adjacent [Opaque](Opacity) [Wall](Walls)
 3 | +10% increased [[Concealment]]

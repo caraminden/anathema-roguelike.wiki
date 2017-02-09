@@ -1,6 +1,6 @@
 Hobbits are represented by the letter "h"
 
-## [[Traits]] ##
+## Traits ##
 
 * [[Elusive]]: [[Concealment]]
 * [[Elusive]]: [[Attenuation]]
