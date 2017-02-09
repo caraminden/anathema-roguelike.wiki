@@ -7,10 +7,8 @@ Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Genera
 [Physical Action](Physical Actions), [Melee Attack](Melee Attacks) | 2-3 | [[Line of Sight]], [[Line of Effect]], [Primary Weapon](Primary Weapon Condition): [Melee Weapon](Melee Weapons), [Target](Target Condition): Enemy | Standard | 100 [[Motion]] and 50 [[Sound]] | 90
 
 ## Effect ##
-
-Move to the [[Location]] adjacent to the target along the path taken to get to the target
-
-Deal [[Weapon Damage]] to the target
+* Move to the [[Location]] adjacent to the target along the path taken to get to the target
+* Deal [[Weapon Damage]] to the target
 
 ## Benefits of Specialization ##
 
