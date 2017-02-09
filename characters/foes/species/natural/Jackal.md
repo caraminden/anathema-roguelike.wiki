@@ -8,5 +8,5 @@ Jackals are represented by the letter "j"
 
 ## Restricted [[Corruptions]] ##
 
-* [[Zealot]]
-* [[Champion]]
+* [Zealot](Zealots)
+* [Champion](Champions)
