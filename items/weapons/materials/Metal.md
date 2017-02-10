@@ -1,6 +1,6 @@
 Metals are [Materials](Weapon Materials) used to make [[Melee Weapons]] and [[Throwing Weapons]].
 
-## List of Metal ##
+## List of Metals ##
 
 * [[Bronze]]
 * [Cold Iron](Cold Iron Weapons)
