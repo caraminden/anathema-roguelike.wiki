@@ -8,4 +8,4 @@ Mummies are represented by the letter "m"
 
 ## Restricted [[Corruptions]] ##
 
-* [Zealot](Zealots)
+* [Champion](Champions)
