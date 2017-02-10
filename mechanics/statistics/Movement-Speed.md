@@ -1,1 +1,1 @@
-Movement Speed is a [[Statistic]] that increases the speed of [Walking](Walk) and [Running](Run) and any other [[Actions]] that are both [[Physical Actions]] and [[Movement Actions]].
+Movement Speed is a [Statistic](Statistics) that increases the speed of [Walking](Walk) and [Running](Run) and any other [[Actions]] that are both [[Physical Actions]] and [[Movement Actions]].
