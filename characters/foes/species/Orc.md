@@ -1,6 +1,6 @@
 Orcs are represented by the letter "o"
 
-## [[Traits]] ##
+## Traits ##
 
 * [[Supernatural]]: [[Strength]]
 * [[Extraordinary]]: [[Hearing]]
