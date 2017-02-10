@@ -4,7 +4,7 @@ Condense the shadows in the area around the caster reducing the [[Sound]] genera
 
 Action Type | [[Conditions]] | [[Area of Effect]] | [[Action Speed]] | [[Duration]] | [[Stimuli]] Generation | [[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :-- | :--
-[Magic Action](Magic Actions), [Aura Action](Aura Actions) | None | [[Circle]]:4 | Standard | Long | 50 [[Sound]], 25 [[Motion]], and 50 [[Arcane Resonance]] | 10
+[Magic Action](Magic Actions), [Aura Action](Aura Actions) | None | [[Circle]]: 4 | Standard | Long | 50 [[Sound]], 25 [[Motion]], and 50 [[Arcane Resonance]] | 10
 
 ## Effect ##
 
