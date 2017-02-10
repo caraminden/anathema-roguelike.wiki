@@ -6,4 +6,4 @@ Low Light Vision only works for [Location](Locations) with less than 0.5 [[Light
 
 A character with 20% Low Light Vision would perceive a [[Location]] with 0.2 [[Light]] as though it had 0.24 [[Light]].
 
-A character with 20% Low Light Vision would still perceive a [[Location]] with 0.5 [[Light]] as though it had 0.5 [[Light]].
+A character with 20% Low Light Vision would still perceive a [[Location]] with 0.6 [[Light]] as though it had 0.6 [[Light]].
