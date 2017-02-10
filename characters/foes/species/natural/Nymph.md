@@ -1,6 +1,6 @@
 Nymph are represented by the letter "n"
 
-## [[Traits]] ##
+## Traits ##
 
 * [[Supernatural]]: [[Agility]]
 * [[Extraordinary]]: [[Sense Magic]]
