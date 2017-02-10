@@ -1,6 +1,6 @@
 Mummies are represented by the letter "m"
 
-## [[Traits]] ##
+## Traits ##
 
 * [[Beast]]
 * [[Venting]]: [[Caustic Gas]]
