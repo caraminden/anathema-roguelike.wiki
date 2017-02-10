@@ -11,9 +11,3 @@ Every odd point of Perception increases a character's [[Hearing]] by 1
 ## Identify Corruption ##
 
 Each point of Perception grants +1% chance to [[Identify]] enemy [[Corruptions]]
-
-## Skills Improved by Perception ##
-
-* [[Attunement]]
-* [[Keen Hearing]]
-* [[Eagle Eye]]
