@@ -8,12 +8,12 @@ Action Type | [[Conditions]] | [[Action Speed]] | [[Duration]] | [[Stimuli]] Gen
 
 ## Effect ##
 
-+5 [Strength]
++5 [[Strength]]
 
 ## Benefits of Specialization ##
 
 [Specialization](Abilitiy Specializations) Level | Benefit
 :-- | :--
-1 | +2 [Strength], +20 [[Arcane Resonance]]
-2 | +3 [Strength], +30 [[Arcane Resonance]]
-3 | +4 [Strength], +40 [[Arcane Resonance]]
+1 | +2 [[Strength]], +20 [[Arcane Resonance]]
+2 | +3 [[Strength]], +30 [[Arcane Resonance]]
+3 | +4 [[Strength]], +40 [[Arcane Resonance]]
