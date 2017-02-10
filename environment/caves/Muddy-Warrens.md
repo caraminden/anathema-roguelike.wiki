@@ -1,1 +1,1 @@
-Muddy Warrens are a type of [[Cave]] made from [[Dirt]] and with [[Mud]] covering most of the [[Floor]].
+Muddy Warrens are a type of [Cave](Caves) made from [[Dirt]] and with [[Mud]] covering most of the [[Ground]].
