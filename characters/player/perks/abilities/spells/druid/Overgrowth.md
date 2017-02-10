@@ -7,8 +7,7 @@ Action Type | [[Conditions]] | [[Range]] | [[Action Speed]] | [[Duration]] | [[S
 [Magic Action](Magic Actions), [Targeted Action](Targeted Actions), [Buff Action](Buff Actions) | None | Point Blank | Standard | Long | 50 [[Sound]], 25 [[Motion]], and 60 [[Arcane Resonance]] | 10
 
 ## Effect ##
-
-For each [[Location]] in [[Cone]]:2 there is a 40% chance to generate a [[Bush]]
+* For each [[Location]] in [[Cone]]: 2 there is a 40% chance to generate a [[Bush]]
 
 ## Benefits of Specialization ##
 
