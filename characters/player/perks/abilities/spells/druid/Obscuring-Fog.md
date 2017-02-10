@@ -13,6 +13,6 @@ Action Type | [[Conditions]] | [[Range]] | [[Action Speed]] | [[Duration]] | [[S
 
 [Specialization](Abilitiy Specializations) Level | Benefit
 :-- | :--
-1 | Increased [[Area of Effect]] to [[Circle]]:2, +20 [[Arcane Resonance]]
-2 | Increased [[Area of Effect]] to [[Burst]]:3, +20 [[Arcane Resonance]]
-3 | Increased [[Area of Effect]] to [[Circle]]:3, +20 [[Arcane Resonance]]
+1 | Increased [[Area of Effect]] to [[Circle]]: 2, +20 [[Arcane Resonance]]
+2 | Increased [[Area of Effect]] to [[Burst]]: 3, +20 [[Arcane Resonance]]
+3 | Increased [[Area of Effect]] to [[Circle]]: 3, +20 [[Arcane Resonance]]
