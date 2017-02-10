@@ -12,4 +12,4 @@ Phantasms are represented by the letter "p"
 ## Restricted [[Corruptions]] ##
 
 * [Zealot](Zealots)
-* [[Champion]]
+* [Champion](Champions)

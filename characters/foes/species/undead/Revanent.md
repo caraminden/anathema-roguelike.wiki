@@ -11,4 +11,4 @@ Revanents are represented by the letter "r"
 
 ## Restricted [[Corruptions]] ##
 
-* [[Champion]]
+* [Champion](Champions)

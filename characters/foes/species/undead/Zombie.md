@@ -11,4 +11,4 @@ Zombies are represented by the letter "z"
 
 ## Restricted [[Corruptions]] ##
 
-* [[Champion]]
+* [Champion](Champions)
