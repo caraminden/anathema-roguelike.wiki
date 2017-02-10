@@ -7,8 +7,7 @@ Action Type | [[Conditions]] | [[Range]] | [[Action Speed]] | [[Duration]] | [[S
 [Magic Action](Magic Actions), [Targeted Action](Targeted Actions), [Buff Action](Buff Actions) | None | Point Blank | Standard | Long | 50 [[Sound]], 25 [[Motion]], and 90 [[Arcane Resonance]] | 10
 
 ## Effect ##
-
-Creates [[Fog]] in [[Burst]]:2
+* Creates [[Fog]] in [[Burst]]: 2
 
 ## Benefits of Specialization ##
 
