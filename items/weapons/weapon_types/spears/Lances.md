@@ -4,10 +4,10 @@ Lances are the heaviest type of [Spear](Spears).
 
 Weapon | [Base Speed](Base Weapon Speed) | [Base Damage](Base Weapon Damage) | [Weight](Weapon Weight)
 :-- | :-- | :-- | :--
-Bronze [Lance](Lances) | 2.25 | 17.5 | 8
-Cold Iron [Lance](Lances) | 2.25 | 26.25 | 4
-Iron [Lance](Lances) | 2.25 | 26.25 | 8
-Steel [Lance](Lances) | 2.25 | 26.25 | 12
-Mithril [Lance](Lances) | 2.25 | 35 | 2.4
-Adamantine [Lance](Lances) | 2.25 | 35 | 8
-Iridium [Lance](Lances) | 2.25 | 35 | 16
+[[Bronze]] Lance | 2.25 | 17.5 | 8
+[Cold Iron](Cold Iron Weapons) Lance | 2.25 | 26.25 | 4
+[[Iron]] Lance | 2.25 | 26.25 | 8
+[[Steel]] Lance | 2.25 | 26.25 | 12
+[Mithril](Mithril Armors) Lance | 2.25 | 35 | 2.4
+[[Adamantine]] Lance | 2.25 | 35 | 8
+[[Iridium]] Lance | 2.25 | 35 | 16

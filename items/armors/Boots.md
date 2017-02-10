@@ -16,5 +16,5 @@ The [[Statistics]] of a particular pair of Boots depends heavily on the [Materia
 [[Blacksteel]] Boots | 20 | 20 | -20 | 7
 [[Shadoweave]] Boots | 35 | 0 | 15 | 2
 [[Silenai Crystal]] Boots | 8 | 0 | 60 | 4
-[[Mithril]] Boots | -20 | 20 | 20 | 2
+[Mithril](Mithril Armors) Boots | -20 | 20 | 20 | 2
 [[Mageplate]] Boots | -15 | 35 | -15 | 7

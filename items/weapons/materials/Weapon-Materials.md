@@ -7,7 +7,7 @@ Weapons can be crafted using many different Materials, Materials affect the [Wei
     * [Cold Iron](Cold Iron Weapons)
     * [[Iron]]
     * [[Steel]]
-    * [[Mithril]]
+    * [Mithril](Mithril Armors)
     * [[Adamantine]]
     * [[Iridium]]
 * [[Wood]] Weapon Materials

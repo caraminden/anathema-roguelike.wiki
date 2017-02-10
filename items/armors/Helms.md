@@ -16,5 +16,5 @@ The [[Statistics]] of a particular Helm depends heavily on the [Material](Materi
 [[Blacksteel]] Helm | 15 | 35 | -8 | 5
 [[Shadoweave]] Helm | 25 | 0 | 5 | 1
 [[Silenai Crystal]] Helm | 5 | 0 | 30 | 3
-[[Mithril]] Helm | -15 | 25 | 10 | 1
+[Mithril](Mithril Armors) Helm | -15 | 25 | 10 | 1
 [[Mageplate]] Helm | -10 | 60 | -5 | 5

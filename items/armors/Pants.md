@@ -16,5 +16,5 @@ The [[Statistics]] of a particular pair of Pants depends heavily on the [Materia
 [[Blacksteel]] Pants | 20 | 25 | -10 | 7
 [[Shadoweave]] Pants | 35 | 0 | 10 | 2
 [[Silenai Crystal]] Pants | 8 | 0 | 45 | 4
-[[Mithril]] Pants | -20 | 25 | 15 | 2
+[Mithril](Mithril Armors) Pants | -20 | 25 | 15 | 2
 [[Mageplate]] Pants | -15 | 40 | -8 | 7

@@ -4,10 +4,10 @@ Rapiers are the lightest type of [Long Blade](Long Blades).
 
 Weapon | [Base Speed](Base Weapon Speed) | [Base Damage](Base Weapon Damage) | [Weight](Weapon Weight)
 :-- | :-- | :-- | :--
-Bronze [Rapier](Rapiers) | 0.75 | 10 | 2
-Cold Iron [Rapier](Rapiers) | 0.75 | 15 | 1
-Iron [Rapier](Rapiers) | 0.75 | 15 | 2
-Steel [Rapier](Rapiers) | 0.75 | 15 | 3
-Mithril [Rapier](Rapiers) | 0.75 | 20 | 0.6
-Adamantine [Rapier](Rapiers) | 0.75 | 20 | 2
-Iridium [Rapier](Rapiers) | 0.75 | 20 | 4
+[[Bronze]] Rapier | 0.75 | 10 | 2
+[Cold Iron](Cold Iron Weapons) Rapier | 0.75 | 15 | 1
+[[Iron]] Rapier | 0.75 | 15 | 2
+[[Steel]] Rapier | 0.75 | 15 | 3
+[Mithril](Mithril Armors) Rapier | 0.75 | 20 | 0.6
+[[Adamantine]] Rapier | 0.75 | 20 | 2
+[[Iridium]] Rapier | 0.75 | 20 | 4

@@ -6,6 +6,6 @@
 * [Cold Iron](Cold Iron Weapons)
 * [[Iron]]
 * [[Steel]]
-* [[Mithril]]
+* [Mithril](Mithril Armors)
 * [[Adamantine]]
 * [[Iridium]]
