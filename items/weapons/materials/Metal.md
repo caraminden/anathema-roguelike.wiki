@@ -1,6 +1,6 @@
-[[Melee Weapons]] and [[Throwing Weapons]] are made of Metal.
+Metals are [Materials](Weapon Materials) used to make [[Melee Weapons]] and [[Throwing Weapons]].
 
-## List of Metal [Materials](Weapon Materials) ##
+## List of Metal ##
 
 * [[Bronze]]
 * [Cold Iron](Cold Iron Weapons)
