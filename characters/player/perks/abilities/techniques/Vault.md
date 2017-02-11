@@ -7,8 +7,7 @@ Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Genera
 [Physical Action](Physical Actions), [Targeted Action](Targeted Actions) | Medium | [[Line of Sight]] and [[Line of Effect]]: Ignores Enemies | Quick | 100 [[Motion]] and 20 [[Sound]] | 75
 
 ## Effect ##
-
-Move to the targeted [[Location]].
+* Move to the targeted [[Location]].
 
 ## Benefits of Specialization ##
 
