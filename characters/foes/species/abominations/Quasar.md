@@ -1,6 +1,6 @@
 Quasars are represented by the letter "Q"
 
-## [[Traits]] ##
+## Traits ##
 
 * [[Beast]]
 * [[Winged]]
