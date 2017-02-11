@@ -1,6 +1,6 @@
 Bears are represented by the letter "b"
 
-## [[Traits]] ##
+## Traits ##
 
 * [[Beast]]
 * [[Supernatural]]: [[Strength]]
