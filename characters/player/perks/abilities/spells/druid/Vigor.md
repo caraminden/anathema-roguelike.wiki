@@ -8,12 +8,12 @@ Action Type | [[Conditions]] | [[Action Speed]] | [[Duration]] | [[Stimuli]] Gen
 
 ## Effect ##
 
-+5 [Constitution]
++5 [[Constitution]]
 
 ## Benefits of Specialization ##
 
 [Specialization](Ability Specializations) Level | Benefit
 :-- | :--
-1 | +2 [Constitution], +20 [[Arcane Resonance]]
-2 | +3 [Constitution], +30 [[Arcane Resonance]]
-3 | +4 [Constitution], +40 [[Arcane Resonance]]
+1 | +2 [[Constitution]], +20 [[Arcane Resonance]]
+2 | +3 [[Constitution]], +30 [[Arcane Resonance]]
+3 | +4 [[Constitution]], +40 [[Arcane Resonance]]
