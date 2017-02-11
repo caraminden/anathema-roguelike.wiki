@@ -1,4 +1,4 @@
-Black Shadoweave woven with a supernatural material named Shadoweave that absorbs light, but is transparent to magical energies and does very little to [[Attenuate]] your [[Sound]] generation
+Black Shadoweave woven with a supernatural material named Shadoweave that absorbs light, but is transparent to magical energies and does very little to [Attenuate](Attenuation) your [[Sound]] generation
 
 ## List of Shadoweave Armors ##
 
