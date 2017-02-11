@@ -7,5 +7,4 @@ Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Genera
 [Movement Action](Movement Actions), [Physical Action](Physical Actions), [Targeted Action](Targeted Actions) | Very Short | [[Line of Effect]] | Standard | 30 [[Motion]] and 20 [[Sound]] | 5
 
 ## Effect ##
-
-Move to the targeted [[Location]].
+* Move to the targeted [[Location]].
