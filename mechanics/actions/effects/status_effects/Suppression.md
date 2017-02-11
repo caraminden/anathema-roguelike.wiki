@@ -1,4 +1,4 @@
-Suppression decreases a characters ability to use a [[Sense]], Suppression of specific [[Senses]] can be [Resisted](Suppression Resistance) by certain [[Buffs]].
+Suppression decreases a characters ability to use a [Sense](Senses), Suppression of specific [[Senses]] can be [Resisted](Suppression Resistance) by certain [[Buffs]].
 
 If Suppression of a [Sense](Senses) is at or above 100% that [Sense](Senses) is rendered completely unusable.
 
