@@ -1,6 +1,6 @@
 Unicorns are represented by the letter "U"
 
-## [[Traits]] ##
+## Traits ##
 
 * [[Beast]]
 * [[Empowered]]: +100% [[Movement Speed]] 
