@@ -2,4 +2,4 @@ Unarmed is a type of [Natural Weapon](Natural Weapons) which represents attackin
 
 [Base Speed](Base Weapon Speed) | [Base Damage](Base Weapon Damage) | [Weight](Weapon Weight)
 :-- | :-- | :--
-1 | 10 + character [[Level]] | 2
+1 | 10 + character [Level](Levels) | 2
