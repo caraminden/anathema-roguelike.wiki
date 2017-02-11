@@ -1,6 +1,6 @@
 Zombies are represented by the letter "z"
 
-## [[Traits]] ##
+## Traits ##
 
 * [[Beast]]
 * [[Supernatural]]: [[Strength]]
