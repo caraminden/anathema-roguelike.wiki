@@ -1,4 +1,4 @@
-Shapeshifting is a category of [[Perks]] that allow the user to take on the physical form of an animal, each different form has special [[Stats]] and [[Abilities]] that it grants. Shapeshifting is granted only to [Druids](Druid).
+Shapeshifting is a category of [[Perks]] that allow the user to take on the physical form of an animal, each different form has special [[Statistics]] and [[Abilities]] that it grants. Shapeshifting is granted only to [Druids](Druid).
 
 It is impossible to Shapeshift when [[Fatigued]]
 
