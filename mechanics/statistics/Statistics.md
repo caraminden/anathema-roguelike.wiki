@@ -21,6 +21,6 @@ Armor Statistics
     * [[Sense Magic]]
 * [[Weapon Damage]]
     * [[Accuracy]]
-    * [[Static Weapon Damage]]
-    * [[Multiplicative Weapon Damage]]
+    * [[Bonus Weapon Damage]]
+    * [[Weapon Damage Multiplier]]
 * [[Weapon Speed]]
