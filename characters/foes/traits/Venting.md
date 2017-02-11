@@ -1,1 +1,1 @@
-[[Foes]] with the Venting [Trait](Traits) are constantly emitting a specified [Gas] in a [[Circle]]:1 around them and gain [[Immunity]] to the [[Effects]] of that [Gas](Gases).
+[[Foes]] with the Venting [Trait](Traits) are constantly emitting a specified [Gas](Gases) in a [[Circle]]: 1 around them and gain [[Immunity]] to the [[Effects]] of that [Gas](Gases).
