@@ -1,4 +1,4 @@
-Vision is a statistic that improves your ability to [[Detect]] [[Visible]] and [[Partially Concealed]] enemies, it is improved by a character's [[Perception]] and can also be increased by certain [[Perks]] and some [[Magic Items]].
+Vision is a statistic that improves your ability to [Detect](Detection) [[Visible]] and [[Partially Concealed]] enemies, it is improved by a character's [[Perception]] and can also be increased by certain [[Perks]] and some [Enchanted](Enchantments) [[Items]].
 
 ## Properties of Vision ##
 
