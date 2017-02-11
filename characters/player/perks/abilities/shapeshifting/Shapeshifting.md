@@ -11,6 +11,6 @@ While in a Shapeshift form:
 
 # Shapeshift Forms #
 
-* [[Panther]]
-* [[Bat]]
-* [[Bear]]
+* [Panther](Shapeshift Panther)
+* [Bat](Shapeshift Bat)
+* [Bear](Shapeshift Bear)
