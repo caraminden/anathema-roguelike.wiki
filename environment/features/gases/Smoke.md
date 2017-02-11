@@ -4,4 +4,4 @@ Smoke is a [Gas](Gases) with relatively high [[Opacity]], but no [Effect](Effect
 
 [[Opacity]] | Color
 :-- | :--
-0.5 | Dark Grey
+50% | Dark Grey

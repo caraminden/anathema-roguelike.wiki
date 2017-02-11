@@ -4,7 +4,7 @@ Knockout Gas is a [Gas](Gases) that has a chance to apply the [[Sleeping]] [Stat
 
 [[Opacity]] | Color
 :-- | :--
-0.2 | Orange
+20% | Orange
 
 ## Effect ##
 

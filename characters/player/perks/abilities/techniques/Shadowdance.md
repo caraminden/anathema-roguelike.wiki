@@ -4,7 +4,7 @@ Blend into the shadows darting and moving imperceptibly within them, while trave
 
 Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation | [[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :-- | :--
-[Physical Action](Physical Actions), [Targeted Action](Targeted Actions) | Short | [[Line of Sight]] and [[Line of Effect]], [[Target Condition]]: [[Light]] < 0.5 | Standard | 40 [[Sound]] | 80
+[Physical Action](Physical Actions), [Targeted Action](Targeted Actions) | Short | [[Line of Sight]] and [[Line of Effect]], [[Target Condition]]: [[Light]] < 50% | Standard | 40 [[Sound]] | 80
 
 ## Effect ##
 * Move to the targeted [[Location]].

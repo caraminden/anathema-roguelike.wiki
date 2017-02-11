@@ -6,6 +6,5 @@ The calculation for computing a character's Weapon Damage with a specific [Weapo
 * A = [[Accuracy]] Modifier
 * BD = [[Bonus Weapon Damage]]
 * WDM = [[Weapon Damage Multiplier]]
-* W = [Weapon](Weapons) [[Weight]]
 
-((WD * A) + BD) * (WDM + (W * 5%))
+((WD * A) + BD) * (WDM)

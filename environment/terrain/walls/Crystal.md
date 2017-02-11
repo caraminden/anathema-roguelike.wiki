@@ -1,1 +1,1 @@
-Crystal has 0.5 [[Opacity]] and is not [Passable](Passability). Crystals are only found in [[Crystal Caverns]] and depending on the type of [[Crystal Caverns]] may have different properties.
+Crystal has 40% [[Opacity]] and is not [Passable](Passability). Crystals are only found in [[Crystal Caverns]] and depending on the type of [[Crystal Caverns]] may have different properties.

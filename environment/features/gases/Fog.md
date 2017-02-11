@@ -4,4 +4,4 @@ Fog is a [Gas](Gases) with medium [[Opacity]], and no [Effect](Effects)
 
 [[Opacity]] | Color
 :-- | :--
-0.3 | Light Grey
+30% | Light Grey

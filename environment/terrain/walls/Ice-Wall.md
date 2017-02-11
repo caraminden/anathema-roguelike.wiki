@@ -1,1 +1,1 @@
-Ice Walls have 0.6 [[Opacity]] and are not [Passable](Passability).
+Ice Walls have 60% [[Opacity]] and are not [Passable](Passability).
