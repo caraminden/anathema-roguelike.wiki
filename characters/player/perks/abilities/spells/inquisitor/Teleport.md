@@ -7,8 +7,7 @@ Action Type | [[Conditions]] | [[Range]] | [[Action Speed]] | [[Stimuli]] Genera
 [Magic Action](Magic Actions), [Targeted Action](Targeted Actions) | [[Line of Sight]] | Short | Quick | 50 [[Sound]], 25 [[Motion]], and 100 [[Arcane Resonance]] | 10
 
 ## Effect ##
-
-Teleport to the targeted [[Location]].
+* Teleport to the targeted [[Location]].
 
 ## Benefits of Specialization ##
 
