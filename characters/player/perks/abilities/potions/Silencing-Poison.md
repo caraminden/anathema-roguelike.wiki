@@ -7,8 +7,7 @@ A [Poison](Poisons) that applies [[Silenced]].
 7 | 25 [[Segments]] | Medium | 50
 
 ## Effect ##
-
-[[Silenced]]
+* [[Silenced]]
 
 ## Benefits of Specialization ##
 
