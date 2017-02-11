@@ -1,1 +1,2 @@
-When activated, the Petrifying Trap causes the character that activated it to become [[Petrified]] for a Medium [[Duration]].
+## Activation Effect ##
+* The character that activated Petrifying Trap becomes [[Petrified]] for a Medium [[Duration]].

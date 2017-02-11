@@ -1,1 +1,2 @@
-When activated, the Freezing Trap causes the character that activated it to become [[Frozen]] for a Medium [[Duration]].
+## Activation Effect ##
+* The character that activated Freezing Trap becomes [[Frozen]] for a Medium [[Duration]].

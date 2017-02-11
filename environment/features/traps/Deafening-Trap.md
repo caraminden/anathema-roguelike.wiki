@@ -1,1 +1,2 @@
-When activated, the Deafening Trap causes the character that activated become [[Deafened]] for a Long [[Duration]].
+## Activation Effect ##
+* The character that activated Deafening Trap becomes [[Deafened]] for a Long [[Duration]].

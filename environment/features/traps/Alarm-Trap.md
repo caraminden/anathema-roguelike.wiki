@@ -1,1 +1,2 @@
-When activated, the Alarm Trap causes the character that activated it to gain 200 [[Arcane Resonance]].
+## Activation Effect ##
+* The character that activated the Alarm Trap gains 200 [[Arcane Resonance]].

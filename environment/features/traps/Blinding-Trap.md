@@ -1,1 +1,2 @@
-When activated, the Blinding Trap causes the character that activated it to become [[Blinded]] for a Long [[Duration]].
+## Activation Effect ##
+* The character that activated Blinding Trap becomes [[Blinded]] for a Long [[Duration]].

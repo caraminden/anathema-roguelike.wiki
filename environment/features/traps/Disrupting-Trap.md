@@ -1,1 +1,2 @@
-When activated, the Disrupting Trap causes the character that activated it to become [[Disrupted]] for a Long [[Duration]].
+## Activation Effect ##
+* The character that activated Disrupting Trap becomes [[Disrupted]] for a Long [[Duration]].

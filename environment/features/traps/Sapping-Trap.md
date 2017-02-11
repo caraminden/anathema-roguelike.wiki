@@ -1,1 +1,2 @@
-When activated, the Sapping Trap causes the character that activated it to lose 200 [[Endurance]].
+## Activation Effect ##
+* The character that activated Sapping Trap loses 200 [[Endurance]].
