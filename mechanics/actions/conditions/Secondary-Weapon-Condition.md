@@ -1,1 +1,1 @@
-Secondary Weapon Condition is a [[Condition]] that restricts [[Actions]] to be usable if the [Weapon](Weapons) equipped in the [[Secondary Weapon]] slot is of the type specified by the [[Condition]].
+Secondary Weapon Condition is a [Condition](Conditions) that restricts [[Actions]] to be usable if the [Weapon](Weapons) equipped in the [[Secondary Weapon]] slot is of the type specified by the [Condition](Conditions).
