@@ -1,4 +1,4 @@
-Potions are a type of [Ability](Abilities) granted to [[Alchemists]], [[Ninjas]], and [[Monks]], there are three kinds of Potions:
+Potions are a type of [Ability](Abilities) granted to [Alchemists](Alchemist), [Ninjas](Ninja), and [Monks](Monk), there are three kinds of Potions:
 
 * [[Elixirs]] are consumed by a character to grant a [Buff](Buffs) to that character
 * [[Poisons]] are applied to [[Weapons]] and their effect is applied to enemies damaged by the [Weapon](Weapons)
