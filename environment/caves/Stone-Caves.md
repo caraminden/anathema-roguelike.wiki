@@ -1,1 +1,1 @@
-Stone Caves are the most common type of [[Cave]], they are made with [[Stone]].
+Stone Caves are the most common type of [Cave](Caves), they are made with [[Stone]].
