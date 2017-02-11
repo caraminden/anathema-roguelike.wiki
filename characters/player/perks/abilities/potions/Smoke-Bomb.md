@@ -7,10 +7,8 @@ When [Thrown](Throw Bomb), this [Bomb](Bombs) explodes creating [[Smoke]].
 10 | 20 [[Segments]] | Instant | 0
 
 ## Effect ##
-
-Creates [[Smoke]] in [[Square]]: 1.
-
-Creates 100 [[Sound]] at the targeted [[Location]].
+* Creates [[Smoke]] in [[Square]]: 1.
+* Creates 100 [[Sound]] at the targeted [[Location]].
 
 ## Benefits of Specialization ##
 
