@@ -6,5 +6,5 @@ Zealots are represented by a lowercase letter, this letter will always be colore
 * [[Radiant]]
 * [[Resistant]]: Light
 * [[Vulnerable]]: Shadow
-* One random [[Imbued Traits]]
+* One random [Imbued Trait](Imbued Traits)
 * +100 [[Arcane Resonance]]
