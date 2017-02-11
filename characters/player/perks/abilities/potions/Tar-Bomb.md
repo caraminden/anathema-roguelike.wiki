@@ -15,5 +15,5 @@ When [Thrown](Throw Bomb), this [Bomb](Bombs) explodes into a large glob of [[Ta
 [Specialization](Ability Specializations) Level | Benefit
 :-- | :--
 1 | +10% [[Potency]]
-2 | Increases the [[Area of Effect]] to [[Square]]:2
+2 | Increases the [[Area of Effect]] to [[Square]]: 2
 3 | +15% [[Potency]]
