@@ -5,4 +5,4 @@ A characters ability to use Throwing Weapons is improved by their [[Throwing Mas
 ## Types of Throwing Weapons ##
 * [[Darts]]
 * [[Shurikens]]
-* [[Charkrams]]
+* [[Chakrams]]
