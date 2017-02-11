@@ -5,6 +5,3 @@ Ranged Weapons are the set of [[Weapons]] that can be used to make [[Ranged Weap
 * [[Bows]]
 * [[Crossbows]]
 * [[Throwing Weapons]]
-    * [[Darts]]
-    * [[Shurikens]]
-    * [[Chakrams]]
