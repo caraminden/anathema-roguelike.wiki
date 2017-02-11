@@ -15,4 +15,4 @@ Action Type | [[Conditions]] | [[Range]] | [[Action Speed]] | [[Duration]] | [[S
 :-- | :--
 1 | +20% [[Duration]], +15 [[Arcane Resonance]]
 2 | +25% [[Duration]], +30 [[Arcane Resonance]]
-3 | Increased [[Area of Effect]] to [[Circle]]:3, +40 [[Arcane Resonance]]
+3 | Increased [[Area of Effect]] to [[Circle]]: 3, +40 [[Arcane Resonance]]
