@@ -4,4 +4,4 @@ Once a Sound has been generated it is first reduced by a character's [[Attenuati
 
 ## Detecting Sounds ##
 
-Once a Sound has been generated, if it has reached a character, that characters [[Hearing]] is used to attempt to [[Detect]] the source of the Sound.
+Once a Sound has been generated, if it has reached a character, that characters [[Hearing]] is used to attempt to [Detect](Detection) the source of the Sound.
