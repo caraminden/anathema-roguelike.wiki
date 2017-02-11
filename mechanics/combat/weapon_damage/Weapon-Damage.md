@@ -4,7 +4,7 @@ The calculation for computing a character's Weapon Damage with a specific [Weapo
 
 * WD = [[Base Weapon Damage]]
 * A = [[Accuracy]] Modifier
-* BD = [[Bonus Weapon Damge]]
+* BD = [[Bonus Weapon Damage]]
 * WDM = [[Weapon Damage Multiplier]]
 * W = [Weapon](Weapons) [[Weight]]
 
