@@ -7,8 +7,7 @@ A [Poison](Poisons) that applies [[Slowed]].
 5 | 20 [[Segments]] | Long | 35
 
 ## Effect ##
-
-[[Slowed]]
+* [[Slowed]]
 
 ## Benefits of Specialization ##
 
