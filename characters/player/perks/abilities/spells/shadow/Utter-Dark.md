@@ -7,8 +7,7 @@ Action Type | [[Conditions]] | [[Range]] | [[Action Speed]] | [[Duration]] | [[S
 [Magic Action](Magic Actions), [Debuff Action](Debuff Actions) | [[Line of Sight]] | Medium | Standard | Short | 50 [[Sound]], 25 [[Motion]], and 120 [[Arcane Resonance]] | 10
 
 ## Effect ##
-
-Sets the [[Light]] level in [[Circle]]:2 to 0 for the [[Duration]]
+* Sets the [[Light]] level in [[Circle]]: 2 to 0% for the [[Duration]]
 
 ## Benefits of Specialization ##
 
