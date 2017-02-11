@@ -1,4 +1,4 @@
-Skills are a kind of [[Perk]] that cannot be specialized in. A character either has a Skill, or they do not, gaining a Skill from multiple sources has no effect.
+Skills are a kind of [Perk](Perks) that cannot be specialized in. A character either has a Skill, or they do not, gaining a Skill from multiple sources has no effect.
 
 Skills either grant passive bonuses, or [[Triggered Actions]], never [[Actions]] that must be use actively.
 
