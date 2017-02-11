@@ -1,4 +1,4 @@
-Rangers main area of expertise is [[Ranged Weapons]], they learn to use both [[Bows]] and [[Crossbows]] and augment their [[Ranged Attacks]] with a small amount of [[Druid]] spellcasting.
+Rangers main area of expertise is [[Ranged Weapons]], they learn to use both [[Bows]] and [[Crossbows]] and augment their [[Ranged Weapon Attacks]] with a small amount of [[Druid]] spellcasting.
 
 Level | Perks
 :-- | :--
