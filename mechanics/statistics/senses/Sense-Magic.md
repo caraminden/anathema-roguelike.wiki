@@ -1,4 +1,4 @@
-Sense Magic is a statistic that improves a character's ability to [[Detect]] enemies via their [[Arcane Resonance]], and it can also be used to locate other sources of magic such as [[Magic Items]]. Sense Magic is increased by a character's [[Intelligence]] and can also be increased by certain [[Perks]] and some [[Magic Items]].
+Sense Magic is a statistic that improves a character's ability to [Detect](Detection) enemies via their [[Arcane Resonance]], and it can also be used to locate other sources of magic such as [Enchanted](Enchantments) [[Items]]. Sense Magic is increased by a character's [[Intelligence]] and can also be increased by certain [[Perks]] and some [Enchanted](Enchantments) [[Items]].
 
 ## Properties of Sense Magic ##
 
