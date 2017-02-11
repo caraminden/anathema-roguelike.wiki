@@ -4,7 +4,7 @@ Shapeshift: Panther is the first [[Shapeshifting]] form a [[Druid]] learns, the 
 
 Action Type | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation | [[Endurance]] Cost | [[Duration]]
 :-- | :-- | :-- | :-- | :-- | :-- | :--
-[Physical Action](Physical Actions), [Buff Action](Buff Actions) | None | Quick | 50 [[Motion]] | 50 | Long
+[Physical Action](Physical Actions), [Buff Action](Buff Actions) | Not [[Fatigued]] | Quick | 50 [[Motion]] | 50 | Long
 
 ## Effect ##
 * Gain Panther form
