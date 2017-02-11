@@ -7,7 +7,7 @@ Strike your enemy at just the exact right pressure point leaving it [[Incapacita
 
 Action Type | [[Conditions]] | [[Stimuli]] Generation |[[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :-- | :-- | :--
-[Physical Action](Physical Actions), [Triggered Action](Triggered Actions) | [Primary Weapon](Primary Weapon Condition):[[Unarmed]] | [[Weapon Speed]] | None | 0
+[Physical Action](Physical Actions), [Triggered Action](Triggered Actions) | [Primary Weapon](Primary Weapon Condition): [[Unarmed]] | [[Weapon Speed]] | None | 0
 
 ## Trigger ##
 [Triggers](Trigger) when using a [Weapon Attack](Weapon Attacks) against an enemy that is [Unaware](Awareness) of the attacker
