@@ -7,10 +7,8 @@ When [Thrown](Throw Bomb), this [Bomb](Bombs) explodes into a large glob of [[Ta
 10 | 30 [[Segments]] | Instant | 0
 
 ## Effect ##
-
-Creates [[Tar]] on the [[Ground]] in [[Square]]:1 of the targeted [[Location]].
-
-Creates 150 [[Sound]] at the targeted [[Location]].
+* Creates [[Tar]] on the [[Ground]] in [[Square]]: 1 of the targeted [[Location]].
+* Creates 150 [[Sound]] at the targeted [[Location]].
 
 ## Benefits of Specialization ##
 
