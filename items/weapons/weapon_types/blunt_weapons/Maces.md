@@ -3,7 +3,7 @@ Maces are the lightest type of [Blunt Weapon](Blunt Weapons).
 ## List of Maces ##
 
 Weapon | [Base Speed](Base Weapon Speed) | [Base Damage](Base Weapon Damage) | [Weight](Weapon Weight) | [[Range]]
-:-- | :-- | :-- | :--
+:-- | :-- | :-- | :-- | :--
 [[Bronze]] Mace | 1.25 | 10 | 5
 [Cold Iron](Cold Iron Weapons) Mace | 1.25 | 15 | 2.5
 [[Iron]] Mace | 1.25 | 15 | 5
