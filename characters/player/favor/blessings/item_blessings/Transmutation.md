@@ -6,4 +6,4 @@ Blessing of Transmutation costs 750 [[Favor]]
 
 A [[Bronze]] [Dagger](Daggers) could be Transmuted into an [[Adamantine]] [Dagger](Daggers).
 
-A [[Dragonhide]] [Helm](Helms) could be Transmuted into a [[Cloth]] [[Helm](Helms).
+A [[Dragonhide]] [Helm](Helms) could be Transmuted into a [[Cloth]] [Helm](Helms).
