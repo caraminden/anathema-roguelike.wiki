@@ -10,7 +10,7 @@ Action Type | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation | [[End
 
 Gain Bear form
 
-Being in Bear form grants [[Bear Claws]] as a [Natural Weapon](Natural Weapons), [[Maul]], and replaces the following [[Statisticts]]
+Being in Bear form grants [[Bear Claws]] as a [Natural Weapon](Natural Weapons), [[Maul]], and replaces the following [[Statistics]]
 
 [[Agility]] | [[Strength]] | [[Constitution]] | [[Concealment]] | [[Attenuation]]
 :-- | :-- | :-- | :-- | :--
