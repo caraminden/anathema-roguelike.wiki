@@ -7,9 +7,8 @@ Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Genera
 [Physical Action](Physical Actions), [Targeted Action](Targeted Actions) | Short | [[Line of Sight]] and [[Line of Effect]], [[Target Condition]]: [[Light]] < 0.5 | Standard | 40 [[Sound]] | 80
 
 ## Effect ##
-
-Move to the targeted [[Location]].
-+30% [[Concealment]]
+* Move to the targeted [[Location]].
+* +30% [[Concealment]]
 
 ## Benefits of Specialization ##
 

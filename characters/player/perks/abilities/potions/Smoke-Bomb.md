@@ -8,7 +8,7 @@ When [Thrown](Throw Bomb), this [Bomb](Bombs) explodes creating [[Smoke]].
 
 ## Effect ##
 
-Creates [[Smoke]] in [[Square]]:1.
+Creates [[Smoke]] in [[Square]]: 1.
 
 Creates 100 [[Sound]] at the targeted [[Location]].
 
