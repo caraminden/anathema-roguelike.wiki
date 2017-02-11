@@ -1,6 +1,6 @@
 Titans are represented by the letter "T"
 
-## [[Traits]] ##
+## Traits ##
 
 * [[Supernatural]]: [[Strength]]
 * [[Extraordinary]]: [[Vision]]
