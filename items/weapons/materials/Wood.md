@@ -1,6 +1,6 @@
-[[Bows]] and [[Crossbows]] are made of Wood.
+Woods are a type of [Material](Weapon Materials) used to make [[Bows]] and [[Crossbows]].
 
-## List of Wood [Materials](Weapon Materials) ##
+## List of Woods ##
 
 * [[Oak]]
 * [[Ebony]]
