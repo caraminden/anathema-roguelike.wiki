@@ -1,6 +1,6 @@
 Revanents are represented by the letter "r"
 
-## [[Traits]] ##
+## Traits ##
 
 * [[Beast]]
 * [[Supernatural]]: [[Constitution]]
