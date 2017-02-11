@@ -11,7 +11,7 @@ Action Type | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation | [[End
 * Gain Bat form
 * +10 [[Hearing]]
 * Characters in Bat form have no attack, but are so small they can move into [Locations](Location) that are already occupied by their enemies.
-* Being in Bat form grants [[Flying]], and replaces the following [[Statisticts]]
+* Being in Bat form grants [[Flying]], and replaces the following [[Statistics]]
 
 [[Agility]] | [[Strength]] | [[Constitution]] | [[Concealment]] | [[Attenuation]]
 :-- | :-- | :-- | :-- | :--
