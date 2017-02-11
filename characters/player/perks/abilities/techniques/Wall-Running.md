@@ -6,15 +6,14 @@ Action Type | [[Conditions]] | [[Stimuli]] Generation |[[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :--
 [Physical Action](Physical Actions), [Triggered Action](Triggered Actions) | None | None | 5
 
-## [[Trigger]] ##
+## Trigger ##
 
 [Triggers](Trigger) if the last action taken was [[Run]] and the character is adjacent to a [Wall](Walls).
 
 ## Effect ##
-
-+20% [[Concealment]] to [Physical](Physical Actions) [[Movement Actions]] to [Locations](Location) adjacent to a [Wall](Walls)
-+30% [[Movement Speed]] to [Physical](Physical Actions) [[Movement Actions]] to [Locations](Location) not adjacent to a [Wall](Walls)
-+10 [[Bonus Weapon Damage]] to [[Melee Attacks]]
+* +20% [[Concealment]] to [Physical](Physical Actions) [[Movement Actions]] to [Locations](Location) adjacent to a [Wall](Walls)
+* +30% [[Movement Speed]] to [Physical](Physical Actions) [[Movement Actions]] to [Locations](Location) not adjacent to a [Wall](Walls)
+* +10 [[Bonus Weapon Damage]] to [[Melee Attacks]]
 
 ## Benefits of Specialization ##
 
