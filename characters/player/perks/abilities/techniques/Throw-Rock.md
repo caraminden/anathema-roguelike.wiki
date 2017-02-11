@@ -9,8 +9,7 @@ Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Genera
 Note: [[Throwing Range]] is based upon a rock with a [[Weight]] of 2
 
 ## Effect ##
-
-Creates 75 [[Sound]] at the targeted [[Location]].
+* Creates 75 [[Sound]] at the targeted [[Location]].
 
 ## Benefits of Specialization ##
 
