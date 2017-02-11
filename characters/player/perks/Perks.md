@@ -1,5 +1,6 @@
-A perk is any kind of bonus or ability granted to a character by gaining levels in a [Class](Classes), Perks can be one of the following
+Perks bonuses or abilities granted to a character, usually by gaining levels in a [Class](Classes).
 
+## Types of Perks ##
 * [[Masteries]]
 * [[Abilities]]
 * [[Ability Specializations]]
