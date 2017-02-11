@@ -7,9 +7,8 @@ Action Type | [[Conditions]] | [[Action Speed]] | [[Duration]] | [[Stimuli]] Gen
 [Magic Action](Magic Actions), [Buff Action](Buff Actions) | None | Standard | Very Long | 50 [[Sound]], 25 [[Motion]], and 60 [[Arcane Resonance]] | 10
 
 ## Effect ##
-
-+30% [[Concealment]] to [[Weapon Attacks]]
-Converts the [Damage Type](Damage Types) of the affected [Weapon](Weapons) to Fire [[Damage]]
+* +30% [[Concealment]] to [[Weapon Attacks]]
+* Converts the [Damage Type](Damage Types) of the affected [Weapon](Weapons) to Fire [[Damage]]
 
 ## Benefits of Specialization ##
 
