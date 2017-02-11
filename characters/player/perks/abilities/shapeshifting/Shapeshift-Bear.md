@@ -4,7 +4,7 @@ Shapeshift: Bear is built perfectly for fighting directly engaging enemies
 
 Action Type | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation | [[Endurance]] Cost | [[Duration]]
 :-- | :-- | :-- | :-- | :-- | :-- | :--
-[Physical Action](Physical Actions), [Buff Action](Buff Actions) | None | Quick | 100 [[Motion]] | 50 | Medium
+[Physical Action](Physical Actions), [Buff Action](Buff Actions) | Not [[Fatigued]] | Quick | 100 [[Motion]] | 50 | Medium
 
 ## Effect ##
 * Gain Bear form
