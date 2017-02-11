@@ -8,6 +8,6 @@ Weapon | [Base Speed](Base Weapon Speed) | [Base Damage](Base Weapon Damage) | [
 [Cold Iron](Cold Iron Weapons) Mace | 1.25 | 15 | 2.5
 [[Iron]] Mace | 1.25 | 15 | 5
 [[Steel]] Mace | 1.25 | 15 | 7.5
-[Mithril](Mithril Armors) Mace | 1.25 | 20 | 1.5
+[Mithril](Mithril Weapons) Mace | 1.25 | 20 | 1.5
 [[Adamantine]] Mace | 1.25 | 20 | 5
 [[Iridium]] Mace | 1.25 | 20 | 10

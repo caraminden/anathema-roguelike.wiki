@@ -8,6 +8,6 @@ Weapon | [Base Speed](Base Weapon Speed) | [Base Damage](Base Weapon Damage) | [
 [Cold Iron](Cold Iron Weapons) Pike | 2 | 22.5 | 3
 [[Iron]] Pike | 2 | 22.5 | 6
 [[Steel]] Pike | 2 | 22.5 | 9
-[Mithril](Mithril Armors) Pike | 2 | 30 | 1.8
+[Mithril](Mithril Weapons) Pike | 2 | 30 | 1.8
 [[Adamantine]] Pike | 2 | 30 | 6
 [[Iridium]] Pike | 2 | 30 | 12

@@ -8,6 +8,6 @@ Weapon | [Base Speed](Base Weapon Speed) | [Base Damage](Base Weapon Damage) | [
 [Cold Iron](Cold Iron Weapons) Short Sword | 1 | 22.5 | 1.25
 [[Iron]] Short Sword | 1 | 22.5 | 2.5
 [[Steel]] Short Sword | 1 | 22.5 | 3.75
-[Mithril](Mithril Armors) Short Sword | 1 | 30 | .75
+[Mithril](Mithril Weapons) Short Sword | 1 | 30 | .75
 [[Adamantine]] Short Sword | 1 | 30 | 2.5
 [[Iridium]] Short Sword | 1 | 30 | 5

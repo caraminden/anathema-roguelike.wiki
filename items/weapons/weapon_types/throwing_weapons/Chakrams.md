@@ -8,6 +8,6 @@ Weapon | [Base Speed](Base Weapon Speed) | [Base Damage](Base Weapon Damage) | [
 [Cold Iron](Cold Iron Weapons) Chakrams | 1 | 9 | 3.5
 [[Iron]] Chakrams | 1 | 9 | 7
 [[Steel]] Chakrams | 1 | 9 | 10.5
-[Mithril](Mithril Armors) Chakrams | 1 | 12 | 2.1
+[Mithril](Mithril Weapons) Chakrams | 1 | 12 | 2.1
 [[Adamantine]] Chakrams | 1 | 12 | 7
 [[Iridium]] Chakrams | 1 | 12 | 14

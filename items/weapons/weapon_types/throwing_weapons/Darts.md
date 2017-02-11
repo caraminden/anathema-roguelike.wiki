@@ -8,6 +8,6 @@ Weapon | [Base Speed](Base Weapon Speed) | [Base Damage](Base Weapon Damage) | [
 [Cold Iron](Cold Iron Weapons) Darts | 0.5 | 3 | 1.5
 [[Iron]] Darts | 0.5 | 3 | 3
 [[Steel]] Darts | 0.5 | 3 | 4.5
-[Mithril](Mithril Armors) Darts | 0.5 | 4 | .9
+[Mithril](Mithril Weapons) Darts | 0.5 | 4 | .9
 [[Adamantine]] Darts | 0.5 | 4 | 3
 [[Iridium]] Darts | 0.5 | 4 | 6

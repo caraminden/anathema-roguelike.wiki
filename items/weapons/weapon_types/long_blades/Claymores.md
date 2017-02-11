@@ -8,6 +8,6 @@ Weapon | [Base Speed](Base Weapon Speed) | [Base Damage](Base Weapon Damage) | [
 [Cold Iron](Cold Iron Weapons) Claymore | 1.5 | 22.5 | 2.5
 [[Iron]] Claymore | 1.5 | 22.5 | 5
 [[Steel]] Claymore | 1.5 | 22.5 | 7.5
-[Mithril](Mithril Armors) Claymore | 1.5 | 30 | 1.5
+[Mithril](Mithril Weapons) Claymore | 1.5 | 30 | 1.5
 [[Adamantine]] Claymore | 1.5 | 30 | 5
 [[Iridium]] Claymore | 1.5 | 30 | 10
