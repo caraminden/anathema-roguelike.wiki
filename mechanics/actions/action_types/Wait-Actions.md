@@ -1,1 +1,1 @@
-Wait Actions are [[Triggered Actions]] that [[Trigger]] whenever a character [[Waits]].
+Wait Actions are [[Triggered Actions]] that [[Trigger]] whenever a character [Waits](Wait).
