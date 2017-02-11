@@ -6,7 +6,7 @@ Action Type | [[Conditions]] | [[Stimuli]] Generation |[[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :--
 [Physical Action](Physical Actions), [Triggered Action](Triggered Actions) | None | None | 0
 
-## [[Trigger]] ##
+## Trigger ##
 
 [Triggers](Trigger) when using a [[Ranged Weapon Attacks]] against a target at Very Short [[Range]]
 

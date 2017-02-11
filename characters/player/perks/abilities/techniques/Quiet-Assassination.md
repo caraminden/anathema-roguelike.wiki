@@ -6,13 +6,12 @@ Action Type | [[Conditions]] | [[Stimuli]] Generation |[[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :--
 [Physical Action](Physical Actions), [Triggered Action](Triggered Actions) | None | None | 0
 
-## [[Trigger]] ##
+## Trigger ##
 
 [Triggers](Trigger) when making a [Melee Attack](Melee Attacks) that kills it's target
 
 ## Effect ##
-
-Increases [[Attenuation]] by 30%
+* Increases [[Attenuation]] by 30%
 
 ## Benefits of Specialization ##
 
