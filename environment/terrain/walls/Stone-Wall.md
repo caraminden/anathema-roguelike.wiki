@@ -1,1 +1,1 @@
-Stone Walls have 1 [[Opacity]] and are not [Passable](Passability).
+Stone Walls have 100% [[Opacity]] and are not [Passable](Passability).
