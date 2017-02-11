@@ -4,14 +4,14 @@ Square is a type of [[Area of Effect]] that creates a circular shape from a targ
 
 In each example the "X" is the targeted [[Location]] and each "#" represents a [[Location]] that is considered inside the [[Area of Effect]].
 
-Square:1
+Square: 1
 ```
 ###
 #X#
 ###
 ```
 
-Square:2
+Square: 2
 ```
 #####
 #####
@@ -20,7 +20,7 @@ Square:2
 #####
 ```
 
-Square:3
+Square: 3
 ```
 #######
 #######
