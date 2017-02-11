@@ -3,9 +3,9 @@ Spells are a type of [Ability](Abilities), casting Spells will increase a charac
 ## Spell Lists ##
 Each spell in the game can be found on one of the following Spell Lists
 
-* [[Inquisitor Spell List]]
-* [[Shadow Spell List]]
-* [[Druid Spell List]]
+* [[Inquisitor Spells]]
+* [[Shadow Spells]]
+* [[Druid Spells]]
 
 But that doesn't mean that only [[Inquisitors]], [[Shadows]], and [[Druid]]. [[Assassins]] gain low level access to the [[Shadow Spell List]] and [[Rangers]] gain low level access to the [[Druid Spell List]]. Also the remaining [[Classes]] can gain Spells via [[Multiclassing]] into one of these [[Classes]].
 
