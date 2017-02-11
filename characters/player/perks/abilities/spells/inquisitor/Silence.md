@@ -7,8 +7,7 @@ Action Type | [[Conditions]] | [[Range]] | [[Action Speed]] | [[Duration]] | [[S
 [Magic Action](Magic Actions), [Spell Attack](Spell Attacks), [Debuff Action](Debuff Actions) | [[Line of Sight]], and [Target](Target Condition): Enemy | Long | Standard | Medium | 50 [[Sound]], 25 [[Motion]], and 60 [[Arcane Resonance]] | 10
 
 ## Effect ##
-
-[[Silenced]]
+* [[Silenced]]
 
 ## Benefits of Specialization ##
 
