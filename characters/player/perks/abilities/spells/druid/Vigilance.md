@@ -7,8 +7,7 @@ Action Type | [[Conditions]] | [[Action Speed]] | [[Duration]] | [[Stimuli]] Gen
 [Magic Action](Magic Actions), [Buff Action](Buff Actions) | None | Standard | Very Long | 50 [[Sound]], 25 [[Motion]], and 50 [[Arcane Resonance]] | 10
 
 ## Effect ##
-
-+5 [[Perception]]
+* +5 [[Perception]]
 
 ## Benefits of Specialization ##
 
