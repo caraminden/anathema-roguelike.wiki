@@ -4,6 +4,6 @@ Blessing of Reshaping costs 500 [[Favor]]
 
 ## Examples ##
 
-A [[Cloth]] pair of [[Boots]] could be Reshaped into a [[Cloth]] [[Helm](Helms), but it could not be Reshaped into a [Mace](Maces).
+A [[Cloth]] pair of [[Boots]] could be Reshaped into a [[Cloth]] [Helm](Helms), but it could not be Reshaped into a [Mace](Maces).
 
 Similarly an [Cold Iron](Cold Iron Weapons) [Dagger](Daggers) could be Reshaped into a [Cold Iron](Cold Iron Weapons) [Katana](Katanas), but could not be Reshaped into a [Cold Iron](Cold Iron Armors) [Chest Armor](Chest Armors).
