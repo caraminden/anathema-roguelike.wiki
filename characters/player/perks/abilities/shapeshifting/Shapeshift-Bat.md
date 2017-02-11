@@ -21,6 +21,6 @@ Action Type | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation | [[End
 
 Each level of [Specialization](Ability Specializations) in Shapeshift: Bat grants the following bonuses:
 * +3 [[Agility]]
-* +1 [[Strength]]
+* +1 [[Constitution]]
 * +25 [[Concealment]]
 * +25 [[Attenuation]]
