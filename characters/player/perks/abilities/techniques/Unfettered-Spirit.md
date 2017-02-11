@@ -3,8 +3,7 @@
 As long as [[Weight]] is kept low a meditative state can be maintained granting extra control over [[Arcane Resonance]], but high [[Weight]] serves as a distraction amplifying [[Arcane Resonance]].
 
 ## Effect ##
-
-+50 [[Veil]] - (5 * [[Weight]]) [[Veil]]
+* +50 [[Veil]] - (5 * [[Weight]]) [[Veil]]
 
 [Specialization](Ability Specializations) Level | Benefit
 :-- | :--
