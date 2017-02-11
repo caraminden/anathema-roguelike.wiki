@@ -1,6 +1,6 @@
 Phantasms are represented by the letter "p"
 
-## [[Traits]] ##
+## Traits ##
 
 * [[Beast]]
 * [[Empowered]]: [[Invisible]]
