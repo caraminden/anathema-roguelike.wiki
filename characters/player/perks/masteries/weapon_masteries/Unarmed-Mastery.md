@@ -1,4 +1,4 @@
-Unarmed Mastery improves a character's ability to [[Attack]] while [[Unarmed]], along with the bonuses listed below Unarmed Mastery also increases the power of [[Stunning Strike]], the [Weapon Specific Skill](Weapon Specific Skills) granted by Unarmed Mastery.
+Unarmed Mastery improves a character's ability to [Attack](Attacks) while [[Unarmed]], along with the bonuses listed below Unarmed Mastery also increases the power of [[Stunning Strike]], the [Weapon Specific Skill](Weapon Specific Skills) granted by Unarmed Mastery.
 
 Mastery Level | Benefits
 :-- | :--
