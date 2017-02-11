@@ -9,7 +9,6 @@ Action Type | [[Action Speed]]
 [Physical Action](Physical Actions) | Standard
 
 ## Effect ##
-
-+5 [[Vision]]
-+5 [[Hearing]]
-Activates any [[Wait Actions]] a character may have.
+* +5 [[Vision]]
+* +5 [[Hearing]]
+* Activates any [[Wait Actions]] a character may have.
