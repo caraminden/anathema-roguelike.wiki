@@ -1,6 +1,6 @@
 Spiders are represented by the letter "s"
 
-## [[Traits]] ##
+## Traits ##
 
 * [[Beast]]
 * [[Elusive]]: [[Concealment]]
@@ -8,5 +8,5 @@ Spiders are represented by the letter "s"
 
 ## Restricted [[Corruptions]] ##
 
-* [Zealot]]
-* [Champion]]
+* [Zealot](Zealots)
+* [Champion](Champions)
