@@ -4,14 +4,14 @@ Cone is a type of [[Area of Effect]] that creates a cone shape from a targeted l
 
 In each example the "X" is the targeted [[Location]] and each "#" represents a [[Location]] that is considered inside the [[Area of Effect]].
 
-Cone:1 East
+Cone: 1 East
 ```
  #
 X#
  #
 ```
 
-Cone:2 West
+Cone: 2 West
 ```
   #
   ##
@@ -20,7 +20,7 @@ Cone:2 West
   #
 ```
 
-Cone:3 North
+Cone: 3 North
 ```
 #######
  #####
