@@ -11,7 +11,7 @@ Statistics are various aspects of a character that are each represented by a num
         * [[Temporary Health]]
     * [[Endurance]]
         * [[Fatigued]]
-Armor Statistics
+* Armor Statistics
     * [[Concealment]]
     * [[Attenuation]]
     * [[Veil]]
