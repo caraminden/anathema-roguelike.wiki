@@ -8,12 +8,12 @@ Action Type | [[Conditions]] | [[Action Speed]] | [[Duration]] | [[Stimuli]] Gen
 
 ## Effect ##
 
-+5 [Perception]
++5 [[Perception]]
 
 ## Benefits of Specialization ##
 
 [Specialization](Ability Specializations) Level | Benefit
 :-- | :--
-1 | +2 [Perception], +20 [[Arcane Resonance]]
-2 | +3 [Perception], +30 [[Arcane Resonance]]
-3 | +4 [Perception], +40 [[Arcane Resonance]]
+1 | +2 [[Perception]], +20 [[Arcane Resonance]]
+2 | +3 [[Perception]], +30 [[Arcane Resonance]]
+3 | +4 [[Perception]], +40 [[Arcane Resonance]]
