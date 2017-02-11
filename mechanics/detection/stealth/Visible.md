@@ -1,1 +1,1 @@
-If a character is Visible it can be [[Detected]] with [[Vision]]
+If a character is Visible it can be [Detected](Detection) with [[Vision]]
