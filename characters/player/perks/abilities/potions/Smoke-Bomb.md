@@ -14,6 +14,6 @@ When [Thrown](Throw Bomb), this [Bomb](Bombs) explodes creating [[Smoke]].
 
 [Specialization](Ability Specializations) Level | Benefit
 :-- | :--
-1 | Increases the [[Area of Effect]] to [[Circle]]:1
-2 | Increases the [[Area of Effect]] to [[Burst]]:2
-3 | Increases the [[Area of Effect]] to [[Circle]]:2
+1 | Increases the [[Area of Effect]] to [[Circle]]: 1
+2 | Increases the [[Area of Effect]] to [[Burst]]: 2
+3 | Increases the [[Area of Effect]] to [[Circle]]: 2
