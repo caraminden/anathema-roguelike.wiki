@@ -7,8 +7,7 @@ Action Type | [[Duration]] | [[Action Speed]] | [[Stimuli]] Generation | [[Endur
 [Physical Action](Physical Actions), [Buff Action](Buff Actions) | Very Short | Quick | None | 100
 
 ## Effect ##
-
-+250 [[Concealment]]
+* +250 [[Concealment]]
 
 ## Benefits of Specialization ##
 
