@@ -1,6 +1,6 @@
 Vampires are represented by the letter "v"
 
-## [[Traits]] ##
+## Traits ##
 
 * [[Supernatural]]: [[Intelligence]]
 * [[Resistant]]: [[Metal]]
