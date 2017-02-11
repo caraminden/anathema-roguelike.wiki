@@ -7,8 +7,7 @@ Action Type | [[Conditions]] | [[Range]] | [[Action Speed]] | [[Stimuli]] Genera
 [Magic Action](Magic Actions), [Targeted Action](Targeted Actions) | [[Line of Sight]] and [[Target Condition]]: Locked | Medium | Standard | 50 [[Sound]], 25 [[Motion]], and 200 [[Arcane Resonance]] | 10
 
 ## Effect ##
-
-Unlock the target
+* Unlock the target
 
 ## Benefits of Specialization ##
 
