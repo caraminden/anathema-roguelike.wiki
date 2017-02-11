@@ -2,7 +2,7 @@ Short Blades are mostly used by [Asssassins](Assassin), [Inquisitors](Inquisitor
 
 Short Blades are the only kind of [Weapon](Weapons) that can be used with only one hand, but characters who invest in [[Dual Wield Mastery]] can wield two Short Blades simultaneously much more effectively than those who do not.
 
-A character's ability to use Short Blades is improved by their [[Short Blades Mastery]].
+A character's ability to use Short Blades is improved by their [[Short Blade Mastery]].
 
 ## Types of Short Blades ##
 * [[Knives]]
