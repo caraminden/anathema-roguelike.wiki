@@ -12,7 +12,7 @@ Gain sight in a [[Circle]]:2 around the targeted [[Location]].
 
 ## Benefits of Specialization ##
 
-[Specialization](Abilitiy Specializations) Level | Benefit
+[Specialization](Ability Specializations) Level | Benefit
 :-- | :--
 1 | Increased [[Area of Effect]] to [[Circle]]:3, +40 [[Arcane Resonance]]
 2 | +30% [[Duration]], +20 [[Arcane Resonance]]

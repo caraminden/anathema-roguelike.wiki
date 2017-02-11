@@ -17,7 +17,7 @@ Action Type | [[Conditions]] | [[Stimuli]] Generation |[[Endurance]] Cost
 
 ## Benefits of Specialization ##
 
-[Specialization](Abilitiy Specializations) Level | Benefit
+[Specialization](Ability Specializations) Level | Benefit
 :-- | :--
 1 | +5% [[Concealment]]
 2 | +5% [[Attenuation]]

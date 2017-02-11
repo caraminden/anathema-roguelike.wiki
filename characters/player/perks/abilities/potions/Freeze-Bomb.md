@@ -13,7 +13,7 @@ A [Bomb](Bombs) that explodes, [Freezing](Frozen) everything in its path.
 
 ## Benefits of Specialization ##
 
-[Specialization](Abilitiy Specializations) Level | Benefit
+[Specialization](Ability Specializations) Level | Benefit
 :-- | :--
 1 | +10% [[Potency]]
 2 | Increases the [[Area of Effect]] to [[Square]]:1

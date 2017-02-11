@@ -12,7 +12,7 @@ Gain knowledge of the [[Terrain]] in a [[Square]]:4 around a random [[Location]]
 
 ## Benefits of Specialization ##
 
-[Specialization](Abilitiy Specializations) Level | Benefit
+[Specialization](Ability Specializations) Level | Benefit
 :-- | :--
 1 | Increased [[Area of Effect]] to [[Square]]:5, +30 [[Arcane Resonance]]
 2 | Increased [[Area of Effect]] to [[Square]]:6, +30 [[Arcane Resonance]]

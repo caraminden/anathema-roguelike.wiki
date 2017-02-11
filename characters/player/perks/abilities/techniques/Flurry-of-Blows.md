@@ -15,7 +15,7 @@ Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Genera
 
 ## Benefits of Specialization ##
 
-[Specialization](Abilitiy Specializations) Level | Benefit
+[Specialization](Ability Specializations) Level | Benefit
 :-- | :--
 1 | Attack an additional time dealing [[Weapon Damage]] * 0.6
 2 | +20% [[Weapon Speed]]

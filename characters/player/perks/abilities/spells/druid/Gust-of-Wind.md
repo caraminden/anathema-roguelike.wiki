@@ -17,7 +17,7 @@ Has the following [[Effects]] on anything inside [[Cone]]:3 that the caster also
 
 ## Benefits of Specialization ##
 
-[Specialization](Abilitiy Specializations) Level | Benefit
+[Specialization](Ability Specializations) Level | Benefit
 :-- | :--
 1 | -25 [[Sound]], +20 [[Arcane Resonance]]
 2 | -25 [[Sound]], +20 [[Arcane Resonance]]

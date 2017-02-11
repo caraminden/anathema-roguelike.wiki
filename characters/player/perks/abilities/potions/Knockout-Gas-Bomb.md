@@ -13,7 +13,7 @@ When [Thrown](Throw Bomb), this [Bomb](Bombs) explodes creating [[Knockout Gas]]
 
 ## Benefits of Specialization ##
 
-[Specialization](Abilitiy Specializations) Level | Benefit
+[Specialization](Ability Specializations) Level | Benefit
 :-- | :--
 1 | +10% [[Potency]]
 2 | +10% [[Potency]]

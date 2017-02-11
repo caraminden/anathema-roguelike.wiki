@@ -11,7 +11,7 @@ Action Type | [[Conditions]] | [[Range]] | [[Action Speed]] | [[Duration]] | [[S
 
 ## Benefits of Specialization ##
 
-[Specialization](Abilitiy Specializations) Level | Benefit
+[Specialization](Ability Specializations) Level | Benefit
 :-- | :--
 1 | +15% [[Potency]], +20 [[Arcane Resonance]]
 2 | Increased [[Area of Effect]] to [[Cone]]: 3, +40 [[Arcane Resonance]]

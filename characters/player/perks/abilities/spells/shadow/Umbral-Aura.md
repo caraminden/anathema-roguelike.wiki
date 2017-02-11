@@ -12,7 +12,7 @@ Reduced the [[Light]] level in the [[Area of Effect]] by 0.1
 
 ## Benefits of Specialization ##
 
-[Specialization](Abilitiy Specializations) Level | Benefit
+[Specialization](Ability Specializations) Level | Benefit
 :-- | :--
 1 | +10% [[Potency]], +20 [[Arcane Resonance]]
 2 | +20% [[Potency]], +30 [[Arcane Resonance]]

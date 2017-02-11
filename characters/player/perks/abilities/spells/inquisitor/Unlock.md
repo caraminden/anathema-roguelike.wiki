@@ -12,7 +12,7 @@ Unlock the target
 
 ## Benefits of Specialization ##
 
-[Specialization](Abilitiy Specializations) Level | Benefit
+[Specialization](Ability Specializations) Level | Benefit
 :-- | :--
 1 | -25 [[Arcane Resonance]]
 2 | Increased [[Range]] to Long

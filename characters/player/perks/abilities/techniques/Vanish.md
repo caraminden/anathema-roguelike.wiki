@@ -12,7 +12,7 @@ Action Type | [[Duration]] | [[Action Speed]] | [[Stimuli]] Generation | [[Endur
 
 ## Benefits of Specialization ##
 
-[Specialization](Abilitiy Specializations) Level | Benefit
+[Specialization](Ability Specializations) Level | Benefit
 :-- | :--
 1 | +10% [[Potency]]
 2 | +15% [[Potency]]

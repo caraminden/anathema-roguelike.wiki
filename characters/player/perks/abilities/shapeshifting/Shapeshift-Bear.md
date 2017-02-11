@@ -19,7 +19,7 @@ Being in Bear form grants [[Bear Claws]] as a [Natural Weapon](Natural Weapons),
 
 ## Benefits of Specialization ##
 
-Each level of [Specialization](Abilitiy Specializations) in Shapeshift: Bear grants the following bonuses:
+Each level of [Specialization](Ability Specializations) in Shapeshift: Bear grants the following bonuses:
 * +3 [[Strength]]
 * +3 [[Constitution]]
 * +5 [[Concealment]]

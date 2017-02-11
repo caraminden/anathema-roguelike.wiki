@@ -15,7 +15,7 @@ If Hurl Blade kills the target your [Weapon](Weapons) will be left on the target
 
 ## Benefits of Specialization ##
 
-[Specialization](Abilitiy Specializations) Level | Benefit
+[Specialization](Ability Specializations) Level | Benefit
 :-- | :--
 1 | +15% [[Weapon Damage Multiplier]]
 2 | +1 [[Range]]

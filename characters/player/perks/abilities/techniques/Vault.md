@@ -12,7 +12,7 @@ Move to the targeted [[Location]].
 
 ## Benefits of Specialization ##
 
-[Specialization](Abilitiy Specializations) Level | Benefit
+[Specialization](Ability Specializations) Level | Benefit
 :-- | :--
 1 | -10 [[Endurance]] Cost
 2 | +1 [[Range]]

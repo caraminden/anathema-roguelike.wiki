@@ -11,7 +11,7 @@ Action Type | [[Conditions]] | [[Range]] | [[Action Speed]] | [[Duration]] | [[S
 
 ## Benefits of Specialization ##
 
-[Specialization](Abilitiy Specializations) Level | Benefit
+[Specialization](Ability Specializations) Level | Benefit
 :-- | :--
 1 | Increased [[Area of Effect]] to [[Circle]]: 2, +20 [[Arcane Resonance]]
 2 | Increased [[Area of Effect]] to [[Burst]]: 3, +20 [[Arcane Resonance]]

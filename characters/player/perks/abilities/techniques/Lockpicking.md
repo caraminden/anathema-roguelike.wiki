@@ -14,7 +14,7 @@ Unlocks the targeted Locked [[Door]]
 
 ## Benefits of Specialization ##
 
-[Specialization](Abilitiy Specializations) Level | Benefit
+[Specialization](Ability Specializations) Level | Benefit
 :-- | :--
 1 | +15% [[Action Speed]]
 2 | +20% [[Action Speed]]

@@ -12,7 +12,7 @@ For the [[Duration]], every [Segment](Segments) there is a 30% chance the affect
 
 ## Benefits of Specialization ##
 
-[Specialization](Abilitiy Specializations) Level | Benefit
+[Specialization](Ability Specializations) Level | Benefit
 :-- | :--
 1 | +20% [[Potency]], +20 [[Arcane Resonance]]
 2 | +25% [[Potency]], +30 [[Arcane Resonance]]

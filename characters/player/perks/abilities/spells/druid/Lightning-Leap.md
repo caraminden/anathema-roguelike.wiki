@@ -14,7 +14,7 @@ Action Type | [[Conditions]] | [[Range]] | [[Action Speed]] | [[Stimuli]] Genera
 
 ## Benefits of Specialization ##
 
-[Specialization](Abilitiy Specializations) Level | Benefit
+[Specialization](Ability Specializations) Level | Benefit
 :-- | :--
 1 | Reduces the [[Area of Effect]] to [[Burst]]: 3, +30 [[Arcane Resonance]]
 2 | Reduces the [[Area of Effect]] to [[Circle]]: 2, +40 [[Arcane Resonance]]

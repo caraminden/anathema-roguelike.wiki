@@ -19,7 +19,7 @@ Being in Panther form grants [[Panther Claws]] as a [Natural Weapon](Natural Wea
 
 ## Benefits of Specialization ##
 
-Each level of [Specialization](Abilitiy Specializations) in Shapeshift: Panther grants the following bonuses:
+Each level of [Specialization](Ability Specializations) in Shapeshift: Panther grants the following bonuses:
 * +3 [[Agility]]
 * +1 [[Strength]]
 * +1 [[Constitution]]

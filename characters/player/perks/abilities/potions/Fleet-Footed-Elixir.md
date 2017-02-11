@@ -12,7 +12,7 @@ An [Elixir](Elixirs) that improves a character's [[Movement Speed]].
 
 ## Benefits of Specialization ##
 
-[Specialization](Abilitiy Specializations) Level | Benefit
+[Specialization](Ability Specializations) Level | Benefit
 :-- | :--
 1 | +10% [[Potency]]
 2 | -10 [[Arcane Resonance]]

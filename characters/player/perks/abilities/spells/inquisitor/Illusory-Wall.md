@@ -12,7 +12,7 @@ While the Illusory Wall is active it will be treated as not [Passable](Passabili
 
 ## Benefits of Specialization ##
 
-[Specialization](Abilitiy Specializations) Level | Benefit
+[Specialization](Ability Specializations) Level | Benefit
 :-- | :--
 1 | +20% [[Duration]], +20 [[Arcane Resonance]]
 2 | +30% [[Duration]], +30 [[Arcane Resonance]]

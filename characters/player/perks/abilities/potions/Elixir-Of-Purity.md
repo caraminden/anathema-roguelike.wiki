@@ -12,7 +12,7 @@ Removes all [[Status Effects]] caused by [Magic Actions](Magic Actions) and gran
 
 ## Benefits of Specialization ##
 
-[Specialization](Abilitiy Specializations) Level | Benefit
+[Specialization](Ability Specializations) Level | Benefit
 :-- | :--
 1 | +15% [[Duration]]
 2 | -10 [[Arcane Resonance]]
