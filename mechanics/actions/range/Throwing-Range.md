@@ -5,4 +5,4 @@ Throwing Range determines the distance that [[Throwing Weapons]] and [[Bombs]] c
 * S = [[Strength]]
 * W = [[Weight]]
 
-Throwing Range = (2 + M) * ( 1 + (2 * S] - W)/30)
+Throwing Range = (2 + M) * ( 1 + (2 * S - W)/30)
