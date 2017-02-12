@@ -11,5 +11,5 @@ Basic Actions are the [[Actions]] that all characters start the game with.
 * [[Kick]]
 * [[Reload Crossbow]]
 * [[Drink Elixir]]
-* [[Throw Bomb]]
+* [[Throw]]
 * [[Apply Poison]]

@@ -1,4 +1,4 @@
-Encumbrance represents how much the [[Weight]] of a character's [[Items]] and [Weapon](Weapons) hinder their [[Actions]]. A character's Encumbrance is reduced by their [[Strength]]. [[Strength]] reduces the effective [[Weight]] of a character's [[Items]] by 0.5 - (2 * [[Strength]]) / ([[Strength]] + 10), the remaining [[Weight]] value is considered Encumbrance.
+Encumbrance represents how much the [[Weight]] of a character's [[Items]] hinder their [[Actions]]. A character's Encumbrance is reduced by their [[Strength]]. [[Strength]] reduces the effective [[Weight]] of a character's [[Items]] by 0.5 - (2 * [[Strength]]) / ([[Strength]] + 10), the remaining [[Weight]] value is considered Encumbrance.
 
 The total Encumbrance from all of a character's equipped [[Items]] cause [[Actions]] that character takes to cost 2% more [[Endurance]] for each point of Encumbrance.
 

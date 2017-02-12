@@ -1,4 +1,4 @@
-When [Thrown](Throw Bomb), this [Bomb](Bombs) explodes into a large glob of [[Tar]].
+When [Thrown](Throw), this [Bomb](Bombs) explodes into a large glob of [[Tar]].
 
 ## Potion Properties ##
 

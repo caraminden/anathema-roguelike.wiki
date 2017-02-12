@@ -16,6 +16,6 @@ Adamantine [Lance](Lances) | 2.25 | 35 | 8
 Adamantine [Mace](Maces) | 1.25 | 20 | 5
 Adamantine [Staff](Staves) | 1.5 | 25 | 7
 Adamantine [Maul](Mauls) | 2 | 30 | 10
-Adamantine [[Darts]] | 0.5 | 4 | 3
-Adamantine [[Shurikens]] | 0.75 | 8 | 5
-Adamantine [[Chakrams]] | 1 | 12 | 7
+Adamantine [[Darts]] | 0.5 | 4 | 0.75
+Adamantine [[Shurikens]] | 0.75 | 8 | 1.25
+Adamantine [[Chakrams]] | 1 | 12 | 1.5

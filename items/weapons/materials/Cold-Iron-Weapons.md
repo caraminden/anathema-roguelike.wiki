@@ -16,6 +16,6 @@ Cold Iron [Lance](Lances) | 2.25 | 26.25 | 4
 Cold Iron [Mace](Maces) | 1.25 | 15 | 2.5
 Cold Iron [Staff](Staves) | 1.5 | 18.75 | 3.5
 Cold Iron [Maul](Mauls) | 2 | 22.5 | 5
-Cold Iron [[Darts]] | 0.5 | 3 | 1.5
-Cold Iron [[Shurikens]] | 0.75 | 6 | 2.5
-Cold Iron [[Chakrams]] | 1 | 9 | 3.5
+Cold Iron [[Darts]] | 0.5 | 3 | 0.375
+Cold Iron [[Shurikens]] | 0.75 | 6 | 0.625
+Cold Iron [[Chakrams]] | 1 | 9 | 0.75

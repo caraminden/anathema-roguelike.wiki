@@ -16,6 +16,6 @@ Bronze [Lance](Lances) | 2.25 | 17.5 | 8
 Bronze [Mace](Maces) | 1.25 | 10 | 5
 Bronze [Staff](Staves) | 1.5 | 12.5 | 7
 Bronze [Maul](Mauls) | 2 | 15 | 10
-Bronze [[Darts]] | 0.5 | 2 | 1.5
-Bronze [[Shurikens]] | 0.75 | 4 | 2.5
-Bronze [[Chakrams]] | 1 | 6 | 3.5
+Bronze [[Darts]] | 0.5 | 2 | 0.75
+Bronze [[Shurikens]] | 0.75 | 4 | 1.25
+Bronze [[Chakrams]] | 1 | 6 | 1.5

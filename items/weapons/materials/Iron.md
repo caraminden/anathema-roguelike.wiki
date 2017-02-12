@@ -16,6 +16,6 @@ Iron [Lance](Lances) | 2.25 | 26.25 | 8
 Iron [Mace](Maces) | 1.25 | 15 | 5
 Iron [Staff](Staves) | 1.5 | 18.75 | 7
 Iron [Maul](Mauls) | 2 | 22.5 | 10
-Iron [[Darts]] | 0.5 | 3 | 3
-Iron [[Shurikens]] | 0.75 | 6 | 5
-Iron [[Chakrams]] | 1 | 9 | 7
+Iron [[Darts]] | 0.5 | 3 | 0.75
+Iron [[Shurikens]] | 0.75 | 6 | 1.25
+Iron [[Chakrams]] | 1 | 9 | 1.5

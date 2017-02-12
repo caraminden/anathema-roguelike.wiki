@@ -1,4 +1,4 @@
-When [Thrown](Throw Bomb), this [Bomb](Bombs) explodes creating [[Smoke]]. 
+When [Thrown](Throw), this [Bomb](Bombs) explodes creating [[Smoke]]. 
 
 ## Potion Properties ##
 

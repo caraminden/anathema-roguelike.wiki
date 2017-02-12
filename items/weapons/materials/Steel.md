@@ -16,6 +16,6 @@ Steel [Lance](Lances) | 2.25 | 26.25 | 12
 Steel [Mace](Maces) | 1.25 | 15 | 7.5
 Steel [Staff](Staves) | 1.5 | 18.75 | 10.5
 Steel [Maul](Mauls) | 2 | 22.5 | 15
-Steel [[Darts]] | 0.5 | 3 | 4.5
-Steel [[Shurikens]] | 0.75 | 6 | 7.5
-Steel [[Chakrams]] | 1 | 9 | 10.5
+Steel [[Darts]] | 0.5 | 3 | 1.125
+Steel [[Shurikens]] | 0.75 | 6 | 1.875
+Steel [[Chakrams]] | 1 | 9 | 2.25

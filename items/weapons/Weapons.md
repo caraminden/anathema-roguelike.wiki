@@ -6,6 +6,8 @@ Each Weapon has [Damage](Weapon Damage), [Base Speed](Base Weapon Speed), and [W
 * The [Material](Weapon Material) of the Weapon
 * If the Weapon is [[Mastercrafted]] or [[Shoddy]]
 
+[[Bows]] and [[Crossbows]] also have a [[Weapon Range]] property
+
 ## List of Weapons ##
 
 * [[Melee Weapons]]

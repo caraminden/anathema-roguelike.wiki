@@ -16,6 +16,6 @@ Iridium [Lance](Lances) | 2.25 | 35 | 16
 Iridium [Mace](Maces) | 1.25 | 20 | 10
 Iridium [Staff](Staves) | 1.5 | 25 | 14
 Iridium [Maul](Mauls) | 2 | 30 | 20
-Iridium [[Darts]] | 0.5 | 4 | 6
-Iridium [[Shurikens]] | 0.75 | 8 | 10
-Iridium [[Chakrams]] | 1 | 12 | 14
+Iridium [[Darts]] | 0.5 | 4 | 1.5
+Iridium [[Shurikens]] | 0.75 | 8 | 2.5
+Iridium [[Chakrams]] | 1 | 12 | 3
