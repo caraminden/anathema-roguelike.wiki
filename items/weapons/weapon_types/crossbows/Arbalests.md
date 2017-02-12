@@ -2,7 +2,7 @@ Arbalests are the heaviest type of [Crossbow](Crossbows).
 
 ## List of Arbalests ##
 
-Weapon | [Base Speed](Base Weapon Speed) | [Base Damage](Base Weapon Damage) | [Weight](Weapon Weight) | [[Weapon Range]]
+Weapon | [Base Speed](Base Weapon Speed) | [Base Damage](Base Weapon Damage) | [Weight](Weapon Weight) | [[Range]]
 :-- | :-- | :-- | :-- | :--
 [[Oak]] Arbalest | 0.5 | 40 | 5 | 7
 [[Ash]] Arbalest | 0.5 | 60 | 3.75 | 7

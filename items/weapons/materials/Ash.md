@@ -2,7 +2,7 @@ Ash is a lighter [[Wood]] used to make [[Weapons]] that is strong enough to deal
 
 ## List of Ash Weapons ##
 
-Weapon | [Base Speed](Base Weapon Speed) | [Base Damage](Base Weapon Damage) | [Weight](Weapon Weight) | [[Weapon Range]]
+Weapon | [Base Speed](Base Weapon Speed) | [Base Damage](Base Weapon Damage) | [Weight](Weapon Weight) | [[Range]]
 :-- | :-- | :-- | :-- | :--
 Ash [Short Bow](Short Bows) | 0.75 | 15 | 1.5 | 4
 Ash [Recurve Bow](Recurve Bows) | 0.75 | 22.5 | 2.25 | 5

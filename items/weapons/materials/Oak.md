@@ -2,7 +2,7 @@ Oak is the most basic [[Wood]] used to make [[Weapons]], it is fairly light, but
 
 ## List of Oak Weapons ##
 
-Weapon | [Base Speed](Base Weapon Speed) | [Base Damage](Base Weapon Damage) | [Weight](Weapon Weight) | [[Weapon Range]]
+Weapon | [Base Speed](Base Weapon Speed) | [Base Damage](Base Weapon Damage) | [Weight](Weapon Weight) | [[Range]]
 :-- | :-- | :-- | :-- | :--
 Oak [Short Bow](Short Bows) | 0.75 | 10 | 2 | 4
 Oak [Recurve Bow](Recurve Bows) | 0.75 | 15 | 3 | 5

@@ -2,7 +2,7 @@ Great Bows are the heaviest type of [Bow](Bows).
 
 ## List of Great Bows ##
 
-Weapon | [Base Speed](Base Weapon Speed) | [Base Damage](Base Weapon Damage) | [Weight](Weapon Weight) | [[Weapon Range]]
+Weapon | [Base Speed](Base Weapon Speed) | [Base Damage](Base Weapon Damage) | [Weight](Weapon Weight) | [[Range]]
 :-- | :-- | :-- | :-- | :--
 [[Oak]] Great Bow | 0.75 | 20 | 4 | 6
 [[Ash]] Great Bow | 0.75 | 30 | 3 | 6

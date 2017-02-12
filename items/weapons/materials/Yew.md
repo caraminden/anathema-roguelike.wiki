@@ -2,7 +2,7 @@ Yew is a very light, but extremely strong [[Wood]].
 
 ## List of Yew Weapons ##
 
-Weapon | [Base Speed](Base Weapon Speed) | [Base Damage](Base Weapon Damage) | [Weight](Weapon Weight) | [[Weapon Range]]
+Weapon | [Base Speed](Base Weapon Speed) | [Base Damage](Base Weapon Damage) | [Weight](Weapon Weight) | [[Range]]
 :-- | :-- | :-- | :-- | :--
 Yew [Short Bow](Short Bows) | 0.75 | 20 | 1 | 4
 Yew [Recurve Bow](Recurve Bows) | 0.75 | 30 | 1.5 | 5
