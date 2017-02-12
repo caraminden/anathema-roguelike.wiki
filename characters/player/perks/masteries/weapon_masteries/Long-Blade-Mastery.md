@@ -3,7 +3,7 @@ Long Blade Mastery improves a character's ability to use [[Long Blades]], along 
 Mastery Level | Benefits
 :-- | :--
 1 | 10% increased [[Weapon Speed]] with [[Long Blades]], [[Charge]]
-2 | +10 [[Bonus Weapon Damage]] with [[Long Blades]]
+2 | +10 [[Accuracy]] with [[Long Blades]]
 3 | 10% increased [[Weapon Speed]] with [[Long Blades]]
-4 | +10 [[Bonus Weapon Damage]] with [[Long Blades]]
-5+ | 5% reduced endurance cost of [[Weapon Attacks]] with [[Long Blades]], +5 [[Bonus Weapon Damage]] with [[Long Blades]]
+4 | +10 [[Accuracy]] with [[Long Blades]]
+5+ | 5% reduced endurance cost of [[Weapon Attacks]] with [[Long Blades]], +5 [[Accuracy]] with [[Long Blades]]

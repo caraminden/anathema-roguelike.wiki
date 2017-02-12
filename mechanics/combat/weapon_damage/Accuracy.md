@@ -6,10 +6,13 @@ Accuracy determines how precisely a character can hit their opponents, character
 * Each point of [[Weight]] of the [[Weapon]] used to make a [Weapon](Weapon Attacks) reduces the Accuracy of that [Attack](Attacks) by 3 points
 * Accuracy above 50 has no effect.
 
+## Accuracy Modifier ##
+Each time a character makes a [Weapon Attack](Weapon Attacks) they get a random modifier from -25% to +25%, each point of Accuracy changes the minimum this Accuracy multiplier can be by 1%.
+
 ## Effects of Accuracy ##
-* Accuracy effects [[Base Weapon Damage]], each time a character makes a [Weapon Attack](Weapon Attacks) their [[Base Weapon Damage]] gets a random modifier from -25% to +25%, each point of Accuracy changes the minimum this Accuracy multiplier can be by 1%.
+* [[Base Weapon Damage]] is multiplied by the Accuracy Modifier
 * Accuracy is only one part of what determines the final amount of [[Weapon Damage]] dealt, it is most important for characters who use [[Short Blades]], [[Long Blades]], or [[Bows]].
-* [[Poisons]] applied by [[Weapon Attacks]] require good Accuracy to efficiently deliver their [[Effects]], each point of Accuracy below 0 reduces the [[Potency]] of any applied [[Poisons]] by 3%.
+* [[Poisons]] applied by [[Weapon Attacks]] require good Accuracy to efficiently deliver their [[Effects]], [[Posions]] [[Potency]] is multiplied by the Accuracy Modifier of the [Attack](Attacks) that applied the [Poison](Poisons)
 
 ## Example ##
 

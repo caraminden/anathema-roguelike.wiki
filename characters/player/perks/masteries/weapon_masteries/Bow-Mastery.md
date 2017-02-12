@@ -3,7 +3,7 @@ Bow Mastery improves a character's ability to use [[Bows]], along with the bonus
 Mastery Level | Benefits
 :-- | :--
 1 | 10% increased [[Weapon Speed]] with [[Bows]], [[Headshot]]
-2 | +10 [[Bonus Weapon Damage]] with [[Bows]]
+2 | +10 [[Accuracy]] with [[Bows]]
 3 | 10% increased [[Weapon Speed]] with [[Bows]]
-4 | +10 [[Bonus Weapon Damage]] with [[Bows]]
-5+ | 5% reduced endurance cost of [[Weapon Attacks]] with [[Bows]], +5 [[Bonus Weapon Damage]] with [[Bows]]
+4 | +10 [[Accuracy]] with [[Bows]]
+5+ | 5% reduced endurance cost of [[Weapon Attacks]] with [[Bows]], +5 [[Accuracy]] with [[Bows]]
