@@ -17,4 +17,4 @@ The [[Statistics]] of a particular Chest Armor depends heavily on the [Material]
 [[Shadoweave]] Chest Armor | 50 | 0 | 10 | 3
 [[Silenai Crystal]] Chest Armor | 10 | 0 | 45 | 6
 [Mithril](Mithril Armors) Chest Armor | -30 | 25 | 15 | 3
-[[Mageplate]] Chest Armor | -25 | 40 | -8 | 10
+[[Mageplate]] Chest Armor | -20 | 45 | -7.5 | 12.5

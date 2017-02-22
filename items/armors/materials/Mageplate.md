@@ -5,6 +5,6 @@ Plate armor crafted from Orichalcum, a metal which is particularly well suited t
 [Slot](Equipment Slots) | [[Concealment]] | [[Veil]] | [[Attenuation]] | [[Weight]]
 :-- | :-- | :-- | :-- | :--
 Mageplate [Helm](Helms) | -10 | 60 | -5 | 5
-Mageplate [Chest Armor](Chest Armors) | -25 | 40 | -8 | 10
-Mageplate [[Pants]] | -15 | 40 | -8 | 7
-Mageplate [[Boots]] | -15 | 35 | -15 | 7
+Mageplate [Chest Armor](Chest Armors) | -20 | 45 | -7.5 | 12.5
+Mageplate [[Pants]] | -15 | 45 | -7.5 | 7.5
+Mageplate [[Boots]] | -15 | 30 | -10 | 7.5
