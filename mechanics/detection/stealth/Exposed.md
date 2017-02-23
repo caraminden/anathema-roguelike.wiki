@@ -1,0 +1,1 @@
+Exposed has the same properties as [[Visible]], but a character that is Exposed can only fall to the [[Visible]] level of [[Visibility]] when [[Obscured]].

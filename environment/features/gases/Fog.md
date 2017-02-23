@@ -1,7 +1,7 @@
-Fog is a [Gas](Gases) with medium [[Opacity]], and no [Effect](Effects)
+Fog is a [Gas](Gases) with Low [[Opacity]], and no [Effect](Effects)
 
 ## Gas Properties ##
 
 [[Opacity]] | Color
 :-- | :--
-30% | Light Grey
+Low | Light Grey

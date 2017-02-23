@@ -1,1 +1,1 @@
-Stone Walls have 100% [[Opacity]], 70% [[Damping]], and are not [Passable](Passability).
+Stone Walls have Full [[Opacity]], 70% [[Damping]], and are not [Passable](Passability).

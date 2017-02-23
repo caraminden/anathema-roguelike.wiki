@@ -1,4 +1,4 @@
-Plate is a basic, but extremely heavy armor made of steel, it has very high [[Veil]], but its very low [[Concealment]], and heavy [[Attenuation]] penalties make it very hard to maintain [[Stealth]] while wearing mostly Plate.
+Plate is a basic, but extremely heavy armor made of steel, it has very high [[Veil]], but its very low [[Concealment]], and heavy [[Attenuation]] penalties make it very hard to maintain low [[Visibility]] while wearing mostly Plate.
 
 ## List of Plate Armors ##
 

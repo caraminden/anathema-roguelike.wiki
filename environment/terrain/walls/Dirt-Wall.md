@@ -1,1 +1,1 @@
-Dirt Walls have 100% [[Opacity]] and are not [Passable](Passability).
+Dirt Walls have Full [[Opacity]] and are not [Passable](Passability).

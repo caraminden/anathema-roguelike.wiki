@@ -10,10 +10,10 @@ Action Type | [[Conditions]] | [[Stimuli]] Generation |[[Endurance]] Cost
 
 Grants 20% increased [[Concealment]] until the next turn
 
-Grants an additional 5% increased [[Concealment]] for each adjacent fully [Opaque](Opacity) [Wall](Walls).
+Grants an additional 5% increased [[Concealment]] for each adjacent Full [[Opacity]] [Wall](Walls).
 
 [Specialization](Ability Specializations) Level | Benefit
 :-- | :--
-1 | +1% increased [[Concealment]] for each adjacent fully [Opaque](Opacity) [Wall](Walls)
-2 | +1% increased [[Concealment]] for each adjacent fully [Opaque](Opacity) [Wall](Walls)
+1 | +1% increased [[Concealment]] for each adjacent Full [[Opacity]] [Wall](Walls)
+2 | +1% increased [[Concealment]] for each adjacent Full [[Opacity]] [Wall](Walls)
 3 | +10% increased [[Concealment]]

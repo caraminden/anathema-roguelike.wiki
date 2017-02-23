@@ -4,4 +4,4 @@ Caustic Gas is a [Gas](Gases) deals 5 Caustic [[Damage]] every [Segment](Segment
 
 [[Opacity]] | Color
 :-- | :--
-20% | Green
+Low | Green

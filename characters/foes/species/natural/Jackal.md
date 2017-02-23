@@ -4,7 +4,7 @@ Jackals are represented by the letter "j"
 
 * [[Beast]]
 * [[Extraordinary]]: [[Hearing]]
-* [[Empowered]]: +10% [[Low Light Vision]]
+* [[Empowered]]: [[Low Light Vision]]
 
 ## Restricted [[Corruptions]] ##
 

@@ -1,1 +1,1 @@
-Trees have 70% [[Opacity]] and are not [Passable](Passability).
+Trees have High [[Opacity]] and are not [Passable](Passability).

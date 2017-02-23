@@ -4,7 +4,7 @@ Vampires are represented by the letter "v"
 
 * [[Supernatural]]: [[Intelligence]]
 * [[Resistant]]: [[Metal]]
-* [[Empowered]]: +10% [[Low Light Vision]]
+* [[Empowered]]: [[Low Light Vision]]
 * [[Vulnerable]]: [[Wood]]
 * [[Vulnerable]]: Fire
 

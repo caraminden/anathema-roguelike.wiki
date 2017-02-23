@@ -4,4 +4,4 @@ A Buff Enchantment grants a [Buff](Buffs) as long as the [Enchanted](Armor Encha
 :-- | :--
 +25% [[Suppression Resistance]] to a specific [Sense](Senses) | 100
 [[Flying]] | 150
-+5% [[Low Light Vision]] | 200
+[[Low Light Vision]] | 200
