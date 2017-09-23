@@ -1,18 +1,18 @@
-Applies a [Poison](Poisons) to a [Weapon](Weapons) in either the [[Primary Weapon]], or [[Secondary Weapon]] slot. Once applied, the [Poison's](Poisons) [Effect](Effects) will be applied to the next enemy [Attacked](Weapon Attacks) with that [Weapon](Weapons).
+Applies a [Poison](Poisons) to a [Weapon](Weapons) in either the [[Primary Weapon]], or [[Secondary Weapon]] slot. Once applied, the [Poison's](Poisons) [Effect](Effects) will be applied to the next enemy [Attacked](Weapon-Attacks) with that [Weapon](Weapons).
 
 ## Action Properties ##
 
 Action Type | [[Duration]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation | [[Endurance]] Cost
-:-- | :-- | :-- | :-- | :-- | :-- | :--
-[Physical Action](Physical Actions), [Buff Action](Buff Actions) | Permanent | None | Slow | 50 [[Motion]] | 20
+:-- | :-- | :-- | :-- | :-- | :--
+[Physical Action](Physical-Actions), [Buff Action](Buff-Actions) | Permanent | None | Slow | 50 [[Motion]] | 20
 
-Once the potion has been applied, the character gains the following [Triggered Action](Triggered Actions)
+Once the potion has been applied, the character gains the following [Triggered Action](Triggered-Actions)
 
 ## Action Properties ##
 
 Action Type | [[Conditions]] | [[Stimuli]] Generation |[[Endurance]] Cost
-:-- | :-- | :-- | :-- | :-- | :--
-[Physical Action](Physical Actions), [Triggered Action](Triggered Actions) | None | None | 0
+:-- | :-- | :-- | :--
+[Physical Action](Physical-Actions), [Triggered Action](Triggered-Actions) | None | None | 0
 
 ## [[Trigger]] ##
 
