@@ -12,5 +12,5 @@ Armor can be crafted using many different Materials, each Material has its own b
 * [[Blacksteel]]
 * [[Shadoweave]]
 * [[Silenai Crystal]]
-* [[Mithril]]
+* [Mithril](Mithril-Armors)
 * [[Mageplate]]
