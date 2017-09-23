@@ -2,7 +2,7 @@ Accuracy determines how precisely a character can hit their opponents, character
 
 ## Computing Accuracy ##
 * [[Agility]] increases a characters Accuracy by 3 per point of [[Agility]].
-* [[Ranged Weapon Attacks]] have reduced Accuracy at long [[Range]], Accuracy is reduced by 5 for each point of [[Range]] beyond half of [[Weapon Range]].
+* [[Ranged Weapon Attacks]] have reduced Accuracy at long [[Range]], Accuracy is reduced by 5 for each point of [[Range]] beyond half of a given [Weapon](Weapons)'s [Range](Weapon-Range).
 * Each point of [[Weight]] of the [Weapon](Weapons) used to make a [Weapon](Weapon-Attacks) reduces the Accuracy of that [Attack](Attacks) by 3 points
 * Accuracy above 50 has no effect.
 
