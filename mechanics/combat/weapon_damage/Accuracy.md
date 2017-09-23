@@ -11,7 +11,7 @@ Each time a character makes a [Weapon Attack](Weapon-Attacks) they get a random 
 
 ## Effects of Accuracy ##
 * [[Base Weapon Damage]] is multiplied by the Accuracy Modifier
-* Accuracy is only one part of what determines the final amount of [[Weapon Damage]] dealt, it is most important for characters who use [[Short Blades]], [[Long Blades]], or [[Bows]].
+* Accuracy is only one part of what determines the final amount of [[Weapon Damage]] dealt, it is most important for characters who use [[Short Blades]], [[Long Blades]], or [[Bows]]
 * [[Poisons]] applied by [[Weapon Attacks]] require good Accuracy to efficiently deliver their [[Effects]], a [Poison's](Poisons) [[Potency]] is multiplied by the Accuracy Modifier of the [Attack](Attacks) that applied the [Poison](Poisons)
 
 ## Example ##
