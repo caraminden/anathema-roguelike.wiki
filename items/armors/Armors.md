@@ -14,4 +14,4 @@ Due to the supernatural power of the [[Player]] and its [[Foes]], no form of arm
 ## Examples ##
 
 A Covert Cloth Helm is a Helm made from [[Cloth]] that has been [[Mastercrafted]] to increase its [[Concealment]]
-Cacophonous Cold Iron Pants are Pants made from [Cold Iron](Cold Iron Armors), but they are [Shoddily](Shoddy) crafted in a way that exacerbates the [[Attenuation]] penalty of [[Cold Iron Armors]].
+Cacophonous Cold Iron Pants are Pants made from [Cold Iron](Cold-Iron-Armors), but they are [Shoddily](Shoddy) crafted in a way that exacerbates the [[Attenuation]] penalty of [[Cold Iron Armors]].
