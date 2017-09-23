@@ -1,6 +1,6 @@
-When a character casts a [Spell](Spells) (or uses some [[Elixirs]]) they must draw in large amounts of magical power in order to fuel the spell, this power builds up over successive [Spell](Spells) casts resonating along magical frequencies. Each [Spell](Spells) has a different Arcane Resonance value that indicates how much residual magic will continue to resonate within the body of the caster.
+When a character casts a [Spell](Spells) (or uses some [[Elixirs]]), they must draw in large amounts of power in order to fuel the magical effects, this power builds up over successive uses of these [[Abilities]], resonating along magical frequencies. Each of these [[Abilities]] have a different Arcane Resonance value that indicates how much residual magic will continue to resonate within the body of the user.
 
-Any kind of ongoing magical effect on a character, such as those caused by some [[Spells]], [[Elixirs]], or [Enchanted](Enchantments) [[Items]], will generate a baseline amount of Arcane Resonance for as long as they are active and will only begin to dissipate once they have worn off.
+Any kind of ongoing magical effect on a character, such as those caused by certain [[Spells]], [[Elixirs]], and [Enchanted](Enchantments) [[Items]], will generate a baseline amount of Arcane Resonance for as long as they are active and will only begin to dissipate once they have worn off.
 
 If a [Spell](Spells) caster gets themselves into a bad situation, and casts many powerful [[Spells]] in an effort to solve their immediate problems, they may succeed in the short term, but at the risk of alerting many more enemies to their presence, and potentially needing to wait a very long time until they are no longer emanating such an obvious aura of magic.
 
