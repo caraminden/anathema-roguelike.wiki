@@ -4,7 +4,8 @@ Automatically reload [[Crossbows]] as part of any [Ranged Weapon Attack](Ranged-
 
 Action Type | [[Conditions]] | [[Stimuli]] Generation |[[Endurance]] Cost
 :-- | :-- | :-- | :--
-[Physical Action](Physical-Actions), [Triggered Action](Triggered-Actions) | [Primary Weapon](Primary-Weapon-Condition):[Crossbow](Crossbow) | 50 [[Motion]] and 50 [[Sound]] | 15
+[Physical Action](Physical-Actions), [Triggered Action](Triggered-Actions) | [Primary Weapon](Primary-Weapon-Condition):
+ [Crossbow](Crossbow) | 50 [[Motion]] and 50 [[Sound]] | 15
 
 ## [[Trigger]] ##
 
