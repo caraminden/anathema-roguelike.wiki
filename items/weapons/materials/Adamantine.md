@@ -6,7 +6,7 @@ Weapon | [Base Speed](Base Weapon Speed) | [Base Damage](Base Weapon Damage) | [
 :-- | :-- | :-- | :--
 Adamantine [Knife](Knives) | 0.5 | 20 | 1
 Adamantine [Dagger](Daggers) | 0.75 | 25 | 1.5
-Adamantine [Short Sword](Short Swords) | 1 | 30 | 2.5
+Adamantine [Short Sword](Short-Swords) | 1 | 30 | 2.5
 Adamantine [Rapier](Rapiers) | 0.75 | 20 | 2
 Adamantine [Katana](Katanas) | 1.25 | 25 | 3
 Adamantine [Claymore](Claymores) | 1.5 | 30 | 5
