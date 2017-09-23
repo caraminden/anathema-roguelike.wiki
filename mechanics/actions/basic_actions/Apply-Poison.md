@@ -16,7 +16,7 @@ Action Type | [[Conditions]] | [[Stimuli]] Generation |[[Endurance]] Cost
 
 ## [[Trigger]] ##
 
-[Triggers](Trigger) when making a [Weapon Attack](Weapon Attacks) with the poisoned [Weapon](Weapons)
+[Triggers](Trigger) when making a [Weapon Attack](Weapon-Attacks) with the poisoned [Weapon](Weapons)
 
 ## Effect ##
 
