@@ -2,4 +2,4 @@ Unlike most games, there are no arbitrary limits to how many Amulets a character
 
 ## Enchantments ##
 
-Amulets are always [Enchanted](Enchantments) with [[Armor Enchantments]], but they are much better than [Armor](Armors) at containing the [[Arcane Resonance]] of those [Enchantments](Armor Enchantments). Any [Enchantment](Armor-Enchantments) on an Amulet generates only 25% of the [[Arcane Resonance]] it would on a piece of [Armor](Armors).
+Amulets are always [Enchanted](Enchantments) with [[Armor Enchantments]], but they are much better than [Armor](Armors) at containing the [[Arcane Resonance]] of those [Enchantments](Armor-Enchantments). Any [Enchantment](Armor-Enchantments) on an Amulet generates only 25% of the [[Arcane Resonance]] it would on a piece of [Armor](Armors).
