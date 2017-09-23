@@ -1,4 +1,4 @@
-[[Foes]] with the Belching [Trait](Traits) will occasionally create an area of one of the following [[Features]] in a [[Cone]]:2 in front of themselves.
+[[Foes]] with the Belching [Trait](Traits) will occasionally create an area of one of the following [[Features]] in a [[Cone]]: 2 in front of themselves.
 
 * [[Tar]]
 * [[Mud]]
