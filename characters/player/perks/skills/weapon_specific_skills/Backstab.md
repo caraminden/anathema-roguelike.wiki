@@ -4,8 +4,7 @@ Backstab is a [Weapon Specific Skill](Weapon-Specific-Skills) that triggers auto
 
 Action Type | [[Conditions]] | [[Stimuli]] Generation | [[Endurance]] Cost
 :-- | :-- | :-- | :--
-[Physical Action](Physical-Actions), [Triggered Action](Triggered-Actions) | [Primary Weapon](Primary-Weapon-Condition):
- [Short Blade](Short-Blades) | None | 0
+[Physical Action](Physical-Actions), [Triggered Action](Triggered-Actions) | [Primary Weapon](Primary-Weapon-Condition): [Short Blade](Short-Blades) | None | 0
 
 ## [[Trigger]] ##
 
