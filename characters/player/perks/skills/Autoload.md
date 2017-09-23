@@ -1,4 +1,4 @@
-Automatically reload [[Crossbows]] as part of any [Ranged Weapon Attack](Ranged Weapon Attacks) with a [Crossbow](Crossbows) in the [[Primary Weapon]] slot.
+Automatically reload [[Crossbows]] as part of any [Ranged Weapon Attack](Ranged-Weapon-Attacks) with a [Crossbow](Crossbows) in the [[Primary Weapon]] slot.
 
 ## Action Properties ##
 
