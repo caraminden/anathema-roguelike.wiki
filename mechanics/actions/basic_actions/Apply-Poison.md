@@ -8,6 +8,8 @@ Action Type | [[Duration]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Gen
 
 Once the potion has been applied, the character gains the following [Triggered Action](Triggered-Actions)
 
+#Poison Target#
+
 ## Action Properties ##
 
 Action Type | [[Conditions]] | [[Stimuli]] Generation |[[Endurance]] Cost
