@@ -1,4 +1,4 @@
-Unlike most games, there are no arbitrary limits to how many Amulets a character can wear, but if they wear more than 1 Amulet the Amulets will start to jangle against each other causing [[Actions]] the character takes to generate 50% more [[Sound]] for each additional amulet. This extra [[Sound]] generation can be mitigated with additional [[Attenuation]], but since the penalty is multiplicative it will be much harder to overcome for [[Actions]] that generate substantial amounts of [[Sound]].
+Unlike most games, there are no arbitrary limits to how many Amulets a character can wear, but if they wear more than 1, the Amulets will inevitably start to jangle against each other, causing any [[Actions]] the character takes to generate 50% more [[Sound]] for each additional Amulet. This extra [[Sound]] generation can be mitigated with additional [[Attenuation]], but since the penalty is multiplicative it will be much harder to overcome for [[Actions]] that generate substantial amounts of [[Sound]].
 
 ## Enchantments ##
 
