@@ -2,7 +2,7 @@ Druids are strongly attuned with nature teaching them [[Spells]] that harness th
 
 Level | Perks
 :-- | :--
-1  | [Shapeshift: Panther](Shapeshift Panther), Learn or [Specialize](Ability Specializations) in a [Level 1 Druid Spell](Level 1 Druid Spells)
+1  | [Shapeshift: Panther](Shapeshift-Panther), Learn or [Specialize](Ability-Specializations) in a [Level 1 Druid Spell](Level 1 Druid Spells)
 2  | Learn or [Specialize](Ability Specializations) in a [Level 1 Druid Spell](Level 1 Druid Spells), +1 [[Spell Mastery]]
 3  | +1 [[Blunt Weapon Mastery]], +1 [[Shapeshifting Mastery]]
 4  | Learn or [Specialize](Ability Specializations) in a [Level 1 Druid Spell](Level 1 Druid Spells), +1 [[Spell Mastery]]
