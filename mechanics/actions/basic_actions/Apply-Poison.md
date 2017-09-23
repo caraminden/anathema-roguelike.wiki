@@ -8,19 +8,19 @@ Action Type | [[Duration]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Gen
 
 Once the potion has been applied, the character gains the following [Triggered Action](Triggered-Actions)
 
-##Poison Target##
+# Poison Target #
 
-### Action Properties ###
+## Action Properties ##
 
 Action Type | [[Conditions]] | [[Stimuli]] Generation |[[Endurance]] Cost
 :-- | :-- | :-- | :--
 [Physical Action](Physical-Actions), [Triggered Action](Triggered-Actions) | None | None | 0
 
-### [[Trigger]] ###
+## [[Trigger]] ##
 
 [Triggers](Trigger) when making a [Weapon Attack](Weapon-Attacks) with the poisoned [Weapon](Weapons)
 
-### Effect ###
+## Effect ##
 
 [Poison](Poisons) dependent effect
 
