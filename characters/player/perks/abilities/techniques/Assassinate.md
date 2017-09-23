@@ -8,8 +8,8 @@ Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Genera
 
 ## Effect ##
 
-+10 [[Bonus Weapon Damage]]
-Deal [[Weapon Damage]] to the target
+* +10 [[Bonus Weapon Damage]]
+* Deal [[Weapon Damage]] to the target
 
 ## Benefits of Specialization ##
 
