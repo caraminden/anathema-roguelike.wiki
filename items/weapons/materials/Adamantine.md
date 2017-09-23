@@ -2,7 +2,7 @@ Adamantine is a strong [[Metal]] used to make [[Weapons]]. Adamantine [[Weapons]
 
 ## List of Adamantine Weapons ##
 
-Weapon | [Base Speed](Base Weapon Speed) | [Base Damage](Base Weapon Damage) | [Weight](Weapon Weight)
+Weapon | [Base Speed](Base-Weapon-Speed) | [Base Damage](Base-Weapon-Damage) | [Weight](Weapon-Weight)
 :-- | :-- | :-- | :--
 Adamantine [Knife](Knives) | 0.5 | 20 | 1
 Adamantine [Dagger](Daggers) | 0.75 | 25 | 1.5
