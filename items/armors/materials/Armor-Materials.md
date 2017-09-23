@@ -8,7 +8,7 @@ Armor can be crafted using many different Materials, each Material has its own b
 * [[Plate]]
 * [[Umbralsilk]]
 * [[Dragonhide]]
-* [Cold Iron](Cold Iron Armors)
+* [Cold Iron](Cold-Iron-Armors)
 * [[Blacksteel]]
 * [[Shadoweave]]
 * [[Silenai Crystal]]
