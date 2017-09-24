@@ -12,7 +12,7 @@ Upon taking any [[Damage]] the affected character will instantly teleport to a r
 
 ## Benefits of Specialization ##
 
-[Specialization](Ability Specializations) Level | Benefit
+[Specialization](Ability-Specializations) Level | Benefit
 :-- | :--
 1 | [[Location]] of teleport cannot be within [[Circle]]: 1
 2 | [[Location]] of teleport cannot be within [[Circle]]: 2
