@@ -13,7 +13,7 @@ A [Bomb](Bombs) that explodes into a torrent of fire.
 
 ## Benefits of Specialization ##
 
-[Specialization](Ability Specializations) Level | Benefit
+[Specialization](Ability-Specializations) Level | Benefit
 :-- | :--
 1 | -50 [[Sound]] at the targeted [[Location]]
 2 | -5 [[Weight]]
