@@ -1,4 +1,4 @@
-Damage Resistance reduces incoming [[Damage]] of a specified [Damage Type](Damage Types) or done with a [Weapon](Weapons) made from a specific [Material](Weapon-Materials).
+Damage Resistance reduces incoming [[Damage]] of a specified [Damage Type](Damage-Types) or done with a [Weapon](Weapons) made from a specific [Material](Weapon-Materials).
 
 ## Example ##
 
