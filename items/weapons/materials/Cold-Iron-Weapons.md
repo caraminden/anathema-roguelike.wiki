@@ -1,12 +1,12 @@
-Cold Iron is magically forged to be lighter than most metals, yet [[Weapons]] made with Cold Iron are still strong enough to deal fairly good [Base Damage](Base Weapon Damage).
+Cold Iron is magically forged to be lighter than most metals, yet [[Weapons]] made with Cold Iron are still strong enough to deal fairly good [Base Damage](Base-Weapon-Damage).
 
 ## List of Cold Iron Weapons ##
 
-Weapon | [Base Speed](Base Weapon Speed) | [Base Damage](Base Weapon Damage) | [Weight](Weapon Weight)
+Weapon | [Base Speed](Base-Weapon-Speed) | [Base Damage](Base-Weapon-Damage) | [Weight](Weapon-Weight)
 :-- | :-- | :-- | :--
 Cold Iron [Knife](Knives) | 0.5 | 15 | 0.5
 Cold Iron [Dagger](Daggers) | 0.75 | 18.75 | 0.75
-Cold Iron [Short Sword](Short Swords) | 1 | 22.5 | 1.25
+Cold Iron [Short Sword](Short-Swords) | 1 | 22.5 | 1.25
 Cold Iron [Rapier](Rapiers) | 0.75 | 15 | 1
 Cold Iron [Katana](Katanas) | 1.25 | 18.75 | 1.5
 Cold Iron [Claymore](Claymores) | 1.5 | 22.5 | 2.5
