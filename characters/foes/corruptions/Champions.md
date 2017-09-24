@@ -8,4 +8,4 @@ Champions are represented by uppercase letters and are always colored yellow.n
 * [[Immune]]: Light
 * [[Vulnerable]]: Shadow
 * Up to 5 [[Imbued Traits]]
-* +75 [[Arcane Resonance]] per [Imbued Trait](Imbued Traits)
+* +75 [[Arcane Resonance]] per [Imbued Trait](Imbued-Traits)
