@@ -1,4 +1,4 @@
-Applies a [Poison](Poisons) to a [Weapon](Weapons) in either the [[Primary Weapon]], or [[Secondary Weapon]] slot. Once applied, the [Poison's](Poisons) [Effect](Effects) will be applied to the next enemy [Attacked](Weapon-Attacks) with that [Weapon](Weapons).
+Applies a [Poison](Poisons) to a [Weapon](Weapons) in either the [[Primary Weapon]], or [[Secondary Weapon]] slot. Once applied, the [Poison's](Poisons) [Effect](Effects) will be applied to the next enemy [Attacked](Weapon-Attacks) with that [Weapon](Weapons). [[Poisons]] cannot be applied to [[Blunt Weapons]].
 
 ## Action Properties ##
 
