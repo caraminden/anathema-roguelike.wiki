@@ -1,1 +1,1 @@
-[[Foes]] with the Emanating [Trait](Traits) have a permanent [Aura](Aura Actions) that inflicts a specified [Status Effect](Status Effects) on all enemies within [[Circle]]:4.
+[[Foes]] with the Emanating [Trait](Traits) have a permanent [Aura](Aura-Actions) that inflicts a specified [Status Effect](Status-Effects) on all enemies within [[Circle]]: 4.
