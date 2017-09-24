@@ -4,7 +4,7 @@ To create a character, you must first set your [[Attributes]], each [[Attributes
 
 ### Examples ###
 
-One character might choose to add 3 points to each [Attribute](Attributes), resulting in a value of 6 for each [Attribute](Attributes). Another character might instead focus on 2 [[Attributes]] giving +7 to each of them and +1 to another.
+One character might choose to add 3 points to each [Attribute](Attributes), resulting in a value of 6 for each [Attribute](Attributes). Another character might instead focus on 2 [[Attributes]] giving +5 to each of them, +2 to 2 others and only +1 to the [Attribute](Attributes) they care least about.
 
 ## Class Selection ##
 
