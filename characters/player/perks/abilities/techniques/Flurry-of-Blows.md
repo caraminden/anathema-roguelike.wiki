@@ -17,6 +17,6 @@ Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Genera
 
 [Specialization](Ability Specializations) Level | Benefit
 :-- | :--
-1 | Attack an additional time dealing [[Weapon Damage]] * 0.6
+1 | Attack an additional time dealing 60% of [[Weapon Damage]]
 2 | +20% [[Weapon Speed]]
-3 | Attack an additional time dealing [[Weapon Damage]] * 0.6
+3 | Attack an additional time dealing 60% of [[Weapon Damage]]
