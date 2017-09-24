@@ -8,13 +8,13 @@ An [Elixir](Elixirs) that causes a character's body to erupt into bright blue ma
 
 ## Effect ##
 
-Become a Bright blue [Light Source](Light Sources).
+Become a Bright blue [Light Source](Light-Sources).
 
 [[Unarmed]] gains the [[Effects]] of [[Fire Enchanted]]
 
 ## Benefits of Specialization ##
 
-[Specialization](Ability Specializations) Level | Benefit
+[Specialization](Ability-Specializations) Level | Benefit
 :-- | :--
 1 | +10% [[Potency]]
 2 | +15% [[Potency]]
