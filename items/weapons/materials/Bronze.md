@@ -2,11 +2,11 @@ Bronze is the most basic [[Metal]] used to make [[Weapons]], it is an alloy of c
 
 ## List of Bronze Weapons ##
 
-Weapon | [Base Speed](Base Weapon Speed) | [Base Damage](Base Weapon Damage) | [Weight](Weapon Weight)
+Weapon | [Base Speed](Base-Weapon-Speed) | [Base Damage](Base-Weapon-Damage) | [Weight](Weapon-Weight)
 :-- | :-- | :-- | :--
 Bronze [Knife](Knives) | 0.5 | 10 | 1
 Bronze [Dagger](Daggers) | 0.75 | 12.5 | 1.5
-Bronze [Short Sword](Short Swords) | 1 | 15 | 2.5
+Bronze [Short Sword](Short-Swords) | 1 | 15 | 2.5
 Bronze [Rapier](Rapiers) | 0.75 | 10 | 2
 Bronze [Katana](Katanas) | 1.25 | 12.5 | 3
 Bronze [Claymore](Claymores) | 1.5 | 15 | 5
