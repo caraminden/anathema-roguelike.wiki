@@ -1,4 +1,4 @@
-Makes several rapid [[Unarmed]] [Attacks](Weapon Attacks) in quick succession
+Makes several rapid [[Unarmed]] [Attacks](Weapon-Attacks) in quick succession
 
 ## Action Properties ##
 
