@@ -1,0 +1,1 @@
+Weapon Condition is a [Condition](Conditions) that restricts [[Actions]] to be usable only with [Weapon](Weapons) of the type specified by the [Condition](Conditions).
