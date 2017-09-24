@@ -14,6 +14,6 @@ Characters affected by Calm forget any stimuli they had sensed recently. The aff
 
 [Specialization](Ability-Specializations) Level | Benefit
 :-- | :--
-1 | Loses [Target](Target-Condition): Enemy and gains [[Area of Effect]] of [[Circle]]:1, +25 [[Arcane Resonance]]
+1 | Loses [Target](Target-Condition): Enemy and gains [[Area of Effect]] of [[Circle]]: 1, +25 [[Arcane Resonance]]
 2 | Increases [[Area of Effect]] to [[Burst]]:2, +35 [[Arcane Resonance]]
 3 | Increases [[Area of Effect]] to [[Circle]]:2, +45 [[Arcane Resonance]]
