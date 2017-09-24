@@ -8,8 +8,8 @@ A [Bomb](Bombs) that explodes into a torrent of fire.
 
 ## Effect ##
 
-* Creates [[Fire]] in [[Circle]]:1.
-* Creates 200 [[Sound]] at the targeted [[Location]].
+* Creates [[Fire]] in [[Circle]]: 1
+* Creates 200 [[Sound]] at the targeted [[Location]]
 
 ## Benefits of Specialization ##
 
