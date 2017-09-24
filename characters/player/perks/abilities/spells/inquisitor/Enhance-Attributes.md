@@ -4,7 +4,7 @@ Improves all of a character's [[Attributes]].
 
 Action Type | [[Conditions]] | [[Action Speed]] | [[Duration]] | [[Stimuli]] Generation | [[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :--
-[Magic Action](Magic Actions), [Buff Action](Buff Actions) | None | Standard | Very Long | 50 [[Sound]], 25 [[Motion]], and 50 [[Arcane Resonance]] | 10
+[Magic Action](Magic-Actions), [Buff Action](Buff-Actions) | None | Standard | Very Long | 50 [[Sound]], 25 [[Motion]], and 50 [[Arcane Resonance]] | 10
 
 ## Effect ##
 
@@ -12,7 +12,7 @@ Action Type | [[Conditions]] | [[Action Speed]] | [[Duration]] | [[Stimuli]] Gen
 
 ## Benefits of Specialization ##
 
-[Specialization](Ability Specializations) Level | Benefit
+[Specialization](Ability-Specializations) Level | Benefit
 :-- | :--
 1 | +1 to all [[Attributes]], +20 [[Arcane Resonance]]
 2 | +1 to all [[Attributes]], +30 [[Arcane Resonance]]
