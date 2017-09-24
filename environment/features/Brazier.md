@@ -1,1 +1,1 @@
-Braziers act as a Standard [Light Source](Light Sources).
+Braziers act as a Standard [Light Source](Light-Sources).
