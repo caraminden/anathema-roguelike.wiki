@@ -4,7 +4,7 @@ Faeries are represented by the letter "f"
 
 * [[Winged]]
 * [[Elusive]]: [[Veil]]
-* [[Vulnerable]]: [Cold Iron](Cold Iron Weapons)
+* [[Vulnerable]]: [Cold Iron](Cold-Iron-Weapons)
 
 ## Restricted [[Corruptions]] ##
 None
