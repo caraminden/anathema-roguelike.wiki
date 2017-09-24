@@ -1,4 +1,4 @@
-Blunt Weapon Mastery improves a character's ability to use [[Blunt Weapons]], along with the bonuses listed below Blunt Weapon Mastery also increases the power of [[Crushing Blow]], the [Weapon Specific Skill](Weapon Specific Skills) granted by Blunt Weapon Mastery.
+Blunt Weapon Mastery improves a character's ability to use [[Blunt Weapons]], along with the bonuses listed below Blunt Weapon Mastery also increases the power of [[Crushing Blow]], the [Weapon Specific Skill](Weapon-Specific-Skills) granted by Blunt Weapon Mastery.
 
 Mastery Level | Benefits
 :-- | :--
