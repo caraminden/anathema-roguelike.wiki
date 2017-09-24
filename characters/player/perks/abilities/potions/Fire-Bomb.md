@@ -17,4 +17,4 @@ A [Bomb](Bombs) that explodes into a torrent of fire.
 :-- | :--
 1 | -50 [[Sound]] at the targeted [[Location]]
 2 | -5 [[Weight]]
-3 | Increases the [[Area of Effect]] to [[Circle]]:2
+3 | Increases the [[Area of Effect]] to [[Circle]]: 2
