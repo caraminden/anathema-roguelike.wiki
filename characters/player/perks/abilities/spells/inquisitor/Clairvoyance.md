@@ -14,6 +14,6 @@ Gain sight in a [[Circle]]: 2 around the targeted [[Location]].
 
 [Specialization](Ability-Specializations) Level | Benefit
 :-- | :--
-1 | Increased [[Area of Effect]] to [[Circle]]:3, +40 [[Arcane Resonance]]
+1 | Increased [[Area of Effect]] to [[Circle]]: 3, +40 [[Arcane Resonance]]
 2 | +30% [[Duration]], +20 [[Arcane Resonance]]
-3 | Increased [[Area of Effect]] to [[Circle]]:4, +40 [[Arcane Resonance]]
+3 | Increased [[Area of Effect]] to [[Circle]]: 4, +40 [[Arcane Resonance]]
