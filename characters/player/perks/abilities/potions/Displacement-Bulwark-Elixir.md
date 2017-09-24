@@ -8,12 +8,12 @@ An [Elixir](Elixirs) that provides a rather unusual form of defense. Any [[Damag
 
 ## Effect ##
 
-Upon taking any [[Damage]] the affected character will instantly teleport to a random [[Location]] within [[Circle]]:4 and remove the [Effect](Effects).
+Upon taking any [[Damage]] the affected character will instantly teleport to a random [[Location]] within [[Circle]]: 4 and remove the [Effect](Effects).
 
 ## Benefits of Specialization ##
 
 [Specialization](Ability Specializations) Level | Benefit
 :-- | :--
-1 | [[Location]] of teleport cannot be within [[Circle]]:1
-2 | [[Location]] of teleport cannot be within [[Circle]]:2
-3 | [[Location]] of teleport cannot be within [[Circle]]:3
+1 | [[Location]] of teleport cannot be within [[Circle]]: 1
+2 | [[Location]] of teleport cannot be within [[Circle]]: 2
+3 | [[Location]] of teleport cannot be within [[Circle]]: 3
