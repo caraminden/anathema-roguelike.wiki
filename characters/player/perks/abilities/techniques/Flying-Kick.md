@@ -3,7 +3,7 @@ A flying kick towards an enemy
 ## Action Properties ##
 
 Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation | [[Endurance]] Cost
-:-- | :-- | :-- | :-- | :-- | :-- | :--
+:-- | :-- | :-- | :-- | :-- | :--
 [Physical Action](Physical Actions), [Weapon Attack](Weapon Attacks) | Short | [[Line of Sight]], [[Line of Effect]], [Target](Target Condition): Enemy | Standard | 150 [[Motion]] and 50 [[Sound]] | 100
 
 ## Effect ##
