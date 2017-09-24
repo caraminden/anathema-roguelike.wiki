@@ -4,7 +4,7 @@ A flying kick towards an enemy
 
 Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation | [[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :--
-[Physical Action](Physical Actions), [Weapon Attack](Weapon Attacks) | Short | [[Line of Sight]], [[Line of Effect]], [Target](Target Condition): Enemy | Standard | 150 [[Motion]] and 50 [[Sound]] | 100
+[Physical Action](Physical-Actions), [Weapon Attack](Weapon-Attacks) | Short | [[Line of Sight]], [[Line of Effect]], [Target](Target-Condition): Enemy | Standard | 150 [[Motion]] and 50 [[Sound]] | 100
 
 ## Effect ##
 
@@ -14,7 +14,7 @@ Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Genera
 
 ## Benefits of Specialization ##
 
-[Specialization](Ability Specializations) Level | Benefit
+[Specialization](Ability-Specializations) Level | Benefit
 :-- | :--
 1 | -10 [[Endurance]] Cost
 2 | -15 [[Endurance]] Cost
