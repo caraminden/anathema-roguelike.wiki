@@ -5,6 +5,6 @@ Along with its ink black hue, the hide of black dragons is well known to have so
 [Slot](Equipment Slots) | [[Concealment]] | [[Veil]] | [[Attenuation]] | [[Weight]]
 :-- | :-- | :-- | :-- | :--
 Dragonhide [Helm](Helms) | 15 | 10 | 17.5 | 2
-Dragonhide [Chest Armor](Chest Armors) | 30 | 7.5 | 26.25 | 5
+Dragonhide [Chest Armor](Chest-Armors) | 30 | 7.5 | 26.25 | 5
 Dragonhide [[Pants]] | 22.5 | 7.5 | 26.25 | 3
 Dragonhide [[Boots]] | 22.5 | 5 | 35 | 3
