@@ -3,8 +3,8 @@ Drinking an [Elixir](Elixirs) applies its [Effect](Effects) to the character tha
 ## Action Properties ##
 
 Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation | [[Endurance]] Cost
-:-- | :-- | :-- | :-- | :-- | :-- | :--
-[Physical Action](Physical Actions) | None | None | Standard | 50 [[Motion]] | 20
+:-- | :-- | :-- | :-- | :-- | :--
+[Physical Action](Physical-Actions) | None | None | Standard | 50 [[Motion]] | 20
 
 ## Effect ##
 * [Elixir](Elixirs) dependant
