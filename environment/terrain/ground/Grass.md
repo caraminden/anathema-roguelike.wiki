@@ -1,1 +1,1 @@
-Grass is very similar to [[Stone]] and has no notable properties.
+Grass is very similar to [[Stone]], except that it is flammable, and if lit on [[Fire]] will become dirt once extinguished.
