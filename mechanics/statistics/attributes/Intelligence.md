@@ -10,4 +10,4 @@ Each point of Intelligence increases a character's [[Sense Magic]] by 1
 
 ## Reduced Status Effect Duration ##
 
-The [[Duration]] of [[Status Effects]] caused by [Magic Actions](Magic Actions) is reduced by the affected character's Intelligence, the normal [[Duration]] is multiplied by (1 - Intelligence/(Intelligence + 10)).
+The [[Duration]] of [[Status Effects]] caused by [Magic Actions](Magic-Actions) is reduced by the affected character's Intelligence, the normal [[Duration]] is multiplied by (1 - Intelligence/(Intelligence + 10)).
