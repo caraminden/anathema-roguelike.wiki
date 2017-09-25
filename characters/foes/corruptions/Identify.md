@@ -1,3 +1,3 @@
-Upon killing a [Zealot](Zealots) or [Champion](Champions), there is a chance the [[Player]] will notice unique aspects of the resonance of that enemy's [[Imbued Traits]] and therefore recognize them when [Sensing](Magic Sense) future enemies with the same [[Imbued Traits]].
+Upon killing a [Zealot](Zealots) or [Champion](Champions), there is a chance the [[Player]] will notice unique aspects of the resonance of that enemy's [[Imbued Traits]] and therefore recognize them when [Sensing](Magic-Sense) future enemies with the same [[Imbued Traits]].
 
 The [Player's](Player) chance to Identify the [[Imbued Traits]] of their [[Foes]] is equal to 1% per point of [[Perception]].
