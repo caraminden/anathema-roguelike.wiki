@@ -2,11 +2,11 @@ Iridium is the heaviest [[Metal]] known to exist, far to heavy to use to craft [
 
 ## List of Iridium Weapons ##
 
-Weapon | [Base Speed](Base Weapon Speed) | [Base Damage](Base Weapon Damage) | [Weight](Weapon Weight)
+Weapon | [Base Speed](Base-Weapon-Speed) | [Base Damage](Base-Weapon-Damage) | [Weight](Weapon-Weight)
 :-- | :-- | :-- | :--
 Iridium [Knife](Knives) | 0.5 | 20 | 2
 Iridium [Dagger](Daggers) | 0.75 | 25 | 3
-Iridium [Short Sword](Short Swords) | 1 | 30 | 5
+Iridium [Short Sword](Short-Swords) | 1 | 30 | 5
 Iridium [Rapier](Rapiers) | 0.75 | 20 | 4
 Iridium [Katana](Katanas) | 1.25 | 25 | 6
 Iridium [Claymore](Claymores) | 1.5 | 30 | 10
