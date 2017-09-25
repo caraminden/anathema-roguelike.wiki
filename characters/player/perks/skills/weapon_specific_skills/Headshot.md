@@ -6,7 +6,7 @@ You take your time to aim exactly where you know your arrow will deal the most d
 ## Action Properties ##
 
 Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation |[[Endurance]] Cost
-:-- | :-- | :-- | :-- | :-- | :-- | :-- | :--
+:-- | :-- | :-- | :-- | :-- | :--
 [Physical Action](Physical-Actions), [Targeted Action](Targeted-Actions) | [[Weapon Range]] | [Primary Weapon](Primary-Weapon-Condition):[Bow](Bows), [[Line of Sight]] and [[Line of Effect]] | Extremely Slow | 50 [[Sound]] and 50 [[Motion]] | 30
 
 ## Effect ##
