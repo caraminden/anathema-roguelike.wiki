@@ -11,7 +11,7 @@ Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Genera
 Increases [[Weapon Damage Multiplier]] by 150%
 Deal [[Weapon Damage]] to the target
 
-If Hurl Blade kills the target your [Weapon](Weapons) will be left on the targeted [[Location]], otherwise it will be lodged in the target and you must kill the target to retrieve your weapon.
+If Hurl Blade kills the target your [Weapon](Weapons) will be left on the targeted [[Location]], otherwise it will be lodged in the target and you must kill it to retrieve your weapon.
 
 ## Benefits of Specialization ##
 
