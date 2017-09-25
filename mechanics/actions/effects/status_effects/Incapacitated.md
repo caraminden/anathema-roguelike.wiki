@@ -1,1 +1,1 @@
-An Incapacitated character cannot take any [[Actions]] while affected by the [Status Effect](Status-Effects).
+An Incapacitated character cannot take any [[Actions]] while affected by this [Status Effect](Status-Effects).
