@@ -1,5 +1,5 @@
 [[Foes]] with the Immune [Trait](Traits) gain 
-[[Immunity]] to the specified [Damage Type](Damage Types), [Weapon Material](Weapon Materials), or group of [[Weapon Materials]]
+[[Immunity]] to the specified [Damage Type](Damage Types), [Weapon Material](Weapon-Materials), or group of [[Weapon Materials]]
 
 ## Restrictions ##
 
