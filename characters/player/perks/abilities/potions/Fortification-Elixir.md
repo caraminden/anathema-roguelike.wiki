@@ -12,7 +12,7 @@ An [Elixir](Elixirs) that grants Physical [[Damage Resistance]].
 
 ## Benefits of Specialization ##
 
-[Specialization](Ability Specializations) Level | Benefit
+[Specialization](Ability-Specializations) Level | Benefit
 :-- | :--
 1 | +30% [[Potency]]
 2 | +30% [[Potency]]
