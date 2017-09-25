@@ -1,12 +1,12 @@
-Iron is a strong [[Metal]] used to make [[Weapons]] that can deal higher [Base Damage](Base Weapon Damage) than [[Bronze]] [[Weapons]] at a similar [Weight](Weapon Weight).
+Iron is a strong [[Metal]] used to make [[Weapons]] that can deal higher [Base Damage](Base-Weapon-Damage) than [[Bronze]] [[Weapons]] at a similar [Weight](Weapon-Weight).
 
 ## List of Iron Weapons ##
 
-Weapon | [Base Speed](Base Weapon Speed) | [Base Damage](Base Weapon Damage) | [Weight](Weapon Weight)
+Weapon | [Base Speed](Base-Weapon-Speed) | [Base Damage](Base-Weapon-Damage) | [Weight](Weapon-Weight)
 :-- | :-- | :-- | :--
 Iron [Knife](Knives) | 0.5 | 15 | 1
 Iron [Dagger](Daggers) | 0.75 | 18.75 | 1.5
-Iron [Short Sword](Short Swords) | 1 | 22.5 | 2.5
+Iron [Short Sword](Short-Swords) | 1 | 22.5 | 2.5
 Iron [Rapier](Rapiers) | 0.75 | 15 | 2
 Iron [Katana](Katanas) | 1.25 | 18.75 | 3
 Iron [Claymore](Claymores) | 1.5 | 22.5 | 5
