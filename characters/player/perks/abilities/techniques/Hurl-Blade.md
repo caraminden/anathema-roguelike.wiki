@@ -1,10 +1,10 @@
-Throw a [Long Blade](Long Blades) at the target.
+Throw a [Long Blade](Long-Blades) at the target.
 
 ## Action Properties ##
 
 Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation | [[Endurance]] Cost
-:-- | :-- | :-- | :-- | :-- | :-- | :-- | :--
-[Physical Action](Physical Actions), [Weapon Attack](Weapon Attacks) | [[Throwing Range]] | [[Line of Sight]], [[Line of Effect]], [Target](Target Condition): Enemy, [Primary Weapon](Primary Weapon Condition): [Long Blade](Long Blades) | Standard | 80 [[Motion]] and 30 [[Sound]] | 75
+:-- | :-- | :-- | :-- | :-- | :--
+[Physical Action](Physical-Actions), [Weapon Attack](Weapon-Attacks) | [[Throwing Range]] | [[Line of Sight]], [[Line of Effect]], [Target](Target-Condition): Enemy, [Primary Weapon](Primary-Weapon-Condition): [Long Blade](Long-Blades) | Standard | 80 [[Motion]] and 30 [[Sound]] | 75
 
 ## Effect ##
 
@@ -15,7 +15,7 @@ If Hurl Blade kills the target your [Weapon](Weapons) will be left on the target
 
 ## Benefits of Specialization ##
 
-[Specialization](Ability Specializations) Level | Benefit
+[Specialization](Ability-Specializations) Level | Benefit
 :-- | :--
 1 | +15% [[Weapon Damage Multiplier]]
 2 | +1 [[Range]]
