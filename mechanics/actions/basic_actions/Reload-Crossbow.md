@@ -3,8 +3,8 @@ Loads another bolt into the [Crossbow](Crossbows) equipped in either your [[Prim
 ## Action Properties ##
 
 Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation
-:-- | :-- | :-- | :-- | :-- | :--
-[Physical Action](Physical Actions) | Very Slow | [[Primary Weapon Condition]]: [Crossbow](Crossbows) or [[Secondary Weapon Condition]]: [Crossbow](Crossbows) | Very Slow | 40 [[Sound]] and 20 [[Motion]]
+:-- | :-- | :-- | :-- | :--
+[Physical Action](Physical-Actions) | Very Slow | [[Primary Weapon Condition]]: [Crossbow](Crossbows) or [[Secondary Weapon Condition]]: [Crossbow](Crossbows) | Very Slow | 40 [[Sound]] and 20 [[Motion]]
 
 ## Effect ##
 * The [Crossbow](Crossbows) becomes [[Loaded]].
