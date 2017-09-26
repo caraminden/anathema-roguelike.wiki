@@ -26,4 +26,4 @@ Level | Leveling Bonus
 22 | +10 [[Veil]]
 23 | +1 to any [Mastery](Masteries)
 24 | +1 to any [Attribute](Attributes)
-25 | +1 to any [Attribute](Attributes), +1 to any [Mastery](Masteries), and +1 [Ability-Specialization](Ability Specializations)
+25 | +1 to any [Attribute](Attributes), +1 to any [Mastery](Masteries), and +1 [Ability Specialization](Ability-Specializations)
