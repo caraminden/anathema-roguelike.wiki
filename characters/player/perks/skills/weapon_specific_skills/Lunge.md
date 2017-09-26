@@ -6,7 +6,8 @@ If you would move into [[Melee Range]] with an enemy, you instead make a lunging
 
 Action Type | [[Conditions]] | [[Stimuli]] Generation | [[Endurance]] Cost
 :-- | :-- | :-- | :--
-[Physical Action](Physical-Actions), [Triggered Action](Triggered-Actions) | 234 | 50 [[Motion]] | 0
+[Physical Action](Physical-Actions), [Triggered Action](Triggered-Actions) | [Primary Weapon](Primary-Weapon-Condition):
+[Spear](Spears) | 50 [[Motion]] | 0
 
 ## Trigger ##
 [Triggers](Trigger) when using a [Physical](Physical-Actions) [Movement Action](Movement-Actions) to move into [[Melee Range]] of an enemy from further than [[Melee Range]].
