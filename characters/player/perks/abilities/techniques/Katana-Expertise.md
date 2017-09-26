@@ -1,13 +1,13 @@
-Training exclusively with the [Katana](Katanas) grants extra bonuses to [Attacks](Weapon Attacks) with that specific type of [Long Blade](Long Blades).
+Training exclusively with the [Katana](Katanas) grants extra bonuses to [Attacks](Weapon-Attacks) with that specific type of [Long Blade](Long-Blades).
 
 ## Action Properties ##
 
 Action Type | [[Conditions]] | [[Stimuli]] Generation |[[Endurance]] Cost
-:-- | :-- | :-- | :-- | :-- | :--
-[Physical Action](Physical Actions), [Triggered Action](Triggered Actions) | [Primary Weapon](Primary Weapon Condition): [Katana](Katanas) | None | 0
+:-- | :-- | :-- | :--
+[Physical Action](Physical-Actions), [Triggered Action](Triggered-Actions) | [Primary Weapon](Primary-Weapon-Condition): [Katana](Katanas) | None | 0
 
 ## Trigger ##
-[Triggers](Trigger) when using a [Weapon Attack](Weapon Attacks) with a [Katana](Katanas).
+[Triggers](Trigger) when using a [Weapon Attack](Weapon-Attacks) with a [Katana](Katanas).
 
 ## Effect ##
 
@@ -17,7 +17,7 @@ Action Type | [[Conditions]] | [[Stimuli]] Generation |[[Endurance]] Cost
 
 ## Benefits of Specialization ##
 
-[Specialization](Ability Specializations) Level | Benefit
+[Specialization](Ability-Specializations) Level | Benefit
 :-- | :--
 1 | +5% [[Concealment]]
 2 | +5% [[Attenuation]]
