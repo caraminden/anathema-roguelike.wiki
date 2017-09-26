@@ -1,4 +1,4 @@
-Low Light Vision allows a character to see more easily in conditions of low [[Light]] levels. A character with some amount of Low Light Vision perceives enemies in [Locations](Location) with less than 50% [[Light]] as though they have one higher level of [[Visbility]].
+Low Light Vision allows a character to see more easily in conditions of low [[Light]] levels. A character with some amount of Low Light Vision perceives enemies in [Locations](Location) with less than 50% [[Light]] as though they have one higher level of [[Visibility]].
 
 ## Examples ##
 
