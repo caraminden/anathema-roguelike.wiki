@@ -10,7 +10,7 @@ Level | Perks
 6  | +1 [Technique](Techniques) [Specialization](Ability-Specialization), [[Fortification Elixir]]
 7  | +1 [[Unarmed Mastery]], +1 [Potion](Potionss) [Specialization](Ability-Specialization)
 8  | +1 [Technique](Techniques) [Specialization](Ability-Specialization), [[Flying Kick]]
-9  | +1 [Potion](Potionss) [Specialization](Ability Specialization), +1 [[Unarmed Mastery]]
+9  | +1 [Potion](Potionss) [Specialization](Ability-Specialization), +1 [[Unarmed Mastery]]
 10  | +1 [Technique](Techniques) [Specialization](Ability-Specialization), [[Elixir of Azure Flame]], [[Sure Footing]]
 11  | +1 [Potion](Potionss) [Specialization](Ability-Specialization), +1 [[Unarmed Mastery]]
 12  | +1 [Technique](Techniques) [Specialization](Ability-Specialization), [[Swiftness]]
