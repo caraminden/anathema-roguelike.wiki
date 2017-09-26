@@ -4,7 +4,7 @@ Improves a character's [[Strength]].
 
 Action Type | [[Conditions]] | [[Action Speed]] | [[Duration]] | [[Stimuli]] Generation | [[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :--
-[Magic Action](Magic Actions), [Buff Action](Buff Actions) | None | Standard | Very Long | 50 [[Sound]], 25 [[Motion]], and 50 [[Arcane Resonance]] | 10
+[Magic Action](Magic-Actions), [Buff Action](Buff-Actions) | None | Standard | Very Long | 50 [[Sound]], 25 [[Motion]], and 50 [[Arcane Resonance]] | 10
 
 ## Effect ##
 
@@ -12,7 +12,7 @@ Action Type | [[Conditions]] | [[Action Speed]] | [[Duration]] | [[Stimuli]] Gen
 
 ## Benefits of Specialization ##
 
-[Specialization](Ability Specializations) Level | Benefit
+[Specialization](Ability-Specializations) Level | Benefit
 :-- | :--
 1 | +2 [[Strength]], +20 [[Arcane Resonance]]
 2 | +3 [[Strength]], +30 [[Arcane Resonance]]
