@@ -10,14 +10,14 @@ A [Bomb](Bombs) that explodes in a flash of extremely bright [[Light]], [Blindin
 
 Applies [[Blinded]] to characters within [[Square]]: 1 for a Medium [[Duration]].
 
-Creates a very bright [Light Source](Light Sources) that lasts 3 [[Segments]] at the targeted [[Location]].
+Creates a very bright [Light Source](Light-Sources) that lasts 3 [[Segments]] at the targeted [[Location]].
 
 Creates 100 [[Sound]] at the targeted [[Location]].
 
 
 ## Benefits of Specialization ##
 
-[Specialization](Ability Specializations) Level | Benefit
+[Specialization](Ability-Specializations) Level | Benefit
 :-- | :--
 1 | +10% [[Potency]]
 2 | -20% [[Weight]]
