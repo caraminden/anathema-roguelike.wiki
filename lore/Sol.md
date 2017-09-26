@@ -1,1 +1,1 @@
-Sol is a the God of the Sun, a diety from a hellish plane of endless day where none have ever known the comforting embrace of the night. He recently learned of [[Umbra]] and its glorious night eternal, and has made it his mission to eradicate the shadows of [[Umbra]].
+Sol is a the God of the Sun, a diety from a hellish plane of endless day where none have ever known the comforting embrace of the night. He recently learned of [[Umbra]] and its glorious night eternal, and has made it his divine mandate to eradicate the shadows of [[Umbra]].
