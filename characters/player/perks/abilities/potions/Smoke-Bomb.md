@@ -12,7 +12,7 @@ When [Thrown](Throw), this [Bomb](Bombs) explodes creating [[Smoke]].
 
 ## Benefits of Specialization ##
 
-[Specialization](Ability Specializations) Level | Benefit
+[Specialization](Ability-Specializations) Level | Benefit
 :-- | :--
 1 | Increases the [[Area of Effect]] to [[Circle]]: 1
 2 | Increases the [[Area of Effect]] to [[Burst]]: 2
