@@ -2,7 +2,7 @@ Recurve Bows are the most common type of [Bow](Bows).
 
 ## List of Recurve Bows ##
 
-Weapon | [Base Speed](Base Weapon Speed) | [Base Damage](Base Weapon Damage) | [Weight](Weapon Weight) | [[Range]]
+Weapon | [Base Speed](Base-Weapon-Speed) | [Base Damage](Base-Weapon-Damage) | [Weight](Weapon-Weight) | [[Range]]
 :-- | :-- | :-- | :-- | :--
 [[Oak]] Recurve Bow | 0.75 | 15 | 3 | 5
 [[Ash]] Recurve Bow | 0.75 | 22.5 | 2.25 | 5
