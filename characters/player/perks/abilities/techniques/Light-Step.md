@@ -2,9 +2,9 @@ Significantly reduces the [[Sound]] of [Walking](Walk) and [Running](Run)
 
 ## Action Properties ##
 
-Action Type | [[Conditions]] | [[Stimuli]] Generation |[[Endurance]] Cost
-:-- | :-- | :-- | :-- | :-- | :--
-[Physical Action](Physical Actions), [Triggered Action](Triggered Actions) | None | None | 0
+Action Type | [[Conditions]] | [[Stimuli]] Generation | [[Endurance]] Cost
+:-- | :-- | :-- | :--
+[Physical Action](Physical-Actions), [Triggered Action](Triggered-Actions) | None | None | 0
 
 ## Trigger ##
 
@@ -15,7 +15,7 @@ Action Type | [[Conditions]] | [[Stimuli]] Generation |[[Endurance]] Cost
 
 ## Benefits of Specialization ##
 
-[Specialization](Ability Specializations) Level | Benefit
+[Specialization](Ability-Specializations) Level | Benefit
 :-- | :--
 1 | +10% [[Potency]]
 2 | +15% [[Potency]]
