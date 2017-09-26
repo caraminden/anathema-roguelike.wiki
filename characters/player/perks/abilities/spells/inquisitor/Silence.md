@@ -4,14 +4,14 @@ A spell that can [Silence](Silenced) enemies.
 
 Action Type | [[Conditions]] | [[Range]] | [[Action Speed]] | [[Duration]] | [[Stimuli]] Generation | [[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :-- | :--
-[Magic Action](Magic Actions), [Spell Attack](Spell Attacks), [Debuff Action](Debuff Actions) | [[Line of Sight]], and [Target](Target Condition): Enemy | Long | Standard | Medium | 50 [[Sound]], 25 [[Motion]], and 60 [[Arcane Resonance]] | 10
+[Magic Action](Magic-Actions), [Spell Attack](Spell-Attacks), [Debuff Action](Debuff-Actions) | [[Line of Sight]], and [Target](Target-Condition): Enemy | Long | Standard | Medium | 50 [[Sound]], 25 [[Motion]], and 60 [[Arcane Resonance]] | 10
 
 ## Effect ##
 * [[Silenced]]
 
 ## Benefits of Specialization ##
 
-[Specialization](Ability Specializations) Level | Benefit
+[Specialization](Ability-Specializations) Level | Benefit
 :-- | :--
 1 | +10% [[Potency]], +15 [[Arcane Resonance]]
 2 | +15% [[Potency]], +30 [[Arcane Resonance]]
