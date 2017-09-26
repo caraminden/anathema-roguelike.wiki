@@ -12,4 +12,4 @@ An [Ability](Abilities) that would normally increase [[Movement Speed]] by 40% w
 
 An [Ability](Abilities) that would normally cause [[Crippled]] for 20 [[Segments]] with +20% Potency would instead last 24 [[Segments]] and the [[Crippled]] [Status Effect](Status Effects) would cause a 60% penalty to [[Movement Speed]] instead of the normal 50%.
 
-An [Ability](Abilities) with -10% Potency that creates some [[Tar]] would create [[Tar]] that gives a 45% penalty to [[Movement Speed]] and the [[Endurance]] cost of [Physical](Physical Actions) [[Movement Actions]] instead of the normal 50% penalty.
+An [Ability](Abilities) with -10% Potency that creates some [[Tar]] would create [[Tar]] that gives a 45% penalty to [[Movement Speed]] and the [[Endurance]] cost of [Physical](Physical-Actions) [[Movement Actions]] instead of the normal 50% penalty.
