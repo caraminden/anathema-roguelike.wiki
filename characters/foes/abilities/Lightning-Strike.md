@@ -4,7 +4,7 @@ Calls down lightning upon enemies near the target
 
 Action Type | [[Conditions]] | [[Range]] | [[Action Speed]] | [[Stimuli]] Generation | [[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :--
-[Magic Action](Magic Actions), [Spell Attack](Spell Attacks) | [[Line of Sight]] | Medium | Standard | 50 [[Sound]], 25 [[Motion]], and 25 [[Arcane Resonance]] | 10
+[Magic Action](Magic-Actions), [Spell Attack](Spell-Attacks) | [[Line of Sight]] | Medium | Standard | 50 [[Sound]], 25 [[Motion]], and 25 [[Arcane Resonance]] | 10
 
 ## Effect ##
 
