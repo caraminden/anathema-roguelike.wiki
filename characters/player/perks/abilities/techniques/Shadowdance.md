@@ -3,8 +3,8 @@ Blend into the shadows darting and moving imperceptibly within them, while trave
 ## Action Properties ##
 
 Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation | [[Endurance]] Cost
-:-- | :-- | :-- | :-- | :-- | :-- | :--
-[Physical Action](Physical Actions), [Targeted Action](Targeted Actions) | Short | [[Line of Sight]] and [[Line of Effect]], [[Target Condition]]: [[Light]] < 50% | Standard | 40 [[Sound]] | 80
+:-- | :-- | :-- | :-- | :-- | :--
+[Physical Action](Physical-Actions), [Targeted Action](Targeted-Actions) | Short | [[Line of Sight]] and [[Line of Effect]], [[Target Condition]]: [[Light]] < 50% | Standard | 40 [[Sound]] | 80
 
 ## Effect ##
 * Move to the targeted [[Location]].
@@ -12,7 +12,7 @@ Action Type | [[Range]] | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Genera
 
 ## Benefits of Specialization ##
 
-[Specialization](Ability Specializations) Level | Benefit
+[Specialization](Ability-Specializations) Level | Benefit
 :-- | :--
 1 | +1 [[Range]]
 2 | +10% [[Concealment]]
