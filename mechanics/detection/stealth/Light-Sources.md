@@ -6,5 +6,5 @@ Light Sources project [[Light]] into the environment around them, each Light Sou
 * Torches carried by a character
 * Bioluminescent plants
 * Fire
-* The magical radiation of a [Corrupted](Corruptions) [Foe](Foes)
+* The magical radiance of a [Corrupted](Corruptions) [Foe](Foes)
 * Crystals found in [[Crystal Caverns]]
