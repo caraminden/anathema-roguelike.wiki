@@ -4,7 +4,7 @@ Condense the shadows in the area around the caster reducing the [[Sound]] genera
 
 Action Type | [[Conditions]] | [[Area of Effect]] | [[Action Speed]] | [[Duration]] | [[Stimuli]] Generation | [[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :-- | :--
-[Magic Action](Magic Actions), [Aura Action](Aura Actions) | None | [[Circle]]: 4 | Standard | Long | 50 [[Sound]], 25 [[Motion]], and 50 [[Arcane Resonance]] | 10
+[Magic Action](Magic-Actions), [Aura Action](Aura-Actions) | None | [[Circle]]: 4 | Standard | Long | 50 [[Sound]], 25 [[Motion]], and 50 [[Arcane Resonance]] | 10
 
 ## Effect ##
 
@@ -12,7 +12,7 @@ Increases [[Damping]] of every [[Location]] in the [[Area of Effect]] by (1 - [[
 
 ## Benefits of Specialization ##
 
-[Specialization](Ability Specializations) Level | Benefit
+[Specialization](Ability-Specializations) Level | Benefit
 :-- | :--
 1 | +10% [[Potency]], +20 [[Arcane Resonance]]
 2 | +15% [[Potency]], +20 [[Arcane Resonance]]
