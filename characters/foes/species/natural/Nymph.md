@@ -5,7 +5,7 @@ Nymph are represented by the letter "n"
 * [[Supernatural]]: [[Agility]]
 * [[Extraordinary]]: [[Sense Magic]]
 * [[Resistant]]: [[Wood]]
-* [[Vulnerable]]: [Cold Iron](Cold Iron Weapons)
+* [[Vulnerable]]: [Cold Iron](Cold-Iron-Weapons)
 * [[Vulnerable]]: Fire
 
 ## Restricted [[Corruptions]] ##
