@@ -1,1 +1,1 @@
-Muddy Warrens are a type of [Cave](Caves) with mostly [Dirt Walls](Dirt Walls) and [[Mud]] covering most of the [[Ground]].
+Muddy Warrens are a type of [Cave](Caves) with mostly [Dirt Walls](Dirt-Walls) and [[Mud]] covering most of the [[Ground]].
