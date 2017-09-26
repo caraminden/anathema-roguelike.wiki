@@ -6,7 +6,7 @@ If you would move into [[Melee Range]] with an enemy, you instead make a lunging
 
 Action Type | [[Conditions]] | [[Stimuli]] Generation | [[Endurance]] Cost
 :-- | :-- | :-- | :--
-[Physical Action](Physical-Actions), [Triggered Action](Triggered-Actions) | [Primary Weapon](Primary-Weapon-Condition):
+[Physical Action](Physical-Actions), [Triggered Action](Triggered-Actions) | [Primary Weapon](Primary-Weapon-Condition)
 [Spear](Spears) | 50 [[Motion]] | 0
 
 ## Trigger ##
