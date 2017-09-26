@@ -17,7 +17,7 @@ Action Type | [[Conditions]] | [[Action Speed]] | [[Stimuli]] Generation | [[End
 
 ## Benefits of Specialization ##
 
-Each level of [Specialization](Ability Specializations) in Shapeshift: Bear grants the following bonuses:
+Each level of [Specialization](Ability-Specializations) in Shapeshift: Bear grants the following bonuses:
 * +3 [[Strength]]
 * +3 [[Constitution]]
 * +5 [[Concealment]]
