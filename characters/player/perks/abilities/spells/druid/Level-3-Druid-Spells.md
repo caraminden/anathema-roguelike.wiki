@@ -1,3 +1,3 @@
 * [[Insight]]
 * [[Flash Freeze]]
-* [Nature's Remedy](Natures Remedy)
+* [Nature's Remedy](Natures-Remedy)
