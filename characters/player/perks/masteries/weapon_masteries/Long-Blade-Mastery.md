@@ -1,4 +1,4 @@
-Long Blade Mastery improves a character's ability to use [[Long Blades]], along with the bonuses listed below Long Blade Mastery also increases the power of [[Charge]], the [Weapon Specific Skill](Weapon Specific Skills) granted by Long Blade Mastery.
+Long Blade Mastery improves a character's ability to use [[Long Blades]], along with the bonuses listed below Long Blade Mastery also increases the power of [[Charge]], the [Weapon Specific Skill](Weapon-Specific-Skills) granted by Long Blade Mastery.
 
 Mastery Level | Benefits
 :-- | :--
