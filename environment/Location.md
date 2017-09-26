@@ -5,8 +5,20 @@ Locations all have a [[Terrain]] and may also contain one or more [[Features]].
 A Location's [[Terrain]] and [[Features]] determine its [[Opacity]], [[Damping]], and if the Location is [Passable](Passability).
 
 ## List of Terrains ##
-* [Wall](Walls)
+* [[Walls]]
+    * [[Stone Wall]]
+    * [[Ice Wall]]
+    * [[Dirt Wall]]
+    * [[Tree]]
+    * [[Crystal]]
 * [[Ground]]
+    * [[Dirt]]
+    * [[Grass]]
+    * [[Lava]]
+    * [[Stone]]
+    * [[Ice]]
+    * [[Mud]]
+    * [[Tar]]
 
 ## List of Features ##
 * [[Door]]
