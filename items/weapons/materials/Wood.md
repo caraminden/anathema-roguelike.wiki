@@ -1,4 +1,4 @@
-Woods are a type of [Material](Weapon-Materials) used to make [[Bows]] and [[Crossbows]].
+Woods are the types of [Materials](Weapon-Materials) used to make [[Bows]] and [[Crossbows]].
 
 ## List of Woods ##
 
