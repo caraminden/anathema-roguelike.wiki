@@ -1,1 +1,1 @@
-A Target Condition requires the target of a [Targeted Action](Targeted Actions) to have some property, for example, [[Kick]] requires the target to be a Locked [[Door]].
+A Target Condition requires the target of a [Targeted Action](Targeted-Actions) to have some property, for example, [[Kick]] requires the target to be a Locked [[Door]].
