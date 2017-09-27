@@ -6,7 +6,7 @@ Wait causes time to pass while a character does nothing but watching and listeni
 
 Action Type | [[Action Speed]]
 :-- | :--
-[Physical Action](Physical Actions) | Standard
+[Physical Action](Physical-Actions) | Standard
 
 ## Effect ##
 * +5 [[Vision]]
