@@ -10,7 +10,7 @@ Action Type | [[Conditions]] | [[Stimuli]] Generation | [[Endurance]] Cost
 [Physical Action](Physical-Actions), [Triggered Action](Triggered-Actions) | [Primary Weapon](Primary-Weapon-Condition): [[Unarmed]] | [[Weapon Speed]] | None | 0
 
 ## Trigger ##
-[Triggers](Trigger) when using a [Basic Attack](Basic-Attacks) against an enemy that is [Unaware](Awareness) of the attacker
+[Triggers](Trigger) when using a [[Basic Attack]] against an enemy that is [Unaware](Awareness) of the attacker
 
 ## Effect ##
 * [Incapacitates](Incapacitated) the target for a Quick [[Duration]]
