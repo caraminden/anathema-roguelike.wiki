@@ -1,4 +1,4 @@
-The Blessing of Transmutation changes the [Material](Armor Materials) of an [Armor](Armors) or the [Material](Weapon Materials) of a [Weapon](Weapons)
+The Blessing of Transmutation changes the [Material](Armor-Materials) of an [Armor](Armors) or the [Material](Weapon Materials) of a [Weapon](Weapons)
 
 Blessing of Transmutation costs 750 [[Favor]]
 
