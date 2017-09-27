@@ -1,4 +1,4 @@
-Thralls have been contaminated by the light of the [[Sunstone]] amplified by the power of a nearby [[Temple]] to [[Sol]]. Thralls blindly attack anything that has remained untainted by the light.
+Thralls have been contaminated by the light of the [[Sunstone]] amplified by the power of a nearby [[Temple]] to [[Sol]]. Thralls will blindly attack anything that has remained untainted by the light.
 
 While Thralls have no [[Imbued Traits]] and therefore emit no [[Arcane Resonance]], they are easily recognized by [Players](Player) on sight. Thralls are always represented with a lowercase letter in white.
 
