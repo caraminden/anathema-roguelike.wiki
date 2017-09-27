@@ -12,7 +12,7 @@ When [Thrown](Throw), this [Bomb](Bombs) explodes into a large glob of [[Tar]].
 
 ## Benefits of Specialization ##
 
-[Specialization](Ability Specializations) Level | Benefit
+[Specialization](Ability-Specializations) Level | Benefit
 :-- | :--
 1 | +10% [[Potency]]
 2 | Increases the [[Area of Effect]] to [[Square]]: 2
