@@ -1,6 +1,6 @@
 Techniques are physical [[Abilities]] a character can be granted as [[Perks]] when leveling up.
 
-Most Techniques cost [[Endurance]] limiting how often they can be used without becoming [[Fatigued]], and generate a reasonable amount of [[Sound]] and [[Motion]]
+Most Techniques cost [[Endurance]], limiting how often they can be used without becoming [[Fatigued]], and generate a reasonable amount of [[Sound]] and [[Motion]]
 
 ## List of Techniques ##
 
