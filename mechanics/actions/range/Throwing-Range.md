@@ -1,4 +1,4 @@
-Throwing Range determines the distance that [[Throwing Weapons]] and [[Bombs]] can be thrown. Throwing Range is based on [[Strength]], [[Throwing Mastery]] and the [[Weight]] of the [Throwing Weapon](Throwing Weapons) or [Bomb](Bombs).
+Throwing Range determines the distance that [[Throwing Weapons]] and [[Bombs]] can be thrown. Throwing Range is based on [[Strength]], [[Throwing Mastery]] and the [[Weight]] of the [Throwing Weapon](Throwing-Weapons) or [Bomb](Bombs).
 
 ## Throwing Range Calculation ##
 * M = [[Throwing Mastery]]
