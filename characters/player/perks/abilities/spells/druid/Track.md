@@ -4,14 +4,14 @@ A spell that directly causes a large amount of [[Arcane Resonance]] on a targete
 
 Action Type | [[Conditions]] | [[Range]] | [[Action Speed]] | [[Stimuli]] Generation | [[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :--
-[Magic Action](Magic Actions), [Targeted Action](Targeted Actions) | [[Line of Sight]], and [Target](Target Condition): Enemy | Medium | Standard | 50 [[Sound]], 25 [[Motion]], and 70 [[Arcane Resonance]] | 10
+[Magic Action](Magic-Actions), [Targeted Action](Targeted-Actions) | [[Line of Sight]], and [Target](Target-Condition): Enemy | Medium | Standard | 50 [[Sound]], 25 [[Motion]], and 70 [[Arcane Resonance]] | 10
 
 ## Effect ##
 * +200 [[Arcane Resonance]] to the target
 
 ## Benefits of Specialization ##
 
-[Specialization](Ability Specializations) Level | Benefit
+[Specialization](Ability-Specializations) Level | Benefit
 :-- | :--
 1 | +50 [[Arcane Resonance]] to the target, +20 [[Arcane Resonance]]
 2 | +75 [[Arcane Resonance]] to the target, +30 [[Arcane Resonance]]
