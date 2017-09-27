@@ -1,1 +1,1 @@
-Swamps have some [Trees](Tree), but are most well known for being filled with lots of [[Mud]], and some pools of [[Water]].
+Swamps have some [Trees](Tree), but are most well known for being filled with lots of [[Mud]], [[Tar]], and some pools of [[Water]].
