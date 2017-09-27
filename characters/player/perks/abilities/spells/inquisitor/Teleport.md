@@ -1,4 +1,4 @@
-Quickly teleport a Medium distance.
+Quickly teleport a Short distance.
 
 ## Action Properties ##
 
