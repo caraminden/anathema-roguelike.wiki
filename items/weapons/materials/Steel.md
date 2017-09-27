@@ -1,12 +1,12 @@
-Steel is a strong, heavy [[Metal]] used to make [[Weapons]]. Steel [[Weapons]] deal similar [Base Damage](Base Weapon Damage) to [[Iron]] [[Weapons]], but are even heavier.
+Steel is a strong, heavy [[Metal]] used to make [[Weapons]]. Steel [[Weapons]] deal similar [Base Damage](Base-Weapon-Damage) to [[Iron]] [[Weapons]], but are even heavier.
 
 ## List of Steel Weapons ##
 
-Weapon | [Base Speed](Base Weapon Speed) | [Base Damage](Base Weapon Damage) | [Weight](Weapon Weight)
+Weapon | [Base Speed](Base-Weapon-Speed) | [Base Damage](Base-Weapon-Damage) | [Weight](Weapon-Weight)
 :-- | :-- | :-- | :--
 Steel [Knife](Knives) | 0.5 | 15 | 1.5
 Steel [Dagger](Daggers) | 0.75 | 18.75 | 2.25
-Steel [Short Sword](Short Swords) | 1 | 22.5 | 3.75
+Steel [Short Sword](Short-Swords) | 1 | 22.5 | 3.75
 Steel [Rapier](Rapiers) | 0.75 | 15 | 3
 Steel [Katana](Katanas) | 1.25 | 18.75 | 4.5
 Steel [Claymore](Claymores) | 1.5 | 22.5 | 7.5
