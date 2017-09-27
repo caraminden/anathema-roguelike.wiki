@@ -1,4 +1,4 @@
-Throw a [Weapon](Weapons) or [Bomb](Bombs) at the targeted [[Location]]
+Throw a [Throwing Weapon](Throwing-Weapons) or [Bomb](Bombs) at the targeted [[Location]]
 
 When a [Bomb](Bombs) is Thrown it causes its [Effect](Effects) to occur at the targeted [[Location]]
 
