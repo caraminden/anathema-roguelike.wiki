@@ -2,22 +2,22 @@ While a bit more difficult than [Running](Run) along the [[Ground]], by running 
 
 ## Action Properties ##
 
-Action Type | [[Conditions]] | [[Stimuli]] Generation |[[Endurance]] Cost
-:-- | :-- | :-- | :-- | :-- | :--
-[Physical Action](Physical Actions), [Triggered Action](Triggered Actions) | None | None | 5
+Action Type | [[Conditions]] | [[Stimuli]] Generation | [[Endurance]] Cost
+:-- | :-- | :-- | :--
+[Physical Action](Physical-Actions), [Triggered Action](Triggered-Actions) | None | None | 5
 
 ## Trigger ##
 
 [Triggers](Trigger) if the last action taken was [[Run]] and the character is adjacent to a [Wall](Walls).
 
 ## Effect ##
-* +20% [[Concealment]] to [Physical](Physical Actions) [[Movement Actions]] to [Locations](Location) adjacent to a [Wall](Walls)
-* +30% [[Movement Speed]] to [Physical](Physical Actions) [[Movement Actions]] to [Locations](Location) not adjacent to a [Wall](Walls)
+* +20% [[Concealment]] to [Physical](Physical-Actions) [[Movement Actions]] to [Locations](Location) adjacent to a [Wall](Walls)
+* +30% [[Movement Speed]] to [Physical](Physical-Actions) [[Movement Actions]] to [Locations](Location) not adjacent to a [Wall](Walls)
 * +10 [[Bonus Weapon Damage]] to [[Melee Attacks]]
 
 ## Benefits of Specialization ##
 
-[Specialization](Ability Specializations) Level | Benefit
+[Specialization](Ability-Specializations) Level | Benefit
 :-- | :--
 1 | +10% [[Potency]]
 2 | +15% [[Potency]]
