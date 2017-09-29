@@ -3,7 +3,6 @@ Light Sources project [[Light]] into the environment around them, each Light Sou
 ## Examples: ##
 
 * Braziers on the ground
-* Torches carried by a character
 * Bioluminescent plants
 * Fire
 * The magical radiance of a [Corrupted](Corruptions) [Foe](Foes)
