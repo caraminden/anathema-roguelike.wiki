@@ -4,11 +4,11 @@ An [Elixir](Elixirs) that improves a character's [[Movement Speed]].
 
 [[Weight]] | [[Brew]] [[Action Speed]] | [[Duration]] | [[Arcane Resonance]]
 :-- | :-- | :-- | :--
-5 | 15 [[Segments]] | Long | 30
+5 | 15 [[Segments]] | Short | 30
 
 ## Effect ##
 
-* 40% increased [[Movement Speed]]
+* 100% increased [[Movement Speed]]
 
 ## Benefits of Specialization ##
 
