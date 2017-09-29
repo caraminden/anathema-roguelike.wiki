@@ -3,5 +3,4 @@ Resources are aspects of a character which have a maximum value and can be consu
 The resources available to characters are
 
 * [[Health]]
-* [[Temporary Health]]
 * [[Endurance]]
