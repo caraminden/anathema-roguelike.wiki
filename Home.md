@@ -72,7 +72,6 @@ After you [[Desecrate]] 25 of [Sol's](Sol) [Temples](Temples), [[Nyx]] will gran
         * [[Movement Speed]]
     * [[Detection]]
         * [[Awareness]]
-        * [[Stealth]]
         * [[Stimuli]]
     * [[Actions]]
         * [[Action Types]]
