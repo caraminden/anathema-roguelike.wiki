@@ -2,4 +2,4 @@
 
 ## Restrictions ##
 
-A [Foe](Foes) with the Beast [Trait](Traits) cannot have the [[Elementalist]] [Role](Roles)
+A [Foe](Foes) with the Beast [Trait](Traits) cannot be [Elementalists](Elementalist)
