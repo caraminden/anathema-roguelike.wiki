@@ -4,3 +4,4 @@ The resources available to characters are
 
 * [[Health]]
 * [[Endurance]]
+* [[Arcane Resonance]]
