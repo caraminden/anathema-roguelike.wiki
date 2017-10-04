@@ -1,3 +1,6 @@
+### [Ability](Abilities) Type: [Technique](Techniques) ###
+
+
 Blend into the shadows darting and moving imperceptibly within them, while traveling impercepibly, to a nearby dark location
 
 ## Action Properties ##
