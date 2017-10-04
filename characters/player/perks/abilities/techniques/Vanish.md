@@ -1,3 +1,5 @@
+### [Ability](Abilities) Type: [Technique](Techniques) ###
+
 Disappear from sight, becoming almost invisible for a short time
 
 ## Action Properties ##
