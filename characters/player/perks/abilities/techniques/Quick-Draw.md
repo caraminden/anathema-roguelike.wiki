@@ -1,6 +1,6 @@
 ### [Ability](Abilities) Type: [Technique](Techniques) ###
 
-Quickly Draw a loaded [Crossbow](Crossbows) from the [[Secondary Weapon]] slot and fire a bolt.
+Quickly draw a loaded [Crossbow](Crossbows) from the [[Secondary Weapon]] slot and fire a bolt.
 
 ## Action Properties ##
 
