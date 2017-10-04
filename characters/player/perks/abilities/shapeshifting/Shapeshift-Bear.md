@@ -1,4 +1,4 @@
-Shapeshift: Bear is built perfectly for fighting directly engaging enemies
+Shapeshift: Bear is built perfectly for directly engaging enemies in battle
 
 ## Action Properties ##
 
