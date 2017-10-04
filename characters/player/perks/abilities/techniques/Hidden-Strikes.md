@@ -1,6 +1,6 @@
 Makes [[Melee Attacks]] become more subtle, generating significantly less [[Motion]].
 
-[Perk](Perks) Type: [Technique](Techniques)
+[Ability](Abilities) Type: [Technique](Techniques)
 
 ## Action Properties ##
 
