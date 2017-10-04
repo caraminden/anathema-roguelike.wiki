@@ -1,3 +1,5 @@
+### [Ability](Abilities) Type: [Technique](Techniques) ###
+
 Significantly reduces the [[Sound]] of dealing the final blow which kills an enemy.
 
 ## Action Properties ##
