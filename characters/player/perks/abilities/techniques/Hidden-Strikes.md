@@ -1,4 +1,6 @@
-A [Technique](Techniques) that makes [[Melee Attacks]] become more subtle, generating significantly less [[Motion]].
+Makes [[Melee Attacks]] become more subtle, generating significantly less [[Motion]].
+
+[Perk](Perks) Type: [Technique](Techniques)
 
 ## Action Properties ##
 
