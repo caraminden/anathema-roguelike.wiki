@@ -1,3 +1,5 @@
+### [Ability](Abilities) Type: [Technique](Techniques) ###
+
 Training exclusively with the [Katana](Katanas) grants extra bonuses to [Attacks](Weapon-Attacks) with that specific type of [Long Blade](Long-Blades).
 
 ## Action Properties ##
