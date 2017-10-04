@@ -1,6 +1,6 @@
 Pick up a small rock and throw it to a point in the distance in order to distract enemies.
 
-[Perk](Perks) Type: [Technique](Techniques)
+[Ability](Abilities) Type: [Technique](Techniques)
 
 ## Action Properties ##
 
