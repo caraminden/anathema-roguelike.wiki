@@ -1,3 +1,5 @@
+### [Ability](Abilities) Type: [Technique](Techniques) ###
+
 While a bit more difficult than [Running](Run) along the [[Ground]], by running along a [Wall](Walls) a character can move very quickly while gaining some of the benefits of hiding against that [Wall](Walls). When the character jumps down from the [Wall](Walls) the force of pushing off the [Wall](Walls) aids movement and [[Melee Attacks]].
 
 ## Action Properties ##
