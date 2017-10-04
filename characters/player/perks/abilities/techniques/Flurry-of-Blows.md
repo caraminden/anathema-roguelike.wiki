@@ -1,3 +1,5 @@
+### [Ability](Abilities) Type: [Technique](Techniques) ###
+
 Makes several rapid [[Unarmed]] [Attacks](Weapon-Attacks) in quick succession
 
 ## Action Properties ##
