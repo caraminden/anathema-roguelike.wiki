@@ -1,3 +1,5 @@
+### [Ability](Abilities) Type: [Technique](Techniques) ###
+
 Significantly reduces the [[Sound]] of [Walking](Walk) and [Running](Run)
 
 ## Action Properties ##
