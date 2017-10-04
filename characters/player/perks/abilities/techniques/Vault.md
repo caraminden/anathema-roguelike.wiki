@@ -1,3 +1,5 @@
+### [Ability](Abilities) Type: [Technique](Techniques) ###
+
 Make an acrobatic leap, potentially through or over other characters, moving several spaces with a single [Action](Actions).
 
 ## Action Properties ##
