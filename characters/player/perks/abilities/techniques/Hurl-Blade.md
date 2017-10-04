@@ -1,3 +1,5 @@
+### [Ability](Abilities) Type: [Technique](Techniques) ###
+
 Throw a [Long Blade](Long-Blades) at the target.
 
 ## Action Properties ##
