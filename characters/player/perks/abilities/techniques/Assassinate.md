@@ -1,3 +1,5 @@
+### [Ability](Abilities) Type: [Technique](Techniques) ###
+
 An extremely powerful but costly [Attack](Weapon-Attacks) that attempts to kill even the most powerful foe in a single strike.
 
 ## Action Properties ##
