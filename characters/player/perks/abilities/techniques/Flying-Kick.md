@@ -1,3 +1,5 @@
+### [Ability](Abilities) Type: [Technique](Techniques) ###
+
 A flying kick towards an enemy
 
 ## Action Properties ##
