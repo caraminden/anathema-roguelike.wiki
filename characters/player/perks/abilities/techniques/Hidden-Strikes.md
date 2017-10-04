@@ -1,4 +1,4 @@
-A [[Technique]] that makes [[Melee Attacks]] become more subtle, generating significantly less [[Motion]].
+A [Technique](Techniques) that makes [[Melee Attacks]] become more subtle, generating significantly less [[Motion]].
 
 ## Action Properties ##
 
