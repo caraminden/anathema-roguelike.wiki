@@ -1,3 +1,5 @@
+### [Ability](Abilities) Type: [[Shapeshifting]] ###
+
 Shapeshift: Panther is the first [[Shapeshifting]] form a [[Druid]] learns, the Panther form is best at sneaking up on enemies unseen, and [Pouncing](Pounce) for the kill.
 
 ## Action Properties ##
