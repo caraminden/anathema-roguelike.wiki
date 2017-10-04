@@ -1,3 +1,5 @@
+### [Ability](Abilities) Type: [[Shapeshifting]] ###
+
 Shapeshift: Bear is built perfectly for directly engaging enemies in battle
 
 ## Action Properties ##
