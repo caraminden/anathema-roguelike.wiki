@@ -1,3 +1,5 @@
+### [Ability](Abilities) Type: [Technique](Techniques) ###
+
 By taking advantage of extremely close [[Range]], [[Ranged Weapon Attacks]] gain extra [[Accuracy]].
 
 ## Action Properties ##
