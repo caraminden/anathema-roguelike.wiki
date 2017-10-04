@@ -1,3 +1,5 @@
+### [Ability](Abilities) Type: [[Shapeshifting]] ###
+
 Shapeshift: Bat is built perfectly for fighting directly engaging enemies
 
 ## Action Properties ##
