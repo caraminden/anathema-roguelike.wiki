@@ -1,3 +1,5 @@
+### [Ability](Abilities) Type: [Technique](Techniques) ###
+
 Jump to a target and perform a [Melee Attack](Melee-Attacks) against it.
 
 ## Action Properties ##
