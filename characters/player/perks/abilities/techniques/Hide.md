@@ -1,6 +1,6 @@
-While [Waiting](Wait), the character also takes some time to hide itself, either by crouching down, or sticking against walls, making them significantly harder to see.
+### [Ability](Abilities) Type: [Technique](Techniques) ###
 
-[Ability](Abilities) Type: [Technique](Techniques)
+While [Waiting](Wait), the character also takes some time to hide itself, either by crouching down, or sticking against walls, making them significantly harder to see.
 
 ## Action Properties ##
 
