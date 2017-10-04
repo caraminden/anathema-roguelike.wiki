@@ -1,5 +1,7 @@
 While [Waiting](Wait), the character also takes some time to hide itself, either by crouching down, or sticking against walls, making them significantly harder to see.
 
+[Ability](Abilities) Type: [Technique](Techniques)
+
 ## Action Properties ##
 
 Action Type | [[Conditions]] | [[Stimuli]] Generation | [[Endurance]] Cost
