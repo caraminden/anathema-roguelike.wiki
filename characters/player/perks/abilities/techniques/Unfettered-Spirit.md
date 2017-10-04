@@ -1,4 +1,4 @@
-## Description ##
+### [Ability](Abilities) Type: [Technique](Techniques) ###
 
 As long as [[Encumbrance]] is kept low, a meditative state can be maintained granting extra control over [[Arcane Resonance]], but high [[Encumbrance]] serves as a distraction amplifying [[Arcane Resonance]].
 
