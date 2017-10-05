@@ -1,3 +1,5 @@
+### [Ability](Abilities) Type: [Spell](Spells) ###
+
 Quickly teleport a Short distance.
 
 ## Action Properties ##
