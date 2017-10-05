@@ -1,3 +1,5 @@
+### [Ability](Abilities) Type: [Potion](Potions) ###
+
 A [Poison](Poisons) that applies [[Silenced]].
 
 ## Potion Properties ##
