@@ -1,3 +1,5 @@
+### [Ability](Abilities) Type: [Spell](Spells) ###
+
 Magically turn a character completely [[Invisible]].
 
 ## Action Properties ##
