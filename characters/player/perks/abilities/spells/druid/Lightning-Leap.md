@@ -1,3 +1,5 @@
+### [Ability](Abilities) Type: [Spell](Spells) ###
+
 Travel in a bolt of lightning to somewhat inaccurately teleport a Long distance.
 
 ## Action Properties ##
