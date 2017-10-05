@@ -1,3 +1,5 @@
+### [Ability](Abilities) Type: [Spell](Spells) ###
+
 Improves all of a character's [[Attributes]].
 
 ## Action Properties ##
