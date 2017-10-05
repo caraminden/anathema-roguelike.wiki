@@ -1,3 +1,5 @@
+### [Ability](Abilities) Type: [Potion](Potions) ###
+
 An [Elixir](Elixirs) that causes a character's body to erupt into bright blue magical fire that only harms its enemies.
 
 ## Potion Properties ##
