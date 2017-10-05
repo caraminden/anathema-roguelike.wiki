@@ -1,3 +1,5 @@
+### [Ability](Abilities) Type: [Potion](Potions) ###
+
 An [Elixir](Elixirs) that improves [[Hearing]].
 
 ## Potion Properties ##
