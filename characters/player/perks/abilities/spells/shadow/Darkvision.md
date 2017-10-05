@@ -1,3 +1,5 @@
+### [Ability](Abilities) Type: [Spell](Spells) ###
+
 Allows [[Vision]] to penetrate some amount of darkness.
 
 ## Action Properties ##
