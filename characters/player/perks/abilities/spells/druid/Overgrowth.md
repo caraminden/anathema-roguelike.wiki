@@ -1,3 +1,5 @@
+### [Ability](Abilities) Type: [Spell](Spells) ###
+
 Creates a tangled overgrowth of [Bushes](Bush) in front of the caster
 
 ## Action Properties ##
