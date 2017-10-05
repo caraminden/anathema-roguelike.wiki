@@ -1,3 +1,5 @@
+### [Ability](Abilities) Type: [Spell](Spells) ###
+
 Gain knowledge of the [[Terrain]] of a large area.
 
 ## Action Properties ##
