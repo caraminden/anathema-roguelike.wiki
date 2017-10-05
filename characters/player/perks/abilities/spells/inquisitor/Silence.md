@@ -1,3 +1,5 @@
+### [Ability](Abilities) Type: [Spell](Spells) ###
+
 A spell that can [Silence](Silenced) enemies.
 
 ## Action Properties ##
