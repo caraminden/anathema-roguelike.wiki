@@ -1,3 +1,5 @@
+### [Ability](Abilities) Type: [Potion](Potions) ###
+
 A [Bomb](Bombs) that explodes, [Freezing](Frozen) everything in its path.
 
 ## Potion Properties ##
