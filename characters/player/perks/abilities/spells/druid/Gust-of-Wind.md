@@ -1,3 +1,5 @@
+### [Ability](Abilities) Type: [Spell](Spells) ###
+
 Creates a torrent of wind in front of the caster blowing away much in its path.
 
 ## Action Properties ##
