@@ -1,3 +1,5 @@
+### [Ability](Abilities) Type: [Spell](Spells) ###
+
 Wreaths the [[Primary Weapon]] in a magical shadowy fire that makes [[Weapon Attacks]] harder to see.
 
 ## Action Properties ##
