@@ -1,3 +1,5 @@
+### [Ability](Abilities) Type: [Potion](Potions) ###
+
 An [Elixir](Elixirs) that improves [[Perception]].
 
 ## Potion Properties ##
