@@ -1,3 +1,5 @@
+### [Ability](Abilities) Type: [Potion](Potions) ###
+
 When [Thrown](Throw), this [Bomb](Bombs) explodes into a large glob of [[Tar]].
 
 ## Potion Properties ##
