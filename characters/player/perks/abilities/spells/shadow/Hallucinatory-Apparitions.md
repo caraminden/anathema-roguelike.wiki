@@ -1,3 +1,5 @@
+### [Ability](Abilities) Type: [Spell](Spells) ###
+
 A spell that makes an enemy hallucinate shadows darting out of the corner of their eyes.
 
 ## Action Properties ##
