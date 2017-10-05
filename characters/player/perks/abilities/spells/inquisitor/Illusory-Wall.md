@@ -1,3 +1,5 @@
+### [Ability](Abilities) Type: [Spell](Spells) ###
+
 Creates an illusion of a [Wall](Walls) at a remote [[Location]].
 
 ## Action Properties ##
