@@ -1,3 +1,5 @@
+### [Ability](Abilities) Type: [Potion](Potions) ###
+
 An [Elixir](Elixirs) that grants Physical [[Damage Resistance]].
 
 ## Potion Properties ##
