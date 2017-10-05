@@ -1,3 +1,5 @@
+### [Ability](Abilities) Type: [Spell](Spells) ###
+
 A spell that directly causes a large amount of [[Arcane Resonance]] on a targeted enemy, so they can be tracked from a large distance
 
 ## Action Properties ##
