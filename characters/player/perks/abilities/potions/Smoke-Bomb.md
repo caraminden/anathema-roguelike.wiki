@@ -1,3 +1,5 @@
+### [Ability](Abilities) Type: [Potion](Potions) ###
+
 When [Thrown](Throw), this [Bomb](Bombs) explodes creating [[Smoke]]. 
 
 ## Potion Properties ##
