@@ -1,3 +1,5 @@
+### [Ability](Abilities) Type: [Spell](Spells) ###
+
 A spell that can [Deafen](Deafened) enemies.
 
 ## Action Properties ##
