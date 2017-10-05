@@ -1,3 +1,5 @@
+### [Ability](Abilities) Type: [Spell](Spells) ###
+
 A spell that can [Slow](Slowed) enemies.
 
 ## Action Properties ##
