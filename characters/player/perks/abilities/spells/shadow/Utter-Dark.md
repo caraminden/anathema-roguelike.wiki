@@ -1,3 +1,5 @@
+### [Ability](Abilities) Type: [Spell](Spells) ###
+
 Completely removes all light in a Small area.
 
 ## Action Properties ##
