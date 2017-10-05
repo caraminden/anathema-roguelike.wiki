@@ -1,4 +1,4 @@
-Creates a large area of [[Fog]] around the caster
+### [Ability](Abilities) Type: [Spell](Spells) ###Creates a large area of [[Fog]] around the caster
 
 ## Action Properties ##
 
