@@ -1,3 +1,5 @@
+### [Ability](Abilities) Type: [Potion](Potions) ###
+
 An [Elixir](Elixirs) that provides a rather unusual form of defense. Any [[Damage]] taken will cause the character to teleport away randomly.
 
 ## Potion Properties ##
