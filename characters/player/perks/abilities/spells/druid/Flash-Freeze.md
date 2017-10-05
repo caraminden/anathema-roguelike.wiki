@@ -1,3 +1,5 @@
+### [Ability](Abilities) Type: [Spell](Spells) ###
+
 A spell that can [Freeze](Frozen) its target.
 
 ## Action Properties ##
