@@ -1,3 +1,5 @@
+### [Ability](Abilities) Type: [Potion](Potions) ###
+
 An [Elixir](Elixirs) that cures you of all [[Status Effects]] caused by [Magic Actions](Magic-Actions) and gives [[Immunity]] to [[Status Effects]] caused by [Magic Actions](Magic-Actions).
 
 ## Potion Properties ##
