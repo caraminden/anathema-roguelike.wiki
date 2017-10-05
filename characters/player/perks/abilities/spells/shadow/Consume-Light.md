@@ -1,3 +1,5 @@
+### [Ability](Abilities) Type: [Spell](Spells) ###
+
 Completely destroys a light source.
 
 ## Action Properties ##
