@@ -1,3 +1,5 @@
+### [Ability](Abilities) Type: [Spell](Spells) ###
+
 A spell that makes enemies forget what they were chasing.
 
 ## Action Properties ##
