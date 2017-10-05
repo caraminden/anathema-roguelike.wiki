@@ -1,3 +1,5 @@
+### [Ability](Abilities) Type: [Spell](Spells) ###
+
 Magically unlock a [[Door]] or [[Treasure Chest]].
 
 ## Action Properties ##
