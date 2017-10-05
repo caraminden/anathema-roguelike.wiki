@@ -1,3 +1,5 @@
+### [Ability](Abilities) Type: [Spell](Spells) ###
+
 Condense the shadows in the area around the caster reducing the [[Sound]] generated in the area based on the [[Light]] level of the area. This [Effect](Effects) makes it harder for both the caster and their enemies to [Hear](Hearing) each other.
 
 ## Action Properties ##
