@@ -1,3 +1,5 @@
+### [Ability](Abilities) Type: [Potion](Potions) ###
+
 A [Bomb](Bombs) that explodes into a torrent of fire.
 
 ## Potion Properties ##
