@@ -1,3 +1,5 @@
+### [Ability](Abilities) Type: [Spell](Spells) ###
+
 Cures all [Magical](Magic-Actions) [[Status Effects]] that reduce [[Movement Speed]] or cause [[Incapacitated]] and grants [[Immunity]] to those [[Status Effects]].
 
 ## Action Properties ##
