@@ -1,3 +1,5 @@
+### [Ability](Abilities) Type: [Spell](Spells) ###
+
 Will the shadows in an area to coalesce and grasp at enemies, slowing their movement
 
 ## Action Properties ##
