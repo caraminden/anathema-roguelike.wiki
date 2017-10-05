@@ -1,3 +1,5 @@
+### [Ability](Abilities) Type: [Spell](Spells) ###
+
 Cures all [[Status Effects]] and grants [[Immunity]] to [[Status Effects]] for a Short Duration.
 
 ## Action Properties ##
