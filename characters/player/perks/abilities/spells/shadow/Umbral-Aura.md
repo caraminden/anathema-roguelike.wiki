@@ -1,3 +1,5 @@
+### [Ability](Abilities) Type: [Spell](Spells) ###
+
 Creates a small area of darkness around the caster
 
 ## Action Properties ##
