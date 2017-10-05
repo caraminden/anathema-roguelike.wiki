@@ -1,3 +1,5 @@
+### [Ability](Abilities) Type: [Spell](Spells) ###
+
 Speed up all of a character's [[Actions]].
 
 ## Action Properties ##
