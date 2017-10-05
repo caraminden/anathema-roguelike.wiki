@@ -1,3 +1,5 @@
+### [Ability](Abilities) Type: [Spell](Spells) ###
+
 Gain magical sight of a remote [[Location]].
 
 ## Action Properties ##
