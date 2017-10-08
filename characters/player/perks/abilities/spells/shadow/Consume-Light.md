@@ -6,7 +6,7 @@ Completely destroys a light source.
 
 Action Type | [[Conditions]] | [[Range]] | [[Action Speed]] | [[Stimuli]] Generation | [[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :--
-[Magic Action](Magic-Actions), [Spell Attack](Spell-Attacks), [Debuff Action](Debuff-Actions) | [[Line of Sight]] | Medium | Standard | 50 [[Sound]], 25 [[Motion]] | 10
+[Magic Action](Magic-Actions) | [[Line of Sight]] | Medium | Standard | 50 [[Sound]], 25 [[Motion]] | 10
 
 ## Effect ##
 
