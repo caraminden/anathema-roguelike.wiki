@@ -6,7 +6,7 @@ Completely destroys a light source.
 
 Action Type | [[Conditions]] | [[Range]] | [[Action Speed]] | [[Stimuli]] Generation | [[Endurance]] Cost
 :-- | :-- | :-- | :-- | :-- | :--
-[Magic Action](Magic-Actions) | [[Line of Sight]] | Medium | Standard | 50 [[Sound]], 25 [[Motion]] | 10
+[Magic Action](Magic-Actions), [Targeted Action](Targeted-Actions) | [[Line of Sight]] | Medium | Standard | 50 [[Sound]], 25 [[Motion]] | 10
 
 ## Effect ##
 
