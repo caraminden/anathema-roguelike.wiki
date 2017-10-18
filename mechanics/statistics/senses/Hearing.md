@@ -15,7 +15,7 @@ If a character perceives a [[Sound]] that originates from an enemy they are [Awa
 
 ## Properties of Hearing ##
 
-* The distance a character can hear a [[Sound]] from is based on the amount of [[Sound]] generated, and the obstructions between the source and the listener, and is equal to 2 + 1 per point of Hearing
+* The distance a character can hear a [[Sound]] from is based on the amount of [[Sound]] generated
 * Hearing works in all directions, but is hindered by obstructions
 * While Hearing has the potential to [Detect](Detection) [[Stimuli]] from much farther away than [[Vision]] or [[Sense Magic]], it is only able to determine an approximate [[Location]] of the [[Sound]]
 * The louder a [[Sound]] is compared to the minimum value required for a character to perceive it, the more likely that character is to accurately determine the exact [[Location]] of the sound
