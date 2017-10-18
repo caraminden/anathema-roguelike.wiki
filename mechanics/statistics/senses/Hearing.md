@@ -6,8 +6,8 @@ Perceived [[Sound]] | [[Awareness]]
 :-- | :--
 0-25 | None
 25-50 | Hears the [[Sound]], but has no idea where it came from
-50-75 | Can locate the origin of the [[Sound]] within [[Circle]]: 2
-100+ | Can determine the exact [[Location]] the [[Sound]] originated from
+50-74 | Can locate the origin of the [[Sound]] within [[Circle]]: 2
+75+ | Can determine the exact [[Location]] the [[Sound]] originated from
 
 If a character perceives a [[Sound]], but cannot determine its exact [[Location]], it may decide to [[Wait]] and attempt to listen more closely in case the [[Sound]] occurs again.
 
