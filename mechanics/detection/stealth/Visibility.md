@@ -9,12 +9,16 @@ L = The [[Light]] level of the [[Location]] where the character is standing
 Visibility = (25 + (L * 0.20)^1.75) - C + M
 
 If a character's Visibility is below 25 they are considered [[Imperceptible]]
+
 If a character's Visibility is below 50 they are considered [[Concealed]]
+
 If a character's Visibility is between 50 and 75 they are considered [[Partially Concealed]]
+
 If a character's Visibility is above 75 they are considered [[Visible]]
+
 If a character's Visibility is above 100 they are considered [[Exposed]]
 
-## Percieved Visibility ##
+## Perceived Visibility ##
 
 Once a level of Visibility has been determined it is then modified for each enemy attempting to [Detect](Detection) the character.
 
