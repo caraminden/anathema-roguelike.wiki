@@ -24,6 +24,9 @@ If a character is [[Obscured]] from an enemy, that enemy perceives the character
 
 If a character has [[Low Light Vision]] it perceives any enemies in [Locations](Location) with less than 50% [[Light]] as if they had one level higher of Visibility.
 
+If a character is adjacent to an enemy it perceives that enemy as Visible regardless of its Visibility level
+
+If a character is within a distance of 2 from an enemy it perceives that enemy as Visible if its Visibility level is above Concealed
 
 **Examples:**
 
